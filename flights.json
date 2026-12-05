@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:41:53.833897+00:00",
+  "generatedAt": "2026-12-05T09:40:50.164732+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -401,7 +401,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202026-12-17%20through%202026-12-20&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202026-12-17%20through%202026-12-20&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T08:39:28.886653+00:00"
+      "cachedAt": "2026-12-05T09:36:45.339174+00:00"
     },
     {
       "id": "hkg-cny-cts",
@@ -637,29 +637,7 @@
           "time": "09:05 → 14:10"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "星宇航空 (JX)",
-          "price": 3873,
-          "direct": false,
-          "stops": 1,
-          "time": "19:45 → 19:00"
-        },
-        {
-          "airline": "Cebu Pacific",
-          "price": 4281,
-          "direct": false,
-          "stops": 1,
-          "time": "22:35 → 10:20"
-        },
-        {
-          "airline": "中華航空 (CI)",
-          "price": 4673,
-          "direct": false,
-          "stops": 1,
-          "time": "10:20 → 20:30"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "星宇航空 (JX) (已含寄艙)",
@@ -685,7 +663,7 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T08:39:48.627136+00:00",
+      "cachedAt": "2026-12-05T09:37:28.415158+00:00",
       "avg30d": 3873
     },
     {
@@ -806,7 +784,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T08:40:13.577418+00:00"
+      "cachedAt": "2026-12-05T09:38:04.924898+00:00"
     },
     {
       "id": "hkg-buddha-oka",
@@ -1401,7 +1379,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-05T08:41:14.533367+00:00"
+      "cachedAt": "2026-12-05T09:40:12.911252+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1425,7 +1403,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T08:41:32.714860+00:00"
+      "cachedAt": "2026-12-05T09:40:31.159819+00:00"
     },
     {
       "id": "sin-bkk",
