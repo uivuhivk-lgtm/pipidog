@@ -40,7 +40,7 @@ jobs:
 
       - name: Install fast-flights
         run: |
-          pip install --upgrade fast-flights
+          pip install --upgrade fast-flights typing_extensions
           pip show fast-flights
 
       - name: Fetch latest prices into flights.json
