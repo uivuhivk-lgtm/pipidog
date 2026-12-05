@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-05T05:56:24.206512+00:00",
+  "fastFlightsVersion": "3.1.0",
+  "apiMode": "unknown",
+  "routes": {
+    "hkg-kix": {
+      "noBag": null,
+      "withBag": null,
+      "error": "IndexError('list index out of range')",
+      "currencyMismatch": false
+    },
+    "hkg-nrt": {
+      "noBag": null,
+      "withBag": null,
+      "error": "IndexError('list index out of range')",
+      "currencyMismatch": false
+    },
+    "hkg-bkk": {
+      "noBag": null,
+      "withBag": null,
+      "error": "IndexError('list index out of range')",
+      "currencyMismatch": false
+    }
+  }
+}
