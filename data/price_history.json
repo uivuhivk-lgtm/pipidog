@@ -5,9 +5,11 @@
   ],
   "hkg-dragon-fuk": [
     3493,
+    3493,
     3493
   ],
   "hkg-hksar-dad": [
+    1851,
     1851,
     1851
   ],
@@ -18,34 +20,45 @@
     2207
   ],
   "hkg-bkk": [
+    1483,
     1483
   ],
   "hkg-icn": [
+    1647,
     1647
   ],
   "hkg-cny-bkk": [
+    2833,
     2833
   ],
   "hkg-easter-nrt": [
     3873,
+    3873,
     3873
   ],
   "hkg-easter-syd": [
+    4574,
     4574
   ],
   "hkg-buddha-oka": [
     2435
   ],
   "hkg-dragon-kix": [
+    3096,
     3096
   ],
   "hkg-midautumn-hnd": [
+    2467,
     2467
   ],
   "hkg-national-cts": [
+    6923,
     6923
   ],
   "sin-bkk": [
     316
+  ],
+  "hkg-buddha-tpe": [
+    1367
   ]
 }
