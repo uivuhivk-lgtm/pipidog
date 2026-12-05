@@ -10,9 +10,8 @@ on:
         type: string
   repository_dispatch:
     types: [refresh-flights]
-  # 測試對價期間暫停 5 分鐘自動排程，確認價格吻合後再取消註解開啟：
-  # schedule:
-  #   - cron: "*/5 * * * *"
+  schedule:
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
@@ -38,10 +37,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install fast-flights
+      - name: Install Playwright Chromium
         run: |
-          pip install --upgrade fast-flights typing_extensions
-          pip show fast-flights
+          pip install --upgrade playwright
+          python -m playwright install chromium
 
       - name: Fetch latest prices into flights.json
         env:
