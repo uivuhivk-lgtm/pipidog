@@ -1,0 +1,3059 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FarePulse — 免 AI 定時快取平機票探索站</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-muted: #f8fafc;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #0284c7;
+      --primary-hover: #0369a1;
+      --primary-soft: #e0f2fe;
+      --deal: #ea580c;
+      --deal-soft: #ffedd5;
+      --success: #059669;
+      --success-soft: #d1fae5;
+      --danger: #e11d48;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.08);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header & Status Bar */
+    .topbar {
+      background: #0f172a;
+      color: #e2e8f0;
+      font-size: 12px;
+      padding: 8px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .topbar-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(14, 165, 233, 0.16);
+      color: #7dd3fc;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      background: #34d399;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .topbar-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      color: #94a3b8;
+    }
+
+    .topbar-meta strong {
+      color: #f8fafc;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #0c4a6e 55%, #0284c7 100%);
+      color: #ffffff;
+      padding: 36px 20px 44px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+    }
+
+    .hero-subtitle {
+      color: #bae6fd;
+      font-size: 14px;
+      margin-top: 6px;
+      max-width: 620px;
+    }
+
+    .origin-switcher {
+      display: flex;
+      background: rgba(15, 23, 42, 0.45);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      gap: 4px;
+    }
+
+    .origin-btn {
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .origin-btn:hover {
+      color: #ffffff;
+    }
+
+    .origin-btn.active {
+      background: #ffffff;
+      color: #0f172a;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Quick Stats */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: #bae6fd;
+    }
+
+    .stat-value {
+      font-size: 22px;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    /* Filter Panel */
+    .main-wrap {
+      padding: 0 20px 60px;
+      margin-top: -20px;
+    }
+
+    .filter-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+
+    .filter-row-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .filter-row-top {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .filter-row-top {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .field-group label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .input, .select {
+      width: 100%;
+      height: 40px;
+      padding: 0 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 14px;
+      color: var(--text);
+      background: var(--surface-muted);
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .input:focus, .select:focus {
+      border-color: var(--primary);
+      background: #ffffff;
+    }
+
+    .range-wrap {
+      display: flex;
+      align-items: center;
+      height: 40px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .filter-row-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .region-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .toggles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-label input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Results Header */
+    .results-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .results-title {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .results-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      background: var(--surface-muted);
+      color: var(--text);
+    }
+
+    /* 2027 打工仔請假攻略專區 */
+    .holiday-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    .holiday-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .holiday-title {
+      font-size: 16px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .holiday-title-tag {
+      font-size: 11px;
+      font-weight: 700;
+      background: #fef3c7;
+      color: #b45309;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .holiday-legend {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .hl-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    .holiday-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 10px;
+    }
+
+    .holiday-btn {
+      text-align: left;
+      border: 1.5px solid var(--border);
+      background: var(--surface-muted);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .holiday-btn:hover {
+      border-color: var(--primary);
+      background: #f0f9ff;
+    }
+
+    .holiday-btn.active {
+      border-color: var(--primary);
+      background: #e0f2fe;
+      box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.16);
+    }
+
+    .holiday-btn-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+    }
+
+    .holiday-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .holiday-ratio {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #fef3c7;
+      color: #b45309;
+      white-space: nowrap;
+    }
+
+    .holiday-btn.active .holiday-ratio {
+      background: #ea580c;
+      color: #ffffff;
+    }
+
+    .holiday-dates {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .holiday-detail-bar {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+      border: 1px solid #bfdbfe;
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .holiday-detail-bar.open {
+      display: flex;
+    }
+
+    .holiday-detail-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .day-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .day-chip {
+      min-width: 46px;
+      padding: 5px 7px;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 11px;
+      line-height: 1.25;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+
+    .day-chip.is-holiday {
+      background: #ffe4e6;
+      border-color: #fda4af;
+      color: #be123c;
+    }
+
+    .day-chip.is-leave {
+      background: #fef3c7;
+      border-color: #fcd34d;
+      color: #b45309;
+    }
+
+    .day-chip small {
+      display: block;
+      font-weight: 600;
+      font-size: 10px;
+      opacity: 0.85;
+    }
+
+    .holiday-quick-search {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .holiday-quick-search .input {
+      width: 210px;
+      height: 36px;
+      font-size: 13px;
+      background: #ffffff;
+    }
+
+    .badge-holiday {
+      background: #fef3c7;
+      color: #b45309;
+    }
+
+    /* 實抓前 3 名班次 */
+    .top-flights-box {
+      margin-top: 10px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #ffffff;
+      font-size: 12px;
+    }
+
+    .top-flights-title {
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .top-flight-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 3px 0;
+      border-top: 1px dashed var(--border);
+    }
+
+    .top-flight-row:first-of-type {
+      border-top: none;
+    }
+
+    .tf-main {
+      flex: 1;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .tf-meta {
+      color: var(--text-muted);
+    }
+
+    .tf-price {
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    /* 快取新鮮度燈號 */
+    .fresh-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .fresh-green { background: #dcfce7; color: #15803d; }
+    .fresh-amber { background: #fef3c7; color: #b45309; }
+    .fresh-stale { background: #f1f5f9; color: #be123c; }
+    .fresh-demo { background: #ede9fe; color: #6d28d9; }
+
+    .deal-card.is-stale {
+      border-style: dashed;
+      background: #fafafa;
+    }
+
+    .deal-card.is-unavailable {
+      background: #f8fafc;
+      border-style: dashed;
+    }
+
+    .badge-unavail {
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    .badge-far {
+      background: #ede9fe;
+      color: #6d28d9;
+    }
+
+    /* 行李一鍵切換 */
+    .baggage-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .baggage-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+      flex-wrap: wrap;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 7px 13px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .seg-btn:hover {
+      color: var(--text);
+    }
+
+    .seg-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.25);
+    }
+
+    .badge-bag-yes {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .badge-bag-no {
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .price-breakdown {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: -6px;
+      margin-bottom: 10px;
+    }
+
+    .notice-banner {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      border-radius: 12px;
+      padding: 11px 15px;
+      font-size: 12.5px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .notice-banner strong {
+      color: #78350f;
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    @media (max-width: 980px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .deal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      position: relative;
+    }
+
+    .deal-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .badge-deal {
+      background: var(--deal-soft);
+      color: var(--deal);
+    }
+
+    .badge-direct {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .badge-stop {
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .fav-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      color: #94a3b8;
+      flex-shrink: 0;
+      transition: all 0.15s;
+    }
+
+    .fav-btn.saved {
+      border-color: #fda4af;
+      background: #fff1f2;
+      color: var(--danger);
+    }
+
+    .route-title {
+      font-size: 19px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 2px;
+    }
+
+    .route-codes {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      padding: 10px 12px;
+      background: var(--surface-muted);
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .meta-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .meta-item span:last-child {
+      font-weight: 600;
+      color: var(--text);
+      text-align: right;
+    }
+
+    .price-box {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .price-main {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .price-current {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    .price-avg {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+
+    .cache-age {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 8px;
+    }
+
+    .btn {
+      height: 38px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      transition: all 0.15s;
+      border: none;
+    }
+
+    .btn-secondary {
+      background: var(--primary-soft);
+      color: var(--primary-hover);
+    }
+
+    .btn-secondary:hover {
+      background: #bae6fd;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    /* Empty State */
+    .empty-state {
+      grid-column: 1 / -1;
+      background: var(--surface);
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--text-secondary);
+    }
+
+    /* Architecture Info Banner */
+    .arch-box {
+      margin-top: 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+    }
+
+    .arch-box h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .arch-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .arch-step {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .arch-step strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--surface);
+      border-radius: 16px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 48px rgba(15, 23, 42, 0.25);
+      padding: 22px;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .modal-close {
+      border: none;
+      background: #f1f5f9;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      color: var(--text-secondary);
+    }
+
+    .calendar-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 4px;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 560px) {
+      .calendar-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .cal-day {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 6px;
+      text-align: center;
+      cursor: pointer;
+      background: var(--surface);
+      transition: all 0.12s;
+    }
+
+    .cal-day:hover {
+      border-color: var(--primary);
+    }
+
+    .cal-day.selected {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+    }
+
+    .cal-day.cheap {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+    }
+
+    .cal-day.peak {
+      background: #fff1f2;
+      border-color: #fecdd3;
+    }
+
+    .cal-date {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .cal-price {
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 2px;
+      color: var(--text);
+    }
+
+    .cal-day.cheap .cal-price {
+      color: var(--success);
+    }
+
+    .cal-day.peak .cal-price {
+      color: var(--danger);
+    }
+
+    .modal-footer {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .deeplink-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 系統狀態列：顯示定時快取機制 -->
+  <div class="topbar">
+    <div class="topbar-badge">
+      <span class="pulse-dot"></span>
+      <span id="cacheBadgeText">5 分鐘快取架構（免 AI · 支援 flights.json）</span>
+    </div>
+    <div class="topbar-meta">
+      <span>數據來源：<strong id="dataSourceMode">內建示範快照（請接入 scripts/update_flights.py 抓真價）</strong></span>
+      <span>上次更新：<strong id="lastUpdatedLabel">示範數據</strong></span>
+      <span>建議更新頻率：<strong>每 ≤ 5 分鐘 (SWR / Edge Cron)</strong></span>
+    </div>
+  </div>
+
+  <!-- Hero 區塊 -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="brand">
+            <span class="brand-icon">✈</span>
+            <span>FarePulse 平機票雷達</span>
+          </div>
+          <p class="hero-subtitle">
+            背景每 6 小時掃描未來 180 天熱門航線，將低於 30 天歷史均價的破盤票價整理成靜態快取；鎖定心水日期後一鍵跳轉比價網確認即時票價。
+          </p>
+        </div>
+
+        <div class="origin-switcher" role="tablist" aria-label="選擇出發機場">
+          <button class="origin-btn active" data-origin="HKG">🇭🇰 香港 HKG</button>
+          <button class="origin-btn" data-origin="TPE">🇹🇼 台北 TPE</button>
+          <button class="origin-btn" data-origin="SIN">🇸🇬 新加坡 SIN</button>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">目前顯示航線</div>
+          <div class="stat-value" id="statCount">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">超值特價（省 ≥25%）</div>
+          <div class="stat-value" id="statHotDeals">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">全場最低來回連稅</div>
+          <div class="stat-value" id="statLowest">-</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">我的追蹤清單</div>
+          <div class="stat-value" id="statSaved">0</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主內容 -->
+  <main class="main-wrap">
+    <div class="container">
+      <!-- 2027 打工仔請假攻略一鍵選時段 -->
+      <section class="holiday-panel" aria-label="2027 打工仔請假攻略一鍵選時段">
+        <div class="holiday-header">
+          <div class="holiday-title">
+            <span>🗓 2027 打工仔請假攻略・一鍵選連假搵機票</span>
+            <span class="holiday-title-tag">請最少假・飛最長程</span>
+          </div>
+          <div class="holiday-legend">
+            <span><i class="hl-dot" style="background:#f43f5e;"></i>紅日 / 週末假期</span>
+            <span><i class="hl-dot" style="background:#f59e0b;"></i>建議請假 (AL)</span>
+            <button class="btn-ghost" id="clearHolidayBtn" style="padding:4px 10px;font-size:12px;display:none;">顯示全部時段</button>
+          </div>
+        </div>
+
+        <div class="holiday-grid" id="holidayGrid"></div>
+
+        <!-- 選中假期後的日曆拆解 + 指定目的地直搜列 -->
+        <div class="holiday-detail-bar" id="holidayDetailBar">
+          <div class="holiday-detail-top">
+            <div>
+              <div id="holidayDetailTitle" style="font-size:15px;font-weight:800;color:var(--text);"></div>
+              <div id="holidayDetailSub" style="font-size:12px;color:var(--text-secondary);margin-top:2px;"></div>
+            </div>
+            <div class="deeplink-group">
+              <a id="holidayExploreGoogle" class="btn btn-primary" style="height:34px;padding:0 12px;font-size:12px;" href="#" target="_blank" rel="noopener noreferrer">
+                在 Google Flights 探索該時段全球平飛 ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="day-chips" id="holidayDayChips"></div>
+
+          <div class="holiday-quick-search">
+            <span style="font-size:12px;font-weight:700;color:var(--text-secondary);">想飛其他城市？直接套用此連假日期查即時價：</span>
+            <input id="holidayCustomDest" class="input" type="text" placeholder="輸入目的地代碼或城市（如 FUK、札幌）" />
+            <a id="holidayCustomGoogleBtn" class="btn btn-secondary" style="height:36px;padding:0 12px;font-size:12px;" href="#" target="_blank" rel="noopener noreferrer">Google Flights ↗</a>
+            <a id="holidayCustomSkyBtn" class="btn btn-primary" style="height:36px;padding:0 12px;font-size:12px;" href="#" target="_blank" rel="noopener noreferrer">Skyscanner ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 篩選器 -->
+      <section class="filter-panel" aria-label="機票篩選條件">
+        <!-- 一鍵選擇包行李或不包 -->
+        <div class="baggage-bar">
+          <div class="baggage-label">
+            <span>🧳 寄艙行李選項（一鍵重算實付總價）</span>
+          </div>
+          <div class="segmented" role="group" aria-label="行李選項">
+            <button type="button" class="seg-btn active" data-bag="all">全部票價（預設淨價）</button>
+            <button type="button" class="seg-btn" data-bag="noBag">🎒 不包寄艙（純手提最平）</button>
+            <button type="button" class="seg-btn" data-bag="withBag">🧳 包寄艙（含 20kg+ 總價比較）</button>
+          </div>
+        </div>
+
+        <div class="filter-row-top">
+          <div class="field-group">
+            <label for="searchInput">搜尋目的地城市 / 機場代碼 / 國家</label>
+            <input id="searchInput" class="input" type="text" placeholder="例如：東京、NRT、曼谷、倫敦..." />
+          </div>
+
+          <div class="field-group">
+            <label for="maxPriceRange">
+              <span>預算上限（來回連稅）</span>
+              <span id="maxPriceLabel">-</span>
+            </label>
+            <div class="range-wrap">
+              <input id="maxPriceRange" type="range" min="500" max="10000" step="100" value="10000" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="durationSelect">行程天數</label>
+            <select id="durationSelect" class="select">
+              <option value="all">不限天數</option>
+              <option value="short">快閃 3–4 日</option>
+              <option value="medium">精選 5–7 日</option>
+              <option value="long">深度 8 日以上</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="sortSelect">排序方式</label>
+            <select id="sortSelect" class="select">
+              <option value="discount">最抵折扣 % 優先</option>
+              <option value="priceAsc">價格由低至高</option>
+              <option value="dateAsc">出發日期由近至遠</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-row-bottom">
+          <div class="region-pills" id="regionPills">
+            <button class="pill active" data-region="all">全部地區</button>
+            <button class="pill" data-region="jpkr">日韓</button>
+            <button class="pill" data-region="sea">東南亞</button>
+            <button class="pill" data-region="twcn">兩岸 / 東亞</button>
+            <button class="pill" data-region="longhaul">歐美澳長線</button>
+          </div>
+
+          <div class="toggles">
+            <label class="checkbox-label">
+              <input type="checkbox" id="directOnlyCheck" />
+              只看直飛
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="hotDealOnlyCheck" />
+              只看破盤價 (≥25% off)
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="savedOnlyCheck" />
+              只看已追蹤
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- 價格差異原因說明條 -->
+      <div class="notice-banner" id="priceNoticeBanner">
+        <div>
+          <strong>💡 為何之前畫面價錢與 Google Flights 不同？</strong>
+          (1) 本頁本地開啟時預設讀取<strong>內建示範數據</strong>，必須部署並執行 <code>scripts/update_flights.py</code>（GitHub 開源 <code>fast-flights</code>）才會寫入真實報價；
+          (2) <strong>是否包寄艙行李</strong>（廉航來回加 20kg 常差 $500–$700+）與<strong>快取超過 5 分鐘</strong>（低價艙等被搶光）亦會導致價差。請點上方一鍵切換「包行李 / 不包」做同級比較！
+        </div>
+        <button class="btn-ghost" onclick="document.getElementById('priceNoticeBanner').style.display='none'" style="padding:4px 10px;font-size:12px;">知道了</button>
+      </div>
+
+      <!-- 結果列表標題 -->
+      <div class="results-header">
+        <div>
+          <h2 class="results-title" id="resultsTitle">從 香港 (HKG) 出發的平機票快取</h2>
+          <p class="results-sub">價格為快取時抓取之來回含稅參考價，點擊「前往確認即時價」可帶入日期直接比價</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn-ghost" id="refreshCacheBtn">🔄 重新讀取快取</button>
+          <button class="btn-ghost" id="resetBtn">重設篩選</button>
+        </div>
+      </div>
+
+      <!-- 機票卡片網格 -->
+      <section class="cards-grid" id="cardsGrid"></section>
+
+      <!-- 架構原理說明（如何做到 < 5 分鐘快取） -->
+      <section class="arch-box">
+        <h3>⚙ GitHub 開源方案：如何不用 Gemini API，把快取嚴格控制在 5 分鐘內？</h3>
+        <div class="arch-steps">
+          <div class="arch-step">
+            <strong>1. GitHub 開源抓價套件（免瀏覽器）</strong>
+            使用 GitHub 熱門專案 <code>AWeirdDev/flights</code> (<code>fast-flights</code>) 或 <code>punitarani/fli</code>，透過 Google Flights Protobuf / 內部接口直接抓取真實來回價與行李篩選，已整理成專案內的 <code>scripts/update_flights.py</code>。
+          </div>
+          <div class="arch-step">
+            <strong>2. 避開 GitHub Actions 排程延遲坑</strong>
+            GitHub Actions 原生 <code>cron: '*/5 * * * *'</code> 屬 best-effort，尖峰常延遲 10–30 分鐘。若要真 5 分鐘內更新，請用免費 <strong>Cloudflare Workers Cron (<code>*/5 * * * *</code>)</strong> 或 <code>cron-job.org</code> 透過 <code>repository_dispatch</code> 準時觸發。
+          </div>
+          <div class="arch-step">
+            <strong>3. 5 分鐘邊緣快取 (SWR 300s)</strong>
+            搭配 Cloudflare KV / Cache-Control <code>s-maxage=300, stale-while-revalidate=60</code>，或本地 FastAPI TTL=300 秒按需更新（如 <code>zspherez/flight-tracker</code>），保證熱門航線永遠 ≤ 5 分鐘。
+          </div>
+          <div class="arch-step">
+            <strong>4. 行李同級比較 + Deep Link</strong>
+            抓價時同步記錄「純手提淨價」與「含 20kg 寄艙總價」，避免拿廉航裸價跟傳統航空全包價誤比；點「確認即時價」再跳轉 Google Flights / Skyscanner 完成預訂。
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- 價格月曆 Modal -->
+  <div class="modal-backdrop" id="calendarModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle" style="font-size: 20px; font-weight: 800;">價格日曆</h3>
+          <p id="modalSubtitle" style="font-size: 13px; color: var(--text-muted); margin-top: 2px;"></p>
+        </div>
+        <button class="modal-close" id="closeModalBtn" aria-label="關閉">&times;</button>
+      </div>
+
+      <div class="calendar-legend">
+        <span><i class="legend-dot" style="background:#10b981;"></i>低於均價（推薦入手）</span>
+        <span><i class="legend-dot" style="background:#94a3b8;"></i>一般價格</span>
+        <span><i class="legend-dot" style="background:#f43f5e;"></i>熱門高價</span>
+      </div>
+
+      <div class="calendar-grid" id="calendarGrid"></div>
+
+      <div class="modal-footer">
+        <div>
+          <div style="font-size: 12px; color: var(--text-muted);">已選出發日與快取參考價</div>
+          <div id="selectedDateSummary" style="font-size: 15px; font-weight: 700; margin-top: 2px;">-</div>
+        </div>
+        <div class="deeplink-group">
+          <a id="modalGoogleLink" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Google Flights ↗</a>
+          <a id="modalSkyLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Skyscanner 查即時價 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./flights.js" onerror="void 0"></script>
+  <script>
+    /**
+     * 模擬 Cron 定時排程產出的靜態快取資料（實際部署時可改為 fetch('./flights.json')）
+     * 結構對應：routes + price_snapshots + 30天均價統計
+     */
+    const ORIGIN_META = {
+      HKG: { name: "香港", code: "HKG", currency: "HK$", currencyCode: "HKD", hl: "zh-HK", maxSlider: 10000, step: 100 },
+      TPE: { name: "台北", code: "TPE", currency: "NT$", currencyCode: "TWD", hl: "zh-TW", maxSlider: 38000, step: 500 },
+      SIN: { name: "新加坡", code: "SIN", currency: "S$", currencyCode: "SGD", hl: "en", maxSlider: 1800, step: 20 }
+    };
+
+    /**
+     * 2027 打工仔請假攻略（對照香港公眾假期連假組合）
+     */
+    const HOLIDAY_COMBOS = [
+      {
+        id: "cny-2027",
+        monthLabel: "2月 農曆新年",
+        ratioLabel: "請3放9",
+        start: "2027-02-06",
+        end: "2027-02-14",
+        totalDays: 9,
+        leaveDays: 3,
+        tip: "請 2/10(三)–2/12(五)，連放 9 日夠飛日本北海道或歐洲",
+        days: [
+          { label: "2/6", dow: "六", type: "holiday" },
+          { label: "2/7", dow: "日", type: "holiday" },
+          { label: "2/8", dow: "一", type: "holiday" },
+          { label: "2/9", dow: "二", type: "holiday" },
+          { label: "2/10", dow: "三", type: "leave" },
+          { label: "2/11", dow: "四", type: "leave" },
+          { label: "2/12", dow: "五", type: "leave" },
+          { label: "2/13", dow: "六", type: "holiday" },
+          { label: "2/14", dow: "日", type: "holiday" }
+        ]
+      },
+      {
+        id: "easter-2027",
+        monthLabel: "3/4月 復活節/清明",
+        ratioLabel: "請4放11",
+        start: "2027-03-26",
+        end: "2027-04-05",
+        totalDays: 11,
+        leaveDays: 4,
+        tip: "請 3/30(二)–4/2(五)，全年最長 11 日連假，睇櫻花或歐美澳首選",
+        days: [
+          { label: "3/26", dow: "五", type: "holiday" },
+          { label: "3/27", dow: "六", type: "holiday" },
+          { label: "3/28", dow: "日", type: "holiday" },
+          { label: "3/29", dow: "一", type: "holiday" },
+          { label: "3/30", dow: "二", type: "leave" },
+          { label: "3/31", dow: "三", type: "leave" },
+          { label: "4/1", dow: "四", type: "leave" },
+          { label: "4/2", dow: "五", type: "leave" },
+          { label: "4/3", dow: "六", type: "holiday" },
+          { label: "4/4", dow: "日", type: "holiday" },
+          { label: "4/5", dow: "一", type: "holiday" }
+        ]
+      },
+      {
+        id: "buddha-2027",
+        monthLabel: "5月 佛誕",
+        ratioLabel: "請1放4",
+        start: "2027-05-13",
+        end: "2027-05-16",
+        totalDays: 4,
+        leaveDays: 1,
+        tip: "只請 5/14(五) 1 日假即放 4 日，最適合快閃台北、曼谷、沖繩",
+        days: [
+          { label: "5/13", dow: "四", type: "holiday" },
+          { label: "5/14", dow: "五", type: "leave" },
+          { label: "5/15", dow: "六", type: "holiday" },
+          { label: "5/16", dow: "日", type: "holiday" }
+        ]
+      },
+      {
+        id: "dragon-2027",
+        monthLabel: "6月 端午節",
+        ratioLabel: "請2放5",
+        start: "2027-06-09",
+        end: "2027-06-13",
+        totalDays: 5,
+        leaveDays: 2,
+        tip: "請 6/10(四)–6/11(五)，5 日行程飛東京、大阪、首爾啱啱好",
+        days: [
+          { label: "6/9", dow: "三", type: "holiday" },
+          { label: "6/10", dow: "四", type: "leave" },
+          { label: "6/11", dow: "五", type: "leave" },
+          { label: "6/12", dow: "六", type: "holiday" },
+          { label: "6/13", dow: "日", type: "holiday" }
+        ]
+      },
+      {
+        id: "hksar-2027",
+        monthLabel: "7月 七一回歸",
+        ratioLabel: "請1放4",
+        start: "2027-07-01",
+        end: "2027-07-04",
+        totalDays: 4,
+        leaveDays: 1,
+        tip: "只請 7/2(五) 1 日假即放 4 日，暑假前搶先出發",
+        days: [
+          { label: "7/1", dow: "四", type: "holiday" },
+          { label: "7/2", dow: "五", type: "leave" },
+          { label: "7/3", dow: "六", type: "holiday" },
+          { label: "7/4", dow: "日", type: "holiday" }
+        ]
+      },
+      {
+        id: "midautumn-2027",
+        monthLabel: "9月 中秋節",
+        ratioLabel: "請1放4",
+        start: "2027-09-16",
+        end: "2027-09-19",
+        totalDays: 4,
+        leaveDays: 1,
+        tip: "只請 9/17(五) 1 日假，避開 10 月旺季高價的性價比短線之選",
+        days: [
+          { label: "9/16", dow: "四", type: "holiday" },
+          { label: "9/17", dow: "五", type: "leave" },
+          { label: "9/18", dow: "六", type: "holiday" },
+          { label: "9/19", dow: "日", type: "holiday" }
+        ]
+      },
+      {
+        id: "national-2027",
+        monthLabel: "10月 國慶/重陽",
+        ratioLabel: "請4放10",
+        start: "2027-10-01",
+        end: "2027-10-10",
+        totalDays: 10,
+        leaveDays: 4,
+        tip: "請 10/4(一)–10/7(四) 4 日即放 10 日，秋季賞楓或澳洲長途極佳",
+        days: [
+          { label: "10/1", dow: "五", type: "holiday" },
+          { label: "10/2", dow: "六", type: "holiday" },
+          { label: "10/3", dow: "日", type: "holiday" },
+          { label: "10/4", dow: "一", type: "leave" },
+          { label: "10/5", dow: "二", type: "leave" },
+          { label: "10/6", dow: "三", type: "leave" },
+          { label: "10/7", dow: "四", type: "leave" },
+          { label: "10/8", dow: "五", type: "holiday" },
+          { label: "10/9", dow: "六", type: "holiday" },
+          { label: "10/10", dow: "日", type: "holiday" }
+        ]
+      },
+      {
+        id: "xmas-2027",
+        monthLabel: "12月 聖誕/元旦",
+        ratioLabel: "請4放9",
+        start: "2027-12-25",
+        end: "2028-01-02",
+        totalDays: 9,
+        leaveDays: 4,
+        tip: "請 12/28(二)–12/31(五) 4 日，跨年連放 9 日去滑雪或歐洲聖誕市集",
+        days: [
+          { label: "12/25", dow: "六", type: "holiday" },
+          { label: "12/26", dow: "日", type: "holiday" },
+          { label: "12/27", dow: "一", type: "holiday" },
+          { label: "12/28", dow: "二", type: "leave" },
+          { label: "12/29", dow: "三", type: "leave" },
+          { label: "12/30", dow: "四", type: "leave" },
+          { label: "12/31", dow: "五", type: "leave" },
+          { label: "1/1", dow: "六", type: "holiday" },
+          { label: "1/2", dow: "日", type: "holiday" }
+        ]
+      }
+    ];
+
+    const CACHED_DEALS = [
+      // === HKG 香港出發 ===
+      {
+        id: "hkg-nrt",
+        origin: "HKG",
+        destCode: "NRT",
+        destCity: "東京成田",
+        country: "日本",
+        region: "jpkr",
+        airline: "HK Express (UO)",
+        direct: true,
+        departDate: "2027-01-14",
+        returnDate: "2027-01-19",
+        days: 5,
+        price: 1180,
+        avg30d: 1950,
+        cachedHoursAgo: 2
+      },
+      {
+        id: "hkg-kix",
+        origin: "HKG",
+        destCode: "KIX",
+        destCity: "大阪關西",
+        country: "日本",
+        region: "jpkr",
+        airline: "HK Express (UO)",
+        direct: true,
+        departDate: "2027-02-23",
+        returnDate: "2027-02-28",
+        days: 5,
+        price: 2090,
+        avg30d: 2950,
+        baggageIncluded: false,
+        baggageFee: 640,
+        topFlightsNoBag: [
+          { airline: "香港快運 (UO)", price: 2090, direct: true, stops: 0, time: "08:30 → 13:05" },
+          { airline: "樂桃航空 (MM)", price: 2518, direct: true, stops: 0, time: "01:45 → 06:10" }
+        ],
+        cachedHoursAgo: 0.05
+      },
+      {
+        id: "hkg-kix-mm",
+        origin: "HKG",
+        destCode: "KIX",
+        destCity: "大阪關西",
+        country: "日本",
+        region: "jpkr",
+        airline: "樂桃航空 (MM)",
+        direct: true,
+        departDate: "2027-02-23",
+        returnDate: "2027-02-28",
+        days: 5,
+        price: 2518,
+        avg30d: 3420,
+        baggageIncluded: false,
+        baggageFee: 620,
+        cachedHoursAgo: 0.05
+      },
+      {
+        id: "hkg-icn",
+        origin: "HKG",
+        destCode: "ICN",
+        destCity: "首爾仁川",
+        country: "韓國",
+        region: "jpkr",
+        airline: "大韓航空 (KE)",
+        direct: true,
+        departDate: "2027-01-19",
+        returnDate: "2027-01-23",
+        days: 4,
+        price: 1580,
+        avg30d: 2200,
+        cachedHoursAgo: 3
+      },
+      {
+        id: "hkg-bkk",
+        origin: "HKG",
+        destCode: "BKK",
+        destCity: "曼谷素萬那普",
+        country: "泰國",
+        region: "sea",
+        airline: "香港航空 (HX)",
+        direct: true,
+        departDate: "2027-01-08",
+        returnDate: "2027-01-12",
+        days: 4,
+        price: 920,
+        avg30d: 1480,
+        cachedHoursAgo: 1
+      },
+      {
+        id: "hkg-dad",
+        origin: "HKG",
+        destCode: "DAD",
+        destCity: "峴港",
+        country: "越南",
+        region: "sea",
+        airline: "HK Express (UO)",
+        direct: true,
+        departDate: "2027-03-04",
+        returnDate: "2027-03-08",
+        days: 4,
+        price: 790,
+        avg30d: 1290,
+        cachedHoursAgo: 4
+      },
+      {
+        id: "hkg-tpe",
+        origin: "HKG",
+        destCode: "TPE",
+        destCity: "台北桃園",
+        country: "台灣",
+        region: "twcn",
+        airline: "長榮航空 (BR)",
+        direct: true,
+        departDate: "2026-12-17",
+        returnDate: "2026-12-20",
+        days: 3,
+        price: 1090,
+        avg30d: 1450,
+        cachedHoursAgo: 2
+      },
+      {
+        id: "hkg-cts",
+        origin: "HKG",
+        destCode: "CTS",
+        destCity: "札幌新千歲",
+        country: "日本",
+        region: "jpkr",
+        airline: "國泰航空 (CX)",
+        direct: true,
+        departDate: "2027-03-10",
+        returnDate: "2027-03-17",
+        days: 7,
+        price: 3450,
+        avg30d: 4680,
+        cachedHoursAgo: 5
+      },
+      {
+        id: "hkg-lhr",
+        origin: "HKG",
+        destCode: "LHR",
+        destCity: "倫敦希斯路",
+        country: "英國",
+        region: "longhaul",
+        airline: "卡塔爾航空 (QR) · 轉機1次",
+        direct: false,
+        departDate: "2027-02-16",
+        returnDate: "2027-02-27",
+        days: 11,
+        price: 4390,
+        avg30d: 6450,
+        cachedHoursAgo: 3
+      },
+      {
+        id: "hkg-mel",
+        origin: "HKG",
+        destCode: "MEL",
+        destCity: "墨爾本",
+        country: "澳洲",
+        region: "longhaul",
+        airline: "澳洲航空 (QF)",
+        direct: true,
+        departDate: "2027-04-12",
+        returnDate: "2027-04-21",
+        days: 9,
+        price: 3890,
+        avg30d: 5300,
+        cachedHoursAgo: 6
+      },
+
+      // === 2027 打工仔連假快取航線 (HKG) ===
+      {
+        id: "hkg-cny-cts",
+        origin: "HKG",
+        destCode: "CTS",
+        destCity: "札幌新千歲",
+        country: "日本",
+        region: "jpkr",
+        airline: "國泰航空 (CX)",
+        direct: true,
+        departDate: "2027-02-06",
+        returnDate: "2027-02-14",
+        days: 8,
+        price: 4580,
+        avg30d: 6850,
+        cachedHoursAgo: 2,
+        holidayId: "cny-2027"
+      },
+      {
+        id: "hkg-cny-bkk",
+        origin: "HKG",
+        destCode: "BKK",
+        destCity: "曼谷素萬那普",
+        country: "泰國",
+        region: "sea",
+        airline: "泰國航空 (TG)",
+        direct: true,
+        departDate: "2027-02-07",
+        returnDate: "2027-02-13",
+        days: 6,
+        price: 1680,
+        avg30d: 2680,
+        cachedHoursAgo: 1,
+        holidayId: "cny-2027"
+      },
+      {
+        id: "hkg-cny-icn",
+        origin: "HKG",
+        destCode: "ICN",
+        destCity: "首爾仁川",
+        country: "韓國",
+        region: "jpkr",
+        airline: "韓亞航空 (OZ)",
+        direct: true,
+        departDate: "2027-02-06",
+        returnDate: "2027-02-13",
+        days: 7,
+        price: 2490,
+        avg30d: 3600,
+        cachedHoursAgo: 3,
+        holidayId: "cny-2027"
+      },
+      {
+        id: "hkg-easter-nrt",
+        origin: "HKG",
+        destCode: "NRT",
+        destCity: "東京成田（賞櫻季）",
+        country: "日本",
+        region: "jpkr",
+        airline: "全日空 (NH)",
+        direct: true,
+        departDate: "2027-03-26",
+        returnDate: "2027-04-04",
+        days: 9,
+        price: 3650,
+        avg30d: 5400,
+        cachedHoursAgo: 2,
+        holidayId: "easter-2027"
+      },
+      {
+        id: "hkg-easter-lhr",
+        origin: "HKG",
+        destCode: "LHR",
+        destCity: "倫敦希斯路",
+        country: "英國",
+        region: "longhaul",
+        airline: "阿聯酋航空 (EK) · 轉機1次",
+        direct: false,
+        departDate: "2027-03-26",
+        returnDate: "2027-04-05",
+        days: 10,
+        price: 4980,
+        avg30d: 7200,
+        cachedHoursAgo: 3,
+        holidayId: "easter-2027"
+      },
+      {
+        id: "hkg-easter-syd",
+        origin: "HKG",
+        destCode: "SYD",
+        destCity: "悉尼",
+        country: "澳洲",
+        region: "longhaul",
+        airline: "澳洲航空 (QF)",
+        direct: true,
+        departDate: "2027-03-27",
+        returnDate: "2027-04-05",
+        days: 9,
+        price: 4290,
+        avg30d: 6150,
+        cachedHoursAgo: 4,
+        holidayId: "easter-2027"
+      },
+      {
+        id: "hkg-buddha-tpe",
+        origin: "HKG",
+        destCode: "TPE",
+        destCity: "台北桃園",
+        country: "台灣",
+        region: "twcn",
+        airline: "中華航空 (CI)",
+        direct: true,
+        departDate: "2027-05-13",
+        returnDate: "2027-05-16",
+        days: 3,
+        price: 1120,
+        avg30d: 1620,
+        cachedHoursAgo: 2,
+        holidayId: "buddha-2027"
+      },
+      {
+        id: "hkg-buddha-oka",
+        origin: "HKG",
+        destCode: "OKA",
+        destCity: "沖繩那霸",
+        country: "日本",
+        region: "jpkr",
+        airline: "HK Express (UO)",
+        direct: true,
+        departDate: "2027-05-13",
+        returnDate: "2027-05-16",
+        days: 3,
+        price: 1290,
+        avg30d: 1980,
+        cachedHoursAgo: 2,
+        holidayId: "buddha-2027"
+      },
+      {
+        id: "hkg-buddha-cnx",
+        origin: "HKG",
+        destCode: "CNX",
+        destCity: "清邁",
+        country: "泰國",
+        region: "sea",
+        airline: "亞洲航空 (FD)",
+        direct: true,
+        departDate: "2027-05-13",
+        returnDate: "2027-05-16",
+        days: 3,
+        price: 980,
+        avg30d: 1490,
+        cachedHoursAgo: 3,
+        holidayId: "buddha-2027"
+      },
+      {
+        id: "hkg-dragon-kix",
+        origin: "HKG",
+        destCode: "KIX",
+        destCity: "大阪關西",
+        country: "日本",
+        region: "jpkr",
+        airline: "樂桃航空 (MM)",
+        direct: true,
+        departDate: "2027-06-09",
+        returnDate: "2027-06-13",
+        days: 4,
+        price: 1640,
+        avg30d: 2450,
+        cachedHoursAgo: 2,
+        holidayId: "dragon-2027"
+      },
+      {
+        id: "hkg-dragon-fuk",
+        origin: "HKG",
+        destCode: "FUK",
+        destCity: "福岡",
+        country: "日本",
+        region: "jpkr",
+        airline: "HK Express (UO)",
+        direct: true,
+        departDate: "2027-06-09",
+        returnDate: "2027-06-13",
+        days: 4,
+        price: 1420,
+        avg30d: 2100,
+        cachedHoursAgo: 1,
+        holidayId: "dragon-2027"
+      },
+      {
+        id: "hkg-dragon-pus",
+        origin: "HKG",
+        destCode: "PUS",
+        destCity: "釜山",
+        country: "韓國",
+        region: "jpkr",
+        airline: "釜山航空 (BX)",
+        direct: true,
+        departDate: "2027-06-09",
+        returnDate: "2027-06-13",
+        days: 4,
+        price: 1380,
+        avg30d: 2050,
+        cachedHoursAgo: 4,
+        holidayId: "dragon-2027"
+      },
+      {
+        id: "hkg-hksar-dad",
+        origin: "HKG",
+        destCode: "DAD",
+        destCity: "峴港",
+        country: "越南",
+        region: "sea",
+        airline: "HK Express (UO)",
+        direct: true,
+        departDate: "2027-07-01",
+        returnDate: "2027-07-04",
+        days: 3,
+        price: 990,
+        avg30d: 1580,
+        cachedHoursAgo: 2,
+        holidayId: "hksar-2027"
+      },
+      {
+        id: "hkg-hksar-bkk",
+        origin: "HKG",
+        destCode: "BKK",
+        destCity: "曼谷素萬那普",
+        country: "泰國",
+        region: "sea",
+        airline: "香港航空 (HX)",
+        direct: true,
+        departDate: "2027-07-01",
+        returnDate: "2027-07-04",
+        days: 3,
+        price: 1180,
+        avg30d: 1750,
+        cachedHoursAgo: 3,
+        holidayId: "hksar-2027"
+      },
+      {
+        id: "hkg-hksar-rmq",
+        origin: "HKG",
+        destCode: "RMQ",
+        destCity: "台中",
+        country: "台灣",
+        region: "twcn",
+        airline: "星宇航空 (JX)",
+        direct: true,
+        departDate: "2027-07-01",
+        returnDate: "2027-07-04",
+        days: 3,
+        price: 1050,
+        avg30d: 1480,
+        cachedHoursAgo: 2,
+        holidayId: "hksar-2027"
+      },
+      {
+        id: "hkg-midautumn-khh",
+        origin: "HKG",
+        destCode: "KHH",
+        destCity: "高雄",
+        country: "台灣",
+        region: "twcn",
+        airline: "中華航空 (CI)",
+        direct: true,
+        departDate: "2027-09-16",
+        returnDate: "2027-09-19",
+        days: 3,
+        price: 960,
+        avg30d: 1420,
+        cachedHoursAgo: 1,
+        holidayId: "midautumn-2027"
+      },
+      {
+        id: "hkg-midautumn-hnd",
+        origin: "HKG",
+        destCode: "HND",
+        destCity: "東京羽田",
+        country: "日本",
+        region: "jpkr",
+        airline: "日本航空 (JL)",
+        direct: true,
+        departDate: "2027-09-16",
+        returnDate: "2027-09-19",
+        days: 3,
+        price: 2290,
+        avg30d: 3250,
+        cachedHoursAgo: 2,
+        holidayId: "midautumn-2027"
+      },
+      {
+        id: "hkg-midautumn-dps",
+        origin: "HKG",
+        destCode: "DPS",
+        destCity: "峇里島",
+        country: "印尼",
+        region: "sea",
+        airline: "香港航空 (HX)",
+        direct: true,
+        departDate: "2027-09-16",
+        returnDate: "2027-09-19",
+        days: 3,
+        price: 1790,
+        avg30d: 2650,
+        cachedHoursAgo: 4,
+        holidayId: "midautumn-2027"
+      },
+      {
+        id: "hkg-national-cts",
+        origin: "HKG",
+        destCode: "CTS",
+        destCity: "札幌新千歲（紅葉）",
+        country: "日本",
+        region: "jpkr",
+        airline: "國泰航空 (CX)",
+        direct: true,
+        departDate: "2027-10-01",
+        returnDate: "2027-10-10",
+        days: 9,
+        price: 3980,
+        avg30d: 5800,
+        cachedHoursAgo: 2,
+        holidayId: "national-2027"
+      },
+      {
+        id: "hkg-national-mel",
+        origin: "HKG",
+        destCode: "MEL",
+        destCity: "墨爾本",
+        country: "澳洲",
+        region: "longhaul",
+        airline: "國泰航空 (CX)",
+        direct: true,
+        departDate: "2027-10-01",
+        returnDate: "2027-10-10",
+        days: 9,
+        price: 4180,
+        avg30d: 6100,
+        cachedHoursAgo: 3,
+        holidayId: "national-2027"
+      },
+      {
+        id: "hkg-national-cdg",
+        origin: "HKG",
+        destCode: "CDG",
+        destCity: "巴黎戴高樂",
+        country: "法國",
+        region: "longhaul",
+        airline: "法國航空 (AF)",
+        direct: true,
+        departDate: "2027-10-02",
+        returnDate: "2027-10-10",
+        days: 8,
+        price: 5280,
+        avg30d: 7600,
+        cachedHoursAgo: 5,
+        holidayId: "national-2027"
+      },
+      {
+        id: "hkg-xmas-nrt",
+        origin: "HKG",
+        destCode: "NRT",
+        destCity: "東京成田（跨年）",
+        country: "日本",
+        region: "jpkr",
+        airline: "香港航空 (HX)",
+        direct: true,
+        departDate: "2027-12-25",
+        returnDate: "2028-01-02",
+        days: 8,
+        price: 3690,
+        avg30d: 5600,
+        cachedHoursAgo: 2,
+        holidayId: "xmas-2027"
+      },
+      {
+        id: "hkg-xmas-icn",
+        origin: "HKG",
+        destCode: "ICN",
+        destCity: "首爾仁川（滑雪）",
+        country: "韓國",
+        region: "jpkr",
+        airline: "大韓航空 (KE)",
+        direct: true,
+        departDate: "2027-12-25",
+        returnDate: "2028-01-01",
+        days: 7,
+        price: 2890,
+        avg30d: 4200,
+        cachedHoursAgo: 3,
+        holidayId: "xmas-2027"
+      },
+      {
+        id: "hkg-xmas-fra",
+        origin: "HKG",
+        destCode: "FRA",
+        destCity: "法蘭克福（聖誕市集）",
+        country: "德國",
+        region: "longhaul",
+        airline: "漢莎航空 (LH)",
+        direct: true,
+        departDate: "2027-12-25",
+        returnDate: "2028-01-02",
+        days: 8,
+        price: 5490,
+        avg30d: 7900,
+        cachedHoursAgo: 4,
+        holidayId: "xmas-2027"
+      },
+
+      // === TPE 台北出發 ===
+      {
+        id: "tpe-oka",
+        origin: "TPE",
+        destCode: "OKA",
+        destCity: "沖繩那霸",
+        country: "日本",
+        region: "jpkr",
+        airline: "台灣虎航 (IT)",
+        direct: true,
+        departDate: "2027-01-12",
+        returnDate: "2027-01-16",
+        days: 4,
+        price: 4290,
+        avg30d: 6800,
+        cachedHoursAgo: 2
+      },
+      {
+        id: "tpe-nrt",
+        origin: "TPE",
+        destCode: "NRT",
+        destCity: "東京成田",
+        country: "日本",
+        region: "jpkr",
+        airline: "星宇航空 (JX)",
+        direct: true,
+        departDate: "2027-02-24",
+        returnDate: "2027-03-01",
+        days: 5,
+        price: 9800,
+        avg30d: 14200,
+        cachedHoursAgo: 1
+      },
+      {
+        id: "tpe-cnx",
+        origin: "TPE",
+        destCode: "CNX",
+        destCity: "清邁",
+        country: "泰國",
+        region: "sea",
+        airline: "亞洲航空 (FD)",
+        direct: true,
+        departDate: "2027-01-18",
+        returnDate: "2027-01-23",
+        days: 5,
+        price: 4850,
+        avg30d: 7200,
+        cachedHoursAgo: 4
+      },
+      {
+        id: "tpe-pus",
+        origin: "TPE",
+        destCode: "PUS",
+        destCity: "釜山",
+        country: "韓國",
+        region: "jpkr",
+        airline: "釜山航空 (BX)",
+        direct: true,
+        departDate: "2027-01-07",
+        returnDate: "2027-01-11",
+        days: 4,
+        price: 4600,
+        avg30d: 6300,
+        cachedHoursAgo: 3
+      },
+      {
+        id: "tpe-lax",
+        origin: "TPE",
+        destCode: "LAX",
+        destCity: "洛杉磯",
+        country: "美國",
+        region: "longhaul",
+        airline: "中華航空 (CI)",
+        direct: true,
+        departDate: "2027-03-08",
+        returnDate: "2027-03-19",
+        days: 11,
+        price: 21500,
+        avg30d: 31800,
+        cachedHoursAgo: 5
+      },
+
+      // === SIN 新加坡出發 ===
+      {
+        id: "sin-bkk",
+        origin: "SIN",
+        destCode: "BKK",
+        destCity: "曼谷",
+        country: "泰國",
+        region: "sea",
+        airline: "酷航 (TR)",
+        direct: true,
+        departDate: "2027-01-15",
+        returnDate: "2027-01-19",
+        days: 4,
+        price: 168,
+        avg30d: 260,
+        cachedHoursAgo: 2
+      },
+      {
+        id: "sin-dps",
+        origin: "SIN",
+        destCode: "DPS",
+        destCity: "峇里島",
+        country: "印尼",
+        region: "sea",
+        airline: "新加坡航空 (SQ)",
+        direct: true,
+        departDate: "2027-02-11",
+        returnDate: "2027-02-16",
+        days: 5,
+        price: 295,
+        avg30d: 410,
+        cachedHoursAgo: 3
+      },
+      {
+        id: "sin-kix",
+        origin: "SIN",
+        destCode: "KIX",
+        destCity: "大阪關西",
+        country: "日本",
+        region: "jpkr",
+        airline: "酷航 (TR)",
+        direct: true,
+        departDate: "2027-03-02",
+        returnDate: "2027-03-09",
+        days: 7,
+        price: 460,
+        avg30d: 690,
+        cachedHoursAgo: 4
+      },
+      {
+        id: "sin-cdg",
+        origin: "SIN",
+        destCode: "CDG",
+        destCity: "巴黎戴高樂",
+        country: "法國",
+        region: "longhaul",
+        airline: "阿聯酋航空 (EK) · 轉機1次",
+        direct: false,
+        departDate: "2027-04-05",
+        returnDate: "2027-04-16",
+        days: 11,
+        price: 890,
+        avg30d: 1280,
+        cachedHoursAgo: 5
+      }
+    ];
+
+    // 狀態管理
+    let activeDeals = [...CACHED_DEALS];
+    let isLiveData = false; // true 表示已載入 flights.json / flights.js 真實快取
+    const LCC_AIRLINE_RE = /\((UO|MM|FD|IT|TR|BX|HX|3K|AK|Z2|5J)\)/i;
+    const DEFAULT_BAG_FEE = { HKG: 620, TPE: 2400, SIN: 110 };
+
+    const state = {
+      origin: "HKG",
+      holidayId: "all",
+      baggageMode: "all", // 'all' | 'noBag' | 'withBag'
+      search: "",
+      region: "all",
+      maxPrice: ORIGIN_META.HKG.maxSlider,
+      duration: "all",
+      sort: "discount",
+      directOnly: false,
+      hotDealOnly: false,
+      savedOnly: false,
+      savedIds: JSON.parse(localStorage.getItem("farepulse_saved") || "[]")
+    };
+
+    // DOM 元素
+    const baggageBtns = document.querySelectorAll(".seg-btn");
+    const dataSourceMode = document.getElementById("dataSourceMode");
+    const lastUpdatedLabel = document.getElementById("lastUpdatedLabel");
+    const holidayGrid = document.getElementById("holidayGrid");
+    const clearHolidayBtn = document.getElementById("clearHolidayBtn");
+    const holidayDetailBar = document.getElementById("holidayDetailBar");
+    const holidayDetailTitle = document.getElementById("holidayDetailTitle");
+    const holidayDetailSub = document.getElementById("holidayDetailSub");
+    const holidayDayChips = document.getElementById("holidayDayChips");
+    const holidayExploreGoogle = document.getElementById("holidayExploreGoogle");
+    const holidayCustomDest = document.getElementById("holidayCustomDest");
+    const holidayCustomGoogleBtn = document.getElementById("holidayCustomGoogleBtn");
+    const holidayCustomSkyBtn = document.getElementById("holidayCustomSkyBtn");
+
+    const originBtns = document.querySelectorAll(".origin-btn");
+    const regionPills = document.querySelectorAll(".pill");
+    const searchInput = document.getElementById("searchInput");
+    const maxPriceRange = document.getElementById("maxPriceRange");
+    const maxPriceLabel = document.getElementById("maxPriceLabel");
+    const durationSelect = document.getElementById("durationSelect");
+    const sortSelect = document.getElementById("sortSelect");
+    const directOnlyCheck = document.getElementById("directOnlyCheck");
+    const hotDealOnlyCheck = document.getElementById("hotDealOnlyCheck");
+    const savedOnlyCheck = document.getElementById("savedOnlyCheck");
+    const refreshCacheBtn = document.getElementById("refreshCacheBtn");
+    const resetBtn = document.getElementById("resetBtn");
+    const cardsGrid = document.getElementById("cardsGrid");
+    const resultsTitle = document.getElementById("resultsTitle");
+
+    const statCount = document.getElementById("statCount");
+    const statHotDeals = document.getElementById("statHotDeals");
+    const statLowest = document.getElementById("statLowest");
+    const statSaved = document.getElementById("statSaved");
+
+    // Modal DOM
+    const calendarModal = document.getElementById("calendarModal");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalSubtitle = document.getElementById("modalSubtitle");
+    const calendarGrid = document.getElementById("calendarGrid");
+    const selectedDateSummary = document.getElementById("selectedDateSummary");
+    const modalGoogleLink = document.getElementById("modalGoogleLink");
+    const modalSkyLink = document.getElementById("modalSkyLink");
+
+    function calcDiscountPct(price, avg) {
+      return Math.round(((avg - price) / avg) * 100);
+    }
+
+    function isBaggageIncluded(deal) {
+      if (typeof deal.baggageIncluded === "boolean") return deal.baggageIncluded;
+      return !LCC_AIRLINE_RE.test(deal.airline || "");
+    }
+
+    function getBaggageFee(deal) {
+      if (isBaggageIncluded(deal)) return 0;
+      if (typeof deal.baggageFee === "number") return deal.baggageFee;
+      return DEFAULT_BAG_FEE[deal.origin] || 600;
+    }
+
+    function getDisplayPrice(deal) {
+      const base = deal.price;
+      if (state.baggageMode === "withBag") {
+        return typeof deal.priceWithBag === "number" ? deal.priceWithBag : base + getBaggageFee(deal);
+      }
+      return base;
+    }
+
+    function getDisplayAvg(deal) {
+      if (state.baggageMode === "withBag" && !isBaggageIncluded(deal)) {
+        return deal.avg30d + getBaggageFee(deal);
+      }
+      return deal.avg30d;
+    }
+
+    function getCacheAgeMinutes(deal) {
+      if (deal && deal.cachedAt) {
+        return Math.max(0, Math.round((Date.now() - new Date(deal.cachedAt).getTime()) / 60000));
+      }
+      if (deal && typeof deal.cachedHoursAgo === "number") {
+        return Math.max(0, Math.round(deal.cachedHoursAgo * 60));
+      }
+      return null;
+    }
+
+    function freshnessLevel(mins) {
+      if (mins === null) return "stale";
+      if (mins <= 5) return "green";
+      if (mins <= 15) return "amber";
+      return "stale";
+    }
+
+    function renderFreshnessBadge(deal) {
+      // 非真實快取（內建示範）不顯示綠燈，避免誤導
+      if (!isLiveData) return `<span class="fresh-badge fresh-demo">🧪 示範數據·非實時</span>`;
+      const mins = getCacheAgeMinutes(deal);
+      const level = freshnessLevel(mins);
+      if (level === "green") return `<span class="fresh-badge fresh-green">🟢 ${mins} 分鐘前</span>`;
+      if (level === "amber") return `<span class="fresh-badge fresh-amber">🟡 ${mins} 分鐘前·留意浮動</span>`;
+      return `<span class="fresh-badge fresh-stale">⚪ 已逢 ${mins === null ? "?" : mins} 分鐘·價錢可能變動</span>`;
+    }
+
+    function formatCacheAge(deal) {
+      if (deal && deal.cachedAt) {
+        const mins = Math.max(1, Math.round((Date.now() - new Date(deal.cachedAt).getTime()) / 60000));
+        if (mins < 60) return `${mins} 分鐘前快取`;
+        return `${Math.round(mins / 60)} 小時前快取`;
+      }
+      const hoursAgo = deal && deal.cachedHoursAgo;
+      if (typeof hoursAgo !== "number") return "快取中";
+      const mins = Math.max(1, Math.round(hoursAgo * 60));
+      if (mins < 60) return `${mins} 分鐘前快取`;
+      return `${Math.round(hoursAgo)} 小時前快取`;
+    }
+
+    function formatPrice(amount, originCode) {
+      const meta = ORIGIN_META[originCode];
+      return `${meta.currency}${amount.toLocaleString("en-US")}`;
+    }
+
+    function addDays(dateStr, days) {
+      const d = new Date(dateStr + "T00:00:00");
+      d.setDate(d.getDate() + days);
+      return d.toISOString().slice(0, 10);
+    }
+
+    // 建構外部比價深層連結（跳轉才由對方系統做即時價格確認）
+    function buildDeepLinks(origin, destCode, departDate, returnDate, deal = null) {
+      const meta = ORIGIN_META[origin] || ORIGIN_META.HKG;
+      const localeQs = `&curr=${meta.currencyCode}&hl=${meta.hl}`;
+      let googleUrl = `https://www.google.com/travel/flights?q=${encodeURIComponent(
+        `Flights to ${destCode} from ${origin} on ${departDate} through ${returnDate}`
+      )}${localeQs}`;
+      // 若有抓價腳本產出的精準連結（含 tfs / curr / hl / 行李條件），直接使用，確保點過去條件與抓價當下一致
+      if (deal) {
+        const exact = state.baggageMode === "withBag" ? deal.googleUrlWithBag : deal.googleUrlNoBag;
+        if (exact) googleUrl = exact;
+      }
+      const yymmddOut = departDate.replaceAll("-", "").slice(2);
+      const yymmddIn = returnDate.replaceAll("-", "").slice(2);
+      const skyUrl = `https://www.skyscanner.com.hk/transport/flights/${origin.toLowerCase()}/${destCode.toLowerCase()}/${yymmddOut}/${yymmddIn}/`;
+      return { googleUrl, skyUrl };
+    }
+
+    function syncPriceSliderToOrigin() {
+      const meta = ORIGIN_META[state.origin];
+      maxPriceRange.min = meta.step * 2;
+      maxPriceRange.max = meta.maxSlider;
+      maxPriceRange.step = meta.step;
+      state.maxPrice = meta.maxSlider;
+      maxPriceRange.value = meta.maxSlider;
+      updatePriceLabel();
+    }
+
+    function updatePriceLabel() {
+      const meta = ORIGIN_META[state.origin];
+      maxPriceLabel.textContent =
+        state.maxPrice >= meta.maxSlider
+          ? "不限預算"
+          : `${formatPrice(state.maxPrice, state.origin)} 以下`;
+    }
+
+    function toggleSave(id) {
+      const idx = state.savedIds.indexOf(id);
+      if (idx === -1) {
+        state.savedIds.push(id);
+      } else {
+        state.savedIds.splice(idx, 1);
+      }
+      localStorage.setItem("farepulse_saved", JSON.stringify(state.savedIds));
+      render();
+    }
+
+    function getActiveHoliday() {
+      if (state.holidayId === "all") return null;
+      return HOLIDAY_COMBOS.find((h) => h.id === state.holidayId) || null;
+    }
+
+    function doesDealMatchHoliday(deal, holiday) {
+      if (!holiday) return true;
+      if (deal.holidayId === holiday.id) return true;
+      return deal.departDate >= holiday.start && deal.returnDate <= holiday.end;
+    }
+
+    function selectHoliday(holidayId) {
+      state.holidayId = state.holidayId === holidayId ? "all" : holidayId;
+      renderHolidayPanel();
+      render();
+    }
+
+    function updateHolidayCustomLinks() {
+      const holiday = getActiveHoliday();
+      if (!holiday) return;
+
+      const rawDest = holidayCustomDest.value.trim();
+      const destQuery = rawDest || "Tokyo";
+      const googleCustomUrl = `https://www.google.com/travel/flights?q=${encodeURIComponent(
+        `Flights to ${destQuery} from ${state.origin} on ${holiday.start} through ${holiday.end}`
+      )}&curr=${ORIGIN_META[state.origin].currencyCode}&hl=${ORIGIN_META[state.origin].hl}`;
+      holidayCustomGoogleBtn.href = googleCustomUrl;
+
+      // 若輸入 3 碼機場代碼則直接組 Skyscanner 航線頁，否則帶入全域探索
+      const codeMatch = rawDest.toUpperCase().match(/^[A-Z]{3}$/);
+      const yymmddOut = holiday.start.replaceAll("-", "").slice(2);
+      const yymmddIn = holiday.end.replaceAll("-", "").slice(2);
+      holidayCustomSkyBtn.href = codeMatch
+        ? `https://www.skyscanner.com.hk/transport/flights/${state.origin.toLowerCase()}/${codeMatch[0].toLowerCase()}/${yymmddOut}/${yymmddIn}/`
+        : `https://www.skyscanner.com.hk/transport/flights/${state.origin.toLowerCase()}/everywhere/${yymmddOut}/${yymmddIn}/`;
+    }
+
+    function renderHolidayPanel() {
+      holidayGrid.innerHTML = HOLIDAY_COMBOS.map((h) => {
+        const isActive = state.holidayId === h.id;
+        return `
+          <button
+            type="button"
+            class="holiday-btn ${isActive ? "active" : ""}"
+            onclick="selectHoliday('${h.id}')"
+          >
+            <div class="holiday-btn-top">
+              <span class="holiday-name">${h.monthLabel}</span>
+              <span class="holiday-ratio">${h.ratioLabel}</span>
+            </div>
+            <div class="holiday-dates">${h.start.slice(5)} ～ ${h.end.slice(5)}（共 ${h.totalDays} 日）</div>
+          </button>
+        `;
+      }).join("");
+
+      const active = getActiveHoliday();
+      clearHolidayBtn.style.display = active ? "inline-flex" : "none";
+
+      if (!active) {
+        holidayDetailBar.classList.remove("open");
+        return;
+      }
+
+      holidayDetailBar.classList.add("open");
+      holidayDetailTitle.textContent = `🎯 已鎖定：${active.monthLabel}（${active.ratioLabel} · ${active.start} ～ ${active.end}）`;
+      holidayDetailSub.textContent = active.tip;
+
+      holidayDayChips.innerHTML = active.days
+        .map(
+          (d) => `
+            <div class="day-chip ${d.type === "leave" ? "is-leave" : "is-holiday"}">
+              <div>${d.label} (${d.dow})</div>
+              <small>${d.type === "leave" ? "請假" : "假期"}</small>
+            </div>
+          `
+        )
+        .join("");
+
+      holidayExploreGoogle.href = `https://www.google.com/travel/flights?q=${encodeURIComponent(
+        `Flights from ${state.origin} on ${active.start} through ${active.end}`
+      )}&curr=${ORIGIN_META[state.origin].currencyCode}&hl=${ORIGIN_META[state.origin].hl}`;
+      updateHolidayCustomLinks();
+    }
+
+    function isUnavailable(deal) {
+      return deal.price == null || deal.status === "unavailable";
+    }
+
+    function isFarFuture(deal) {
+      const ahead = (new Date(deal.departDate + "T00:00:00").getTime() - Date.now()) / 86400000;
+      return ahead > 330;
+    }
+
+    function getFilteredDeals() {
+      const q = state.search.trim().toLowerCase();
+      const activeHoliday = getActiveHoliday();
+
+      const list = activeDeals.filter((item) => {
+        if (item.origin !== state.origin) return false;
+        if (!doesDealMatchHoliday(item, activeHoliday)) return false;
+        if (state.region !== "all" && item.region !== state.region) return false;
+        if (state.savedOnly && !state.savedIds.includes(item.id)) return false;
+
+        if (state.duration === "short" && (item.days < 3 || item.days > 4)) return false;
+        if (state.duration === "medium" && (item.days < 5 || item.days > 7)) return false;
+        if (state.duration === "long" && item.days < 8) return false;
+
+        if (q) {
+          const haystack = `${item.destCity} ${item.destCode} ${item.country} ${item.airline || ""}`.toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+
+        // 無即時報價（遠期未開賣 / 本輪抓不到）：不參與價格類篩選，但保留顯示以便直查
+        if (isUnavailable(item)) {
+          if (state.directOnly || state.hotDealOnly) return false;
+          return true;
+        }
+
+        // 行李模式過濾：noBag 只篩選不包寄艙行李的純淨價票；withBag 全部改以含行李總價比較
+        const bagInc = isBaggageIncluded(item);
+        if (state.baggageMode === "noBag" && bagInc) return false;
+
+        const effPrice = getDisplayPrice(item);
+        const effAvg = getDisplayAvg(item);
+
+        if (effPrice > state.maxPrice) return false;
+        if (state.directOnly && !item.direct) return false;
+        if (state.hotDealOnly && calcDiscountPct(effPrice, effAvg) < 25) return false;
+        return true;
+      });
+
+      list.sort((a, b) => {
+        const ua = isUnavailable(a);
+        const ub = isUnavailable(b);
+        if (ua !== ub) return ua ? 1 : -1; // 無報價排最後
+        if (ua && ub) return a.departDate.localeCompare(b.departDate);
+        const pa = getDisplayPrice(a);
+        const pb = getDisplayPrice(b);
+        if (state.sort === "priceAsc") return pa - pb;
+        if (state.sort === "dateAsc") return a.departDate.localeCompare(b.departDate);
+        return calcDiscountPct(pb, getDisplayAvg(b)) - calcDiscountPct(pa, getDisplayAvg(a));
+      });
+
+      return list;
+    }
+
+    function renderTopFlights(deal) {
+      const rows = state.baggageMode === "withBag" ? deal.topFlightsWithBag : deal.topFlightsNoBag;
+      if (!Array.isArray(rows) || rows.length === 0) return "";
+      const label = state.baggageMode === "withBag" ? "含 1 件寄艙" : "不含寄艙";
+      const items = rows
+        .slice(0, 3)
+        .map(
+          (f) => `
+            <div class="top-flight-row">
+              <span class="tf-main">${f.airline}${f.time ? ` · ${f.time}` : ""}</span>
+              <span class="tf-meta">${f.direct ? "直飛" : `轉機${f.stops || 1}次`}</span>
+              <span class="tf-price">${formatPrice(f.price, deal.origin)}</span>
+            </div>`
+        )
+        .join("");
+      return `<div class="top-flights-box"><div class="top-flights-title">🔍 實抓前 3 名班次（${label}）</div>${items}</div>`;
+    }
+
+    function render() {
+      const originMeta = ORIGIN_META[state.origin];
+      const activeHoliday = getActiveHoliday();
+      const bagSuffix =
+        state.baggageMode === "noBag"
+          ? " · 🎒 不包寄艙純淨價"
+          : state.baggageMode === "withBag"
+          ? " · 🧳 含寄艙行李總價"
+          : "";
+
+      resultsTitle.textContent = activeHoliday
+        ? `從 ${originMeta.name} (${originMeta.code}) 出發・${activeHoliday.monthLabel}（${activeHoliday.ratioLabel}）${bagSuffix}`
+        : `從 ${originMeta.name} (${originMeta.code}) 出發的平機票快取${bagSuffix}`;
+
+      const deals = getFilteredDeals();
+      const priced = deals.filter((d) => !isUnavailable(d));
+      const hotCount = priced.filter((d) => calcDiscountPct(getDisplayPrice(d), getDisplayAvg(d)) >= 25).length;
+      const lowestPrice = priced.length ? Math.min(...priced.map((d) => getDisplayPrice(d))) : null;
+
+      statCount.textContent = deals.length;
+      statHotDeals.textContent = hotCount;
+      statLowest.textContent = lowestPrice !== null ? formatPrice(lowestPrice, state.origin) : "-";
+      statSaved.textContent = state.savedIds.length;
+
+      if (!deals.length) {
+        const skyEverywhereUrl = activeHoliday
+          ? `https://www.skyscanner.com.hk/transport/flights/${state.origin.toLowerCase()}/everywhere/${activeHoliday.start.replaceAll("-", "").slice(2)}/${activeHoliday.end.replaceAll("-", "").slice(2)}/`
+          : null;
+        cardsGrid.innerHTML = `
+          <div class="empty-state">
+            <div style="font-size: 28px; margin-bottom: 8px;">🔎</div>
+            <div style="font-weight: 700; font-size: 16px; margin-bottom: 6px;">目前快取尚未收錄符合此組合的航線</div>
+            <div style="font-size: 13px; margin-bottom: 14px;">
+              ${activeHoliday ? `此出發地暫無符合目前行李/預算條件的 ${activeHoliday.monthLabel} 本地快取樣本，但你可以直接一鍵查該連假即時全球票價` : "試試切換行李選項、放寬預算上限或重設篩選條件"}
+            </div>
+            ${skyEverywhereUrl ? `<a class="btn btn-primary" style="padding:0 16px;" href="${skyEverywhereUrl}" target="_blank" rel="noopener noreferrer">Skyscanner 探索 ${activeHoliday.start} ～ ${activeHoliday.end} 全球機票 ↗</a>` : ""}
+          </div>
+        `;
+        return;
+      }
+
+      cardsGrid.innerHTML = deals
+        .map((deal) => {
+          const isSaved = state.savedIds.includes(deal.id);
+          const matchedHoliday = HOLIDAY_COMBOS.find((h) => doesDealMatchHoliday(deal, h));
+          const links = buildDeepLinks(deal.origin, deal.destCode, deal.departDate, deal.returnDate, deal);
+          const favBtn = `
+                  <button
+                    class="fav-btn ${isSaved ? "saved" : ""}"
+                    onclick="toggleSave('${deal.id}')"
+                    title="${isSaved ? "取消追蹤" : "加入追蹤清單"}"
+                    aria-label="追蹤此航線"
+                  >
+                    ${isSaved ? "♥" : "♡"}
+                  </button>`;
+
+          // ---- 無即時報價（遠期未開賣 / 本輪抓不到）：誠實顯示，不放假價錢 ----
+          if (isUnavailable(deal)) {
+            const badge = deal.saleStatus === "unreleased" ? "⏳ 尚未開放訂位" : "⚠ 暫無即時報價";
+            return `
+            <article class="deal-card is-unavailable">
+              <div>
+                <div class="card-top">
+                  <div class="badges">
+                    <span class="badge badge-unavail">${badge}</span>
+                    ${matchedHoliday ? `<span class="badge badge-holiday">🗓 ${matchedHoliday.ratioLabel}</span>` : ""}
+                  </div>
+                  ${favBtn}
+                </div>
+                <div class="route-title">${deal.destCity} <span style="font-size:13px;font-weight:500;color:var(--text-muted)">· ${deal.country}</span></div>
+                <div class="route-codes">${deal.origin} ➔ ${deal.destCode}</div>
+                <div class="meta-list">
+                  <div class="meta-item">
+                    <span>去回日期</span>
+                    <span>${deal.departDate} ～ ${deal.returnDate} (${deal.days}日)</span>
+                  </div>
+                </div>
+                <div class="price-breakdown" style="margin-top:0;">${deal.statusNote || "暫無即時報價，請直接前往 Google Flights 確認"}</div>
+              </div>
+              <div class="card-actions" style="grid-template-columns:1fr;">
+                <a class="btn btn-primary" href="${links.googleUrl}" target="_blank" rel="noopener noreferrer">前往 Google Flights 直查 ↗</a>
+              </div>
+            </article>`;
+          }
+
+          const effPrice = getDisplayPrice(deal);
+          const effAvg = getDisplayAvg(deal);
+          const discount = calcDiscountPct(effPrice, effAvg);
+          const bagInc = isBaggageIncluded(deal);
+          const bagFee = getBaggageFee(deal);
+          const bagLive = deal.baggagePriceSource === "live";
+          const stale = isLiveData && getCacheAgeMinutes(deal) > 15;
+          const farBadge = isFarFuture(deal) || deal.saleStatus === "unreleased";
+
+          const bagBadgeHtml = bagInc
+            ? `<span class="badge badge-bag-yes">🧳 含寄艙行李</span>`
+            : state.baggageMode === "withBag"
+            ? `<span class="badge badge-bag-yes">🧳 ${bagLive ? "實抓含1件寄艙" : "已加購寄艙(估)"}</span>`
+            : `<span class="badge badge-bag-no">🎒 不包寄艙</span>`;
+
+          let breakdownText;
+          if (bagLive) {
+            breakdownText = bagInc
+              ? "✅ Google Flights 實抓：此班次價格已含寄艙行李"
+              : state.baggageMode === "withBag"
+              ? "✅ Google Flights 實抓含 1 件寄艙價"
+              : `純手提價 · 實抓含寄艙價 ${formatPrice(deal.priceWithBag, deal.origin)}`;
+          } else if (bagInc) {
+            breakdownText = "✅ 傳統航空票價已含手提 + 20-23kg 寄艙行李";
+          } else if (state.baggageMode === "withBag") {
+            breakdownText = `含來回寄艙【估算】：淨票價 ${formatPrice(deal.price, deal.origin)} + 行李約 ${formatPrice(bagFee, deal.origin)}`;
+          } else {
+            breakdownText = `純手提價 · 加購來回寄艙【估算】約 ${formatPrice(deal.price + bagFee, deal.origin)}`;
+          }
+
+          return `
+            <article class="deal-card ${stale ? "is-stale" : ""}">
+              <div>
+                <div class="card-top">
+                  <div class="badges">
+                    <span class="badge badge-deal">🔥 省 ${discount}%</span>
+                    <span class="badge ${deal.direct ? "badge-direct" : "badge-stop"}">
+                      ${deal.direct ? "直飛" : "轉機"}
+                    </span>
+                    ${bagBadgeHtml}
+                    ${matchedHoliday ? `<span class="badge badge-holiday">🗓 ${matchedHoliday.ratioLabel}</span>` : ""}
+                    ${farBadge ? `<span class="badge badge-far">⏳ 遠期參考（多數廉航未開賣）</span>` : ""}
+                  </div>
+                  ${favBtn}
+                </div>
+
+                <div class="route-title">${deal.destCity} <span style="font-size:13px;font-weight:500;color:var(--text-muted)">· ${deal.country}</span></div>
+                <div class="route-codes">${deal.origin} ➔ ${deal.destCode}</div>
+
+                <div class="meta-list">
+                  <div class="meta-item">
+                    <span>去回日期</span>
+                    <span>${deal.departDate} ～ ${deal.returnDate} (${deal.days}日)</span>
+                  </div>
+                  <div class="meta-item">
+                    <span>參考航空</span>
+                    <span>${deal.airline}</span>
+                  </div>
+                </div>
+                ${renderTopFlights(deal)}
+              </div>
+
+              <div>
+                <div class="price-box">
+                  <div class="price-main">
+                    <span class="price-current">${formatPrice(effPrice, deal.origin)}</span>
+                    <span class="price-avg">${formatPrice(effAvg, deal.origin)}</span>
+                  </div>
+                  ${renderFreshnessBadge(deal)}
+                </div>
+                <div class="price-breakdown">${breakdownText}</div>
+
+                <div class="card-actions">
+                  <button class="btn btn-secondary" onclick="openCalendarModal('${deal.id}')">
+                    📅 價格日曆
+                  </button>
+                  <a class="btn btn-primary" href="${links.googleUrl}" target="_blank" rel="noopener noreferrer">
+                    確認即時價 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    // 產生模擬的 28 天快取價格日曆（真實系統可直接從 price_snapshots 讀出每日最低價）
+    function generateCalendarDays(deal) {
+      const baseDate = new Date(deal.departDate + "T00:00:00");
+      baseDate.setDate(baseDate.getDate() - 6);
+      const list = [];
+      const effPrice = getDisplayPrice(deal);
+      const effAvg = getDisplayAvg(deal);
+
+      // 利用確定性偽隨機，保證每次打開同一航線月曆價格一致
+      let seed = deal.id.split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+      const nextRand = () => {
+        seed = (seed * 9301 + 49297) % 233280;
+        return seed / 233280;
+      };
+
+      for (let i = 0; i < 28; i++) {
+        const d = new Date(baseDate);
+        d.setDate(baseDate.getDate() + i);
+        const dateStr = d.toISOString().slice(0, 10);
+        const dayOfWeek = d.getDay();
+        const isBestDate = dateStr === deal.departDate;
+
+        let factor = 1 + (nextRand() * 0.48 - 0.12);
+        if (dayOfWeek === 5 || dayOfWeek === 6) factor += 0.14; // 週五六略貴
+        const estPrice = isBestDate
+          ? effPrice
+          : Math.round((effPrice * factor) / 10) * 10;
+
+        let tier = "normal";
+        if (estPrice <= effPrice * 1.1) tier = "cheap";
+        else if (estPrice >= effAvg * 0.95) tier = "peak";
+
+        list.push({ dateStr, estPrice, tier, isBestDate });
+      }
+      return list;
+    }
+
+    function openCalendarModal(dealId) {
+      const deal = activeDeals.find((d) => d.id === dealId);
+      if (!deal) return;
+
+      const bagLabel = state.baggageMode === "withBag" || isBaggageIncluded(deal) ? "含寄艙行李" : "純手提淨價";
+      modalTitle.textContent = `${deal.origin} ➔ ${deal.destCity} (${deal.destCode}) 快取價格月曆`;
+      modalSubtitle.textContent = `以停留 ${deal.days} 天計算（${bagLabel}）· 過去 30 天均價 ${formatPrice(getDisplayAvg(deal), deal.origin)}`;
+
+      const days = generateCalendarDays(deal);
+      calendarGrid.innerHTML = "";
+
+      function selectDay(dayObj, el) {
+        document.querySelectorAll(".cal-day").forEach((n) => n.classList.remove("selected"));
+        el.classList.add("selected");
+
+        const retDate = addDays(dayObj.dateStr, deal.days);
+        const links = buildDeepLinks(deal.origin, deal.destCode, dayObj.dateStr, retDate);
+
+        selectedDateSummary.textContent = `${dayObj.dateStr} 出發 ～ ${retDate} 回程 · ${formatPrice(dayObj.estPrice, deal.origin)}`;
+        modalGoogleLink.href = links.googleUrl;
+        modalSkyLink.href = links.skyUrl;
+      }
+
+      days.forEach((dayObj, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `cal-day ${dayObj.tier === "cheap" ? "cheap" : dayObj.tier === "peak" ? "peak" : ""}`;
+        btn.innerHTML = `
+          <div class="cal-date">${dayObj.dateStr.slice(5)}</div>
+          <div class="cal-price">${formatPrice(dayObj.estPrice, deal.origin)}</div>
+        `;
+        btn.addEventListener("click", () => selectDay(dayObj, btn));
+        calendarGrid.appendChild(btn);
+
+        if (dayObj.isBestDate || (idx === 0 && !days.some((x) => x.isBestDate))) {
+          selectDay(dayObj, btn);
+        }
+      });
+
+      calendarModal.classList.add("open");
+    }
+
+    function closeCalendarModal() {
+      calendarModal.classList.remove("open");
+    }
+
+    // 事件綁定
+    baggageBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        baggageBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.baggageMode = btn.dataset.bag;
+        render();
+      });
+    });
+
+    clearHolidayBtn.addEventListener("click", () => {
+      state.holidayId = "all";
+      renderHolidayPanel();
+      render();
+    });
+
+    holidayCustomDest.addEventListener("input", updateHolidayCustomLinks);
+
+    originBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        originBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.origin = btn.dataset.origin;
+        syncPriceSliderToOrigin();
+        renderHolidayPanel();
+        render();
+      });
+    });
+
+    regionPills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        regionPills.forEach((p) => p.classList.remove("active"));
+        pill.classList.add("active");
+        state.region = pill.dataset.region;
+        render();
+      });
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      render();
+    });
+
+    maxPriceRange.addEventListener("input", (e) => {
+      state.maxPrice = Number(e.target.value);
+      updatePriceLabel();
+      render();
+    });
+
+    durationSelect.addEventListener("change", (e) => {
+      state.duration = e.target.value;
+      render();
+    });
+
+    sortSelect.addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      render();
+    });
+
+    directOnlyCheck.addEventListener("change", (e) => {
+      state.directOnly = e.target.checked;
+      render();
+    });
+
+    hotDealOnlyCheck.addEventListener("change", (e) => {
+      state.hotDealOnly = e.target.checked;
+      render();
+    });
+
+    savedOnlyCheck.addEventListener("change", (e) => {
+      state.savedOnly = e.target.checked;
+      render();
+    });
+
+    resetBtn.addEventListener("click", () => {
+      state.holidayId = "all";
+      state.baggageMode = "all";
+      state.search = "";
+      state.region = "all";
+      state.duration = "all";
+      state.sort = "discount";
+      state.directOnly = false;
+      state.hotDealOnly = false;
+      state.savedOnly = false;
+
+      searchInput.value = "";
+      durationSelect.value = "all";
+      sortSelect.value = "discount";
+      directOnlyCheck.checked = false;
+      hotDealOnlyCheck.checked = false;
+      savedOnlyCheck.checked = false;
+      regionPills.forEach((p) => p.classList.toggle("active", p.dataset.region === "all"));
+      baggageBtns.forEach((b) => b.classList.toggle("active", b.dataset.bag === "all"));
+
+      syncPriceSliderToOrigin();
+      renderHolidayPanel();
+      render();
+    });
+
+    closeModalBtn.addEventListener("click", closeCalendarModal);
+    calendarModal.addEventListener("click", (e) => {
+      if (e.target === calendarModal) closeCalendarModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeCalendarModal();
+    });
+
+    refreshCacheBtn.addEventListener("click", () => {
+      tryLoadLiveSnapshot(true);
+    });
+
+    // 若透過 HTTP(S) 部署且存在 flights.json（由 5 分鐘排程產出），自動載入最新快取
+    function applyLivePayload(payload, sourceLabel) {
+      if (!payload || !Array.isArray(payload.deals) || payload.deals.length === 0) return false;
+      activeDeals = payload.deals;
+      isLiveData = true;
+      dataSourceMode.textContent = sourceLabel;
+      const notice = document.getElementById("priceNoticeBanner");
+      if (notice) notice.style.display = "none";
+      if (payload.generatedAt) {
+        const dt = new Date(payload.generatedAt);
+        const diffMin = Math.max(0, Math.round((Date.now() - dt.getTime()) / 60000));
+        const lvl = freshnessLevel(diffMin);
+        const dot = lvl === "green" ? "🟢" : lvl === "amber" ? "🟡" : "⚪";
+        lastUpdatedLabel.textContent = `${dot} ${dt.toLocaleString("zh-HK")}（${diffMin} 分鐘前）`;
+      }
+      render();
+      return true;
+    }
+
+    async function tryLoadLiveSnapshot(isManual = false) {
+      if (window.__FAREPULSE_LIVE__ && applyLivePayload(window.__FAREPULSE_LIVE__, "即時快取快照 (flights.js · fast-flights)")) {
+        return;
+      }
+      if (location.protocol === "file:") {
+        if (isManual) alert("目前以 file:// 開啟且未偵測到 flights.js，請部署至 GitHub Pages 後讀取 flights.json。");
+        return;
+      }
+      try {
+        const res = await fetch(`./flights.json?v=${Date.now()}`);
+        if (!res.ok) {
+          if (isManual) alert("尚未找到 flights.json，請先到 GitHub Actions 執行一次 Update Flight Deals。");
+          return;
+        }
+        const payload = await res.json();
+        applyLivePayload(payload, "即時快取快照 (flights.json · fast-flights)");
+      } catch (_) {
+        if (isManual) alert("讀取 flights.json 失敗，請確認檔案是否已生成。");
+      }
+    }
+
+    // 初始化
+    syncPriceSliderToOrigin();
+    renderHolidayPanel();
+    render();
+    tryLoadLiveSnapshot(false);
+  </script>
+</body>
+</html>
