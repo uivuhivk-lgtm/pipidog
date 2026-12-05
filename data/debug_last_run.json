@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:27:02.573294+00:00",
+  "generatedAt": "2026-12-05T07:49:30.458838+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -69,51 +69,11 @@
     },
     "hkg-cny-cts": {
       "noBag": {
-        "bestCount": 11,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 5752,
-        "rawSamples": [
-          "1:10 AM | – | 9:35 AM | Jetstar | 7 hr 25 min | HKG–CTS | 1 stop | 1 hr 30 min NRT | 275 kg CO2e | -13% emissions | HK$9,414 | round trip",
-          "9:15 AM | – | 3:00 PM | Greater Bay Airlines | 4 hr 45 min | HKG–CTS | Nonstop | 240 kg CO2e | -24% emissions | HK$12,519 | round trip",
-          "10:25 AM | – | 4:00 PM | Cathay PacificJAL | 4 hr 35 min | HKG–CTS | Nonstop | 275 kg CO2e | -13% emissions | HK$15,017 | round trip",
-          "9:10 AM | – | 2:50 PM | Cathay PacificJAL | 4 hr 40 min | HKG–CTS | Nonstop | 266 kg CO2e | -16% emissions | HK$15,359 | round trip",
-          "9:15 PM | – | 4:50 PM+1 | Cebu Pacific | 18 hr 35 min | HKG–CTS | 1 stop | 11 hr 5 min MNL | 319 kg CO2e | Avg emissions | HK$5,752 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "捷星航空 (JQ)",
-            "airlineRaw": "Jetstar",
-            "price": 9414,
-            "priceRaw": "HK$9,414",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": false,
-            "stops": 1,
-            "time": "01:10 → 09:35"
-          },
-          {
-            "airline": "大灣區航空 (HB)",
-            "airlineRaw": "Greater Bay Airlines",
-            "price": 12519,
-            "priceRaw": "HK$12,519",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "09:15 → 15:00"
-          },
-          {
-            "airline": "Cathay PacificJAL",
-            "airlineRaw": "Cathay PacificJAL",
-            "price": 15017,
-            "priceRaw": "HK$15,017",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:25 → 16:00"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,
@@ -200,51 +160,11 @@
     },
     "hkg-dragon-fuk": {
       "noBag": {
-        "bestCount": 11,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 3493,
-        "rawSamples": [
-          "10:55 AM | – | 3:20 PM | Hong Kong Express | 3 hr 25 min | HKG–FUK | Nonstop | 144 kg CO2e | -37% emissions | HK$4,043 | round trip",
-          "8:30 AM | – | 1:00 PM | Greater Bay Airlines | 3 hr 30 min | HKG–FUK | Nonstop | 177 kg CO2e | -23% emissions | HK$4,064 | round trip",
-          "11:00 AM | – | 3:30 PM | Cathay PacificJAL | 3 hr 30 min | HKG–FUK | Nonstop | 155 kg CO2e | -33% emissions | HK$4,484 | round trip",
-          "9:15 PM | – | 7:00 PM+1 | Cebu Pacific | 20 hr 45 min | HKG–FUK | 1 stop | 14 hr 30 min MNL | 234 kg CO2e | Avg emissions | HK$3,493 | round trip",
-          "1:40 AM | – | 7:00 PM | Trinity Airways | 16 hr 20 min | HKG–FUK | 1 stop | 11 hr 40 min PUS | 221 kg CO2e | Avg emissions | HK$3,540 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 4043,
-            "priceRaw": "HK$4,043",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:55 → 15:20"
-          },
-          {
-            "airline": "大灣區航空 (HB)",
-            "airlineRaw": "Greater Bay Airlines",
-            "price": 4064,
-            "priceRaw": "HK$4,064",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "08:30 → 13:00"
-          },
-          {
-            "airline": "Cathay PacificJAL",
-            "airlineRaw": "Cathay PacificJAL",
-            "price": 4484,
-            "priceRaw": "HK$4,484",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "11:00 → 15:30"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,
@@ -253,86 +173,12 @@
     },
     "hkg-hksar-dad": {
       "noBag": {
-        "bestCount": 9,
-        "cheapestCount": 9,
-        "cheapestBadgePrice": 1851,
-        "rawSamples": [
-          "8:25 AM | – | 9:20 AM | Hong Kong Express | 1 hr 55 min | HKG–DAD | Nonstop | 71 kg CO2e | Avg emissions | HK$1,851 | round trip",
-          "10:10 AM | – | 11:05 AM | Hong Kong Express | 1 hr 55 min | HKG–DAD | Nonstop | 71 kg CO2e | Avg emissions | HK$1,851 | round trip",
-          "4:30 PM | – | 5:25 PM | Hong Kong Express | 1 hr 55 min | HKG–DAD | Nonstop | 71 kg CO2e | Avg emissions | HK$2,051 | round trip",
-          "10:25 PM | – | 1:25 PM+1 | Philippine Airlines | 16 hr | HKG–DAD | 1 stop | 11 hr 25 min MNL | 262 kg CO2e | +254% emissions | HK$3,100 | round trip",
-          "12:55 PM | – | 6:10 PM | THAI | 6 hr 15 min | HKG–DAD | 1 stop | 1 hr 45 min BKK | 282 kg CO2e | +281% emissions | HK$3,692 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1851,
-            "priceRaw": "HK$1,851",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "08:25 → 09:20"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1851,
-            "priceRaw": "HK$1,851",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:10 → 11:05"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2051,
-            "priceRaw": "HK$2,051",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:30 → 17:25"
-          }
-        ],
-        "cheapestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1851,
-            "priceRaw": "HK$1,851",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "08:25 → 09:20"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1851,
-            "priceRaw": "HK$1,851",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:10 → 11:05"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2051,
-            "priceRaw": "HK$2,051",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:30 → 17:25"
-          }
-        ]
+        "bestCount": 0,
+        "cheapestCount": 0,
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,

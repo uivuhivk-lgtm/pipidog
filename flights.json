@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:27:02.573919+00:00",
+  "generatedAt": "2026-12-05T07:49:30.459332+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -25,7 +25,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-02-23%20through%202027-02-28&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-02-23%20through%202027-02-28&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:22:09.779079+00:00"
+      "cachedAt": "2026-12-05T07:44:01.196920+00:00"
     },
     {
       "id": "hkg-nrt",
@@ -49,7 +49,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-01-14%20through%202027-01-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-01-14%20through%202027-01-19&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:22:27.959307+00:00"
+      "cachedAt": "2026-12-05T07:44:19.552447+00:00"
     },
     {
       "id": "hkg-bkk",
@@ -73,7 +73,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-01-08%20through%202027-01-12&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-01-08%20through%202027-01-12&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:22:46.263211+00:00"
+      "cachedAt": "2026-12-05T07:44:37.787717+00:00"
     },
     {
       "id": "hkg-icn",
@@ -97,7 +97,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-01-19%20through%202027-01-23&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-01-19%20through%202027-01-23&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:23:04.473166+00:00"
+      "cachedAt": "2026-12-05T07:44:55.999821+00:00"
     },
     {
       "id": "hkg-tpe",
@@ -121,7 +121,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202026-12-17%20through%202026-12-20&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202026-12-17%20through%202026-12-20&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:23:22.674459+00:00"
+      "cachedAt": "2026-12-05T07:45:14.212337+00:00"
     },
     {
       "id": "hkg-cny-cts",
@@ -219,7 +219,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:23:47.090480+00:00"
+      "cachedAt": "2026-12-05T07:45:50.689664+00:00"
     },
     {
       "id": "hkg-easter-nrt",
@@ -244,7 +244,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:24:05.258092+00:00"
+      "cachedAt": "2026-12-05T07:46:08.976764+00:00"
     },
     {
       "id": "hkg-easter-syd",
@@ -269,7 +269,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:24:23.424910+00:00"
+      "cachedAt": "2026-12-05T07:46:27.352965+00:00"
     },
     {
       "id": "hkg-buddha-tpe",
@@ -294,7 +294,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:24:41.585936+00:00"
+      "cachedAt": "2026-12-05T07:46:45.553666+00:00"
     },
     {
       "id": "hkg-buddha-oka",
@@ -319,7 +319,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:24:59.907587+00:00"
+      "cachedAt": "2026-12-05T07:47:03.959566+00:00"
     },
     {
       "id": "hkg-dragon-kix",
@@ -344,7 +344,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-06-09%20through%202027-06-13&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-06-09%20through%202027-06-13&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:25:18.089105+00:00"
+      "cachedAt": "2026-12-05T07:47:22.232631+00:00"
     },
     {
       "id": "hkg-dragon-fuk",
@@ -537,7 +537,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:25:49.193929+00:00"
+      "cachedAt": "2026-12-05T07:48:16.870960+00:00"
     },
     {
       "id": "hkg-national-cts",
@@ -562,7 +562,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:26:07.345271+00:00"
+      "cachedAt": "2026-12-05T07:48:35.176283+00:00"
     },
     {
       "id": "hkg-xmas-nrt",
@@ -587,7 +587,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-05T06:26:25.525350+00:00"
+      "cachedAt": "2026-12-05T07:48:53.382375+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -611,7 +611,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:26:43.751106+00:00"
+      "cachedAt": "2026-12-05T07:49:11.627570+00:00"
     },
     {
       "id": "sin-bkk",
@@ -635,7 +635,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "statusNote": "本輪暫無即時報價，請直接前往 Google Flights 確認",
-      "cachedAt": "2026-12-05T06:27:01.938150+00:00"
+      "cachedAt": "2026-12-05T07:49:29.822056+00:00"
     }
   ]
 }
