@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-05T15:20:48.536856+00:00",
+  "generatedAt": "2026-12-05T16:12:44.398062+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -94,7 +94,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-02-23%20through%202027-02-28&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-02-23%20through%202027-02-28&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:18:22.724407+00:00",
+      "cachedAt": "2026-12-05T16:08:57.141347+00:00",
       "avg30d": 2090
     },
     {
@@ -282,7 +282,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-01-08%20through%202027-01-12&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-01-08%20through%202027-01-12&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:18:35.215179+00:00",
+      "cachedAt": "2026-12-05T16:09:21.855996+00:00",
       "avg30d": 1483
     },
     {
@@ -470,7 +470,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202026-12-17%20through%202026-12-20&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202026-12-17%20through%202026-12-20&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:18:47.963446+00:00",
+      "cachedAt": "2026-12-05T16:09:47.247405+00:00",
       "avg30d": 1537
     },
     {
@@ -496,13 +496,6 @@ window.__FAREPULSE_LIVE__ = {
       "baggageFee": 620,
       "topFlightsNoBag": [
         {
-          "airline": "捷星航空 (JQ)",
-          "price": 7134,
-          "direct": false,
-          "stops": 1,
-          "time": "01:10 → 09:35"
-        },
-        {
           "airline": "大灣區航空 (HB)",
           "price": 12519,
           "direct": true,
@@ -515,6 +508,13 @@ window.__FAREPULSE_LIVE__ = {
           "direct": true,
           "stops": 0,
           "time": "09:10 → 14:50"
+        },
+        {
+          "airline": "Cathay PacificJAL",
+          "price": 13559,
+          "direct": true,
+          "stops": 0,
+          "time": "10:25 → 16:00"
         }
       ],
       "topFlightsCheapest": [
@@ -534,10 +534,10 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "捷星航空 (JQ)",
-          "price": 7023,
+          "price": 7064,
           "direct": false,
           "stops": 1,
-          "time": "01:10 → 08:40"
+          "time": "01:10 → 16:30"
         }
       ],
       "topFlightsWithBag": [
@@ -557,15 +557,15 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "捷星航空 (JQ) (加寄艙估)",
-          "price": 7643,
+          "price": 7684,
           "direct": false,
           "stops": 1,
-          "time": "01:10 → 08:40"
+          "time": "01:10 → 16:30"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:18:54.165897+00:00",
+      "cachedAt": "2026-12-05T16:09:53.721504+00:00",
       "avg30d": 5752
     },
     {
@@ -605,7 +605,7 @@ window.__FAREPULSE_LIVE__ = {
           "time": "20:30 → 22:25"
         },
         {
-          "airline": "國泰航空 (CX)",
+          "airline": "Cathay PacificBangkok Airways",
           "price": 4270,
           "direct": true,
           "stops": 0,
@@ -660,7 +660,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:19:00.644888+00:00",
+      "cachedAt": "2026-12-05T16:10:00.263406+00:00",
       "avg30d": 2833
     },
     {
@@ -755,7 +755,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:19:06.874980+00:00",
+      "cachedAt": "2026-12-05T16:10:06.794406+00:00",
       "avg30d": 3873
     },
     {
@@ -1230,8 +1230,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20FUK%20on%202027-06-09%20through%202027-06-13&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20FUK%20on%202027-06-09%20through%202027-06-13&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:19:37.972665+00:00",
-      "avg30d": 3457
+      "cachedAt": "2026-12-05T16:11:26.223990+00:00",
+      "avg30d": 3429
     },
     {
       "id": "hkg-hksar-dad",
@@ -1325,7 +1325,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20DAD%20on%202027-07-01%20through%202027-07-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20DAD%20on%202027-07-01%20through%202027-07-04&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:19:44.086849+00:00",
+      "cachedAt": "2026-12-05T16:11:32.470010+00:00",
       "avg30d": 1851
     },
     {
@@ -1420,7 +1420,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:19:50.185653+00:00",
+      "cachedAt": "2026-12-05T16:11:38.754818+00:00",
       "avg30d": 2467
     },
     {
@@ -1515,7 +1515,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-05T15:20:03.042048+00:00",
+      "cachedAt": "2026-12-05T16:11:58.323786+00:00",
       "avg30d": 6923
     },
     {
@@ -1541,7 +1541,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-05T15:20:21.185999+00:00"
+      "cachedAt": "2026-12-05T16:12:16.582937+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1634,7 +1634,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
-      "cachedAt": "2026-12-05T15:20:27.480315+00:00",
+      "cachedAt": "2026-12-05T16:12:23.208670+00:00",
       "avg30d": 13267
     },
     {
@@ -1728,7 +1728,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
-      "cachedAt": "2026-12-05T15:20:47.893258+00:00",
+      "cachedAt": "2026-12-05T16:12:43.756087+00:00",
       "avg30d": 316
     }
   ]
