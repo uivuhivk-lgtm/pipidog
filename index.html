@@ -1392,9 +1392,9 @@
      * 結構對應：routes + price_snapshots + 30天均價統計
      */
     const ORIGIN_META = {
-      HKG: { name: "香港", code: "HKG", currency: "HK$", currencyCode: "HKD", hl: "zh-HK", maxSlider: 10000, step: 100 },
-      TPE: { name: "台北", code: "TPE", currency: "NT$", currencyCode: "TWD", hl: "zh-TW", maxSlider: 38000, step: 500 },
-      SIN: { name: "新加坡", code: "SIN", currency: "S$", currencyCode: "SGD", hl: "en", maxSlider: 1800, step: 20 }
+      HKG: { name: "香港", code: "HKG", currency: "HK$", currencyCode: "HKD", gl: "HK", hl: "zh-HK", maxSlider: 10000, step: 100 },
+      TPE: { name: "台北", code: "TPE", currency: "NT$", currencyCode: "TWD", gl: "TW", hl: "zh-TW", maxSlider: 38000, step: 500 },
+      SIN: { name: "新加坡", code: "SIN", currency: "S$", currencyCode: "SGD", gl: "SG", hl: "en", maxSlider: 1800, step: 20 }
     };
 
     /**
@@ -2405,7 +2405,7 @@
       const level = freshnessLevel(mins);
       if (level === "green") return `<span class="fresh-badge fresh-green">🟢 ${mins} 分鐘前</span>`;
       if (level === "amber") return `<span class="fresh-badge fresh-amber">🟡 ${mins} 分鐘前·留意浮動</span>`;
-      return `<span class="fresh-badge fresh-stale">⚪ 已逢 ${mins === null ? "?" : mins} 分鐘·價錢可能變動</span>`;
+      return `<span class="fresh-badge fresh-stale">⚪ 已逾 ${mins === null ? "?" : mins} 分鐘·價錢可能變動</span>`;
     }
 
     function formatCacheAge(deal) {
@@ -2435,9 +2435,9 @@
     // 建構外部比價深層連結（跳轉才由對方系統做即時價格確認）
     function buildDeepLinks(origin, destCode, departDate, returnDate, deal = null) {
       const meta = ORIGIN_META[origin] || ORIGIN_META.HKG;
-      const localeQs = `&curr=${meta.currencyCode}&hl=${meta.hl}`;
+      const localeQs = `&curr=${meta.currencyCode}&gl=${meta.gl}&hl=${meta.hl}`;
       let googleUrl = `https://www.google.com/travel/flights?q=${encodeURIComponent(
-        `Flights to ${destCode} from ${origin} on ${departDate} through ${returnDate}`
+        `Flights from ${origin} to ${destCode} on ${departDate} through ${returnDate}`
       )}${localeQs}`;
       // 若有抓價腳本產出的精準連結（含 tfs / curr / hl / 行李條件），直接使用，確保點過去條件與抓價當下一致
       if (deal) {
@@ -2502,9 +2502,10 @@
 
       const rawDest = holidayCustomDest.value.trim();
       const destQuery = rawDest || "Tokyo";
+      const meta = ORIGIN_META[state.origin];
       const googleCustomUrl = `https://www.google.com/travel/flights?q=${encodeURIComponent(
-        `Flights to ${destQuery} from ${state.origin} on ${holiday.start} through ${holiday.end}`
-      )}&curr=${ORIGIN_META[state.origin].currencyCode}&hl=${ORIGIN_META[state.origin].hl}`;
+        `Flights from ${state.origin} to ${destQuery} on ${holiday.start} through ${holiday.end}`
+      )}&curr=${meta.currencyCode}&gl=${meta.gl}&hl=${meta.hl}`;
       holidayCustomGoogleBtn.href = googleCustomUrl;
 
       // 若輸入 3 碼機場代碼則直接組 Skyscanner 航線頁，否則帶入全域探索
@@ -2557,9 +2558,10 @@
         )
         .join("");
 
+      const meta = ORIGIN_META[state.origin];
       holidayExploreGoogle.href = `https://www.google.com/travel/flights?q=${encodeURIComponent(
         `Flights from ${state.origin} on ${active.start} through ${active.end}`
-      )}&curr=${ORIGIN_META[state.origin].currencyCode}&hl=${ORIGIN_META[state.origin].hl}`;
+      )}&curr=${meta.currencyCode}&gl=${meta.gl}&hl=${meta.hl}`;
       updateHolidayCustomLinks();
     }
 
@@ -2626,9 +2628,10 @@
     }
 
     function renderTopFlights(deal) {
-      const rows = state.baggageMode === "withBag" ? deal.topFlightsWithBag : deal.topFlightsNoBag;
+      const hasBagRows = state.baggageMode === "withBag" && Array.isArray(deal.topFlightsWithBag) && deal.topFlightsWithBag.length > 0;
+      const rows = hasBagRows ? deal.topFlightsWithBag : deal.topFlightsNoBag;
       if (!Array.isArray(rows) || rows.length === 0) return "";
-      const label = state.baggageMode === "withBag" ? "含 1 件寄艙" : "不含寄艙";
+      const label = hasBagRows ? "含寄艙" : "Google「最佳」分頁實抓";
       const items = rows
         .slice(0, 3)
         .map(
@@ -2640,7 +2643,7 @@
             </div>`
         )
         .join("");
-      return `<div class="top-flights-box"><div class="top-flights-title">🔍 實抓前 3 名班次（${label}）</div>${items}</div>`;
+      return `<div class="top-flights-box"><div class="top-flights-title">🔍 前 3 名班次（${label}）</div>${items}</div>`;
     }
 
     function render() {
@@ -2743,19 +2746,26 @@
             ? `<span class="badge badge-bag-yes">🧳 ${bagLive ? "實抓含1件寄艙" : "已加購寄艙(估)"}</span>`
             : `<span class="badge badge-bag-no">🎒 不包寄艙</span>`;
 
+          const cheapestHint =
+            state.baggageMode !== "withBag" &&
+            typeof deal.cheapestTabPrice === "number" &&
+            deal.cheapestTabPrice < deal.price
+              ? `💡「最便宜」分頁可低至 ${formatPrice(deal.cheapestTabPrice, deal.origin)} · `
+              : "";
+
           let breakdownText;
           if (bagLive) {
             breakdownText = bagInc
-              ? "✅ Google Flights 實抓：此班次價格已含寄艙行李"
+              ? `${cheapestHint}✅ Google Flights 實抓：此班次價格已含寄艙行李`
               : state.baggageMode === "withBag"
               ? "✅ Google Flights 實抓含 1 件寄艙價"
-              : `純手提價 · 實抓含寄艙價 ${formatPrice(deal.priceWithBag, deal.origin)}`;
+              : `${cheapestHint}純手提價 · 實抓含寄艙價 ${formatPrice(deal.priceWithBag, deal.origin)}`;
           } else if (bagInc) {
-            breakdownText = "✅ 傳統航空票價已含手提 + 20-23kg 寄艙行李";
+            breakdownText = `${cheapestHint}✅ 傳統航空票價通常已含手提 + 寄艙行李`;
           } else if (state.baggageMode === "withBag") {
             breakdownText = `含來回寄艙【估算】：淨票價 ${formatPrice(deal.price, deal.origin)} + 行李約 ${formatPrice(bagFee, deal.origin)}`;
           } else {
-            breakdownText = `純手提價 · 加購來回寄艙【估算】約 ${formatPrice(deal.price + bagFee, deal.origin)}`;
+            breakdownText = `${cheapestHint}純手提價 · 加購來回寄艙【估算】約 ${formatPrice(deal.price + bagFee, deal.origin)}`;
           }
 
           return `
@@ -3014,9 +3024,11 @@
       if (!payload || !Array.isArray(payload.deals) || payload.deals.length === 0) return false;
       activeDeals = payload.deals;
       isLiveData = true;
-      dataSourceMode.textContent = sourceLabel;
+      dataSourceMode.textContent = payload.source || sourceLabel;
       const notice = document.getElementById("priceNoticeBanner");
-      if (notice) notice.style.display = "none";
+      if (notice && payload.deals.some((d) => d && d.price != null)) {
+        notice.style.display = "none";
+      }
       if (payload.generatedAt) {
         const dt = new Date(payload.generatedAt);
         const diffMin = Math.max(0, Math.round((Date.now() - dt.getTime()) / 60000));
