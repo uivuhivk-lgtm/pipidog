@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:45:48.988765+00:00",
+  "generatedAt": "2026-12-07T12:47:03.482338+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1409,7 +1409,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-07T11:45:11.891859+00:00"
+      "cachedAt": "2026-12-07T12:46:23.998517+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1519,16 +1519,16 @@
       "saleStatus": "open",
       "airline": "ScootSingapore Airlines",
       "direct": true,
-      "price": 338,
-      "cheapestTabPrice": 338,
+      "price": 337,
+      "cheapestTabPrice": 337,
       "priceWithBag": 416,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
-      "baggageFee": 78,
+      "baggageFee": 79,
       "topFlightsNoBag": [
         {
           "airline": "ScootSingapore Airlines",
-          "price": 338,
+          "price": 337,
           "direct": true,
           "stops": 0,
           "time": "06:40 → 08:15"
@@ -1542,30 +1542,30 @@
         },
         {
           "airline": "泰國國際航空 (TG)",
-          "price": 420,
+          "price": 419,
           "direct": true,
           "stops": 0,
-          "time": "08:15 → 09:35"
+          "time": "12:25 → 13:45"
         }
       ],
       "topFlightsCheapest": [
         {
           "airline": "ScootSingapore Airlines",
-          "price": 338,
+          "price": 337,
           "direct": true,
           "stops": 0,
           "time": "06:40 → 08:15"
         },
         {
           "airline": "ScootSingapore Airlines",
-          "price": 338,
+          "price": 337,
           "direct": true,
           "stops": 0,
           "time": "14:25 → 16:00"
         },
         {
           "airline": "酷航 (TR)",
-          "price": 338,
+          "price": 337,
           "direct": true,
           "stops": 0,
           "time": "16:00 → 17:35"
@@ -1596,8 +1596,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
-      "cachedAt": "2026-12-07T09:19:38.715740+00:00",
-      "avg30d": 338
+      "cachedAt": "2026-12-07T12:47:02.837410+00:00",
+      "avg30d": 337
     }
   ]
 }
