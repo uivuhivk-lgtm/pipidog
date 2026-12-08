@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:14:40.943052+00:00",
+  "generatedAt": "2026-12-08T06:19:53.843891+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -188,8 +188,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-01-14%20through%202027-01-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-01-14%20through%202027-01-19&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-08T05:12:11.573428+00:00",
-      "avg30d": 2243
+      "cachedAt": "2026-12-08T06:15:05.660225+00:00",
+      "avg30d": 2240
     },
     {
       "id": "hkg-bkk",
@@ -488,9 +488,9 @@
       "saleStatus": "open",
       "airline": "Cebu Pacific",
       "direct": false,
-      "price": 5752,
-      "cheapestTabPrice": 5752,
-      "priceWithBag": 6372,
+      "price": 5750,
+      "cheapestTabPrice": 5750,
+      "priceWithBag": 6370,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
       "baggageFee": 620,
@@ -520,7 +520,7 @@
       "topFlightsCheapest": [
         {
           "airline": "Cebu Pacific",
-          "price": 5752,
+          "price": 5750,
           "direct": false,
           "stops": 1,
           "time": "21:15 → 16:50"
@@ -543,7 +543,7 @@
       "topFlightsWithBag": [
         {
           "airline": "Cebu Pacific (加寄艙估)",
-          "price": 6372,
+          "price": 6370,
           "direct": false,
           "stops": 1,
           "time": "21:15 → 16:50"
@@ -565,8 +565,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-08T05:12:38.096657+00:00",
-      "avg30d": 5752
+      "cachedAt": "2026-12-08T06:16:07.004743+00:00",
+      "avg30d": 5750
     },
     {
       "id": "hkg-cny-bkk",
@@ -945,7 +945,7 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-08T05:13:04.559723+00:00",
+      "cachedAt": "2026-12-08T06:17:08.844231+00:00",
       "avg30d": 1367
     },
     {
@@ -1475,7 +1475,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-08T05:14:13.206952+00:00"
+      "cachedAt": "2026-12-08T06:19:16.639477+00:00"
     },
     {
       "id": "tpe-nrt",
