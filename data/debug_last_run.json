@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:47:34.256740+00:00",
+  "generatedAt": "2026-12-12T22:47:21.976729+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -95,23 +95,23 @@
         "cheapestCount": 14,
         "cheapestBadgePrice": 2096,
         "rawSamples": [
-          "9:20 AM | – | 2:25 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,396 | round trip",
+          "10:50 AM | – | 3:55 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,096 | round trip",
           "1:10 AM | – | 6:20 AM | Jetstar | 4 hr 10 min | HKG–NRT | Nonstop | 198 kg CO2e | -21% emissions | HK$2,411 | round trip | Avoids as much CO2e as 3,287 trees absorb in a day",
           "9:05 AM | – | 2:10 PM | Greater Bay Airlines | 4 hr 5 min | HKG–NRT | Nonstop | 248 kg CO2e | Avg emissions | HK$3,373 | round trip",
-          "10:50 AM | – | 3:55 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,096 | round trip",
-          "1:00 PM | – | 6:05 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,096 | round trip"
+          "1:00 PM | – | 6:05 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,096 | round trip",
+          "2:00 AM | – | 7:05 AM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,396 | round trip"
         ],
         "bestTop3": [
           {
             "airline": "Hong Kong Express",
             "airlineRaw": "Hong Kong Express",
-            "price": 2396,
-            "priceRaw": "HK$2,396",
+            "price": 2096,
+            "priceRaw": "HK$2,096",
             "currencyPrefix": "HK$",
             "currencyMismatch": false,
             "direct": true,
             "stops": 0,
-            "time": "09:20 → 14:25"
+            "time": "10:50 → 15:55"
           },
           {
             "airline": "捷星航空 (JQ)",
@@ -140,13 +140,13 @@
           {
             "airline": "Hong Kong Express",
             "airlineRaw": "Hong Kong Express",
-            "price": 2396,
-            "priceRaw": "HK$2,396",
+            "price": 2096,
+            "priceRaw": "HK$2,096",
             "currencyPrefix": "HK$",
             "currencyMismatch": false,
             "direct": true,
             "stops": 0,
-            "time": "09:20 → 14:25"
+            "time": "10:50 → 15:55"
           },
           {
             "airline": "捷星航空 (JQ)",
@@ -178,8 +178,8 @@
     },
     "hkg-bkk": {
       "noBag": {
-        "bestCount": 19,
-        "cheapestCount": 19,
+        "bestCount": 18,
+        "cheapestCount": 18,
         "cheapestBadgePrice": 1503,
         "rawSamples": [
           "9:15 AM | – | 11:20 AM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 142 kg CO2e | -23% emissions | HK$1,633 | round trip",
@@ -265,15 +265,15 @@
     },
     "hkg-icn": {
       "noBag": {
-        "bestCount": 18,
-        "cheapestCount": 18,
+        "bestCount": 17,
+        "cheapestCount": 17,
         "cheapestBadgePrice": 1647,
         "rawSamples": [
           "1:15 AM | – | 5:30 AM | Hong Kong Express | 3 hr 15 min | HKG–ICN | Nonstop | 164 kg CO2e | -29% emissions | HK$1,647 | round trip",
           "7:15 AM | – | 11:40 AM | Hong Kong Express | 3 hr 25 min | HKG–ICN | Nonstop | 217 kg CO2e | -6% emissions | HK$1,647 | round trip",
+          "9:05 PM | – | 1:30 AM+1 | Hong Kong Express | 3 hr 25 min | HKG–ICN | Nonstop | 164 kg CO2e | -29% emissions | HK$1,647 | round trip",
           "10:30 AM | – | 2:55 PM | Hong Kong Express | 3 hr 25 min | HKG–ICN | Nonstop | 164 kg CO2e | -29% emissions | HK$1,737 | round trip",
-          "12:55 AM | – | 5:50 AM | Air Busan | 3 hr 55 min | HKG–ICN | Nonstop | 256 kg CO2e | +11% emissions | HK$2,038 | round trip",
-          "9:05 PM | – | 1:30 AM+1 | Hong Kong Express | 3 hr 25 min | HKG–ICN | Nonstop | 164 kg CO2e | -29% emissions | HK$1,647 | round trip"
+          "4:40 PM | – | 9:05 PM | Hong Kong Express | 3 hr 25 min | HKG–ICN | Nonstop | 164 kg CO2e | -29% emissions | HK$1,857 | round trip"
         ],
         "bestTop3": [
           {
@@ -301,13 +301,13 @@
           {
             "airline": "Hong Kong Express",
             "airlineRaw": "Hong Kong Express",
-            "price": 1737,
-            "priceRaw": "HK$1,737",
+            "price": 1647,
+            "priceRaw": "HK$1,647",
             "currencyPrefix": "HK$",
             "currencyMismatch": false,
             "direct": true,
             "stops": 0,
-            "time": "10:30 → 14:55"
+            "time": "21:05 → 01:30"
           }
         ],
         "cheapestTop3": [
@@ -336,13 +336,13 @@
           {
             "airline": "Hong Kong Express",
             "airlineRaw": "Hong Kong Express",
-            "price": 1737,
-            "priceRaw": "HK$1,737",
+            "price": 1647,
+            "priceRaw": "HK$1,647",
             "currencyPrefix": "HK$",
             "currencyMismatch": false,
             "direct": true,
             "stops": 0,
-            "time": "10:30 → 14:55"
+            "time": "21:05 → 01:30"
           }
         ]
       },
@@ -443,7 +443,7 @@
         "cheapestCount": 10,
         "cheapestBadgePrice": 5982,
         "rawSamples": [
-          "1:10 AM | – | 9:35 AM | Jetstar | 7 hr 25 min | HKG–CTS | 1 stop | 1 hr 30 min NRT | 298 kg CO2e | -10% emissions | HK$9,552 | round trip",
+          "1:10 AM | – | 9:35 AM | Jetstar | 7 hr 25 min | HKG–CTS | 1 stop | 1 hr 30 min NRT | 298 kg CO2e | -10% emissions | HK$9,672 | round trip",
           "9:15 AM | – | 3:00 PM | Greater Bay Airlines | 4 hr 45 min | HKG–CTS | Nonstop | 249 kg CO2e | -25% emissions | HK$11,317 | round trip",
           "10:25 AM | – | 4:00 PM | Cathay PacificJAL | 4 hr 35 min | HKG–CTS | Nonstop | 298 kg CO2e | -10% emissions | HK$13,558 | round trip",
           "9:15 PM | – | 4:50 PM+1 | Cebu Pacific | 18 hr 35 min | HKG–CTS | 1 stop | 11 hr 5 min MNL | 350 kg CO2e | Avg emissions | HK$5,982 | round trip",
@@ -453,8 +453,8 @@
           {
             "airline": "捷星航空 (JQ)",
             "airlineRaw": "Jetstar",
-            "price": 9552,
-            "priceRaw": "HK$9,552",
+            "price": 9672,
+            "priceRaw": "HK$9,672",
             "currencyPrefix": "HK$",
             "currencyMismatch": false,
             "direct": false,
@@ -488,8 +488,8 @@
           {
             "airline": "捷星航空 (JQ)",
             "airlineRaw": "Jetstar",
-            "price": 9552,
-            "priceRaw": "HK$9,552",
+            "price": 9672,
+            "priceRaw": "HK$9,672",
             "currencyPrefix": "HK$",
             "currencyMismatch": false,
             "direct": false,
@@ -788,7 +788,7 @@
     "hkg-buddha-tpe": {
       "noBag": {
         "bestCount": 32,
-        "cheapestCount": 32,
+        "cheapestCount": 0,
         "cheapestBadgePrice": 1367,
         "rawSamples": [
           "2:55 PM | – | 4:45 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 75 kg CO2e | -29% emissions | HK$1,367 | round trip",
@@ -832,41 +832,7 @@
             "time": "14:05 → 15:55"
           }
         ],
-        "cheapestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1367,
-            "priceRaw": "HK$1,367",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:55 → 16:45"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1387,
-            "priceRaw": "HK$1,387",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "12:35 → 14:25"
-          },
-          {
-            "airline": "中華航空 (CI)",
-            "airlineRaw": "China Airlines",
-            "price": 1851,
-            "priceRaw": "HK$1,851",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:05 → 15:55"
-          }
-        ]
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,
@@ -1136,7 +1102,7 @@
     "hkg-hksar-dad": {
       "noBag": {
         "bestCount": 10,
-        "cheapestCount": 10,
+        "cheapestCount": 0,
         "cheapestBadgePrice": 1860,
         "rawSamples": [
           "8:25 AM | – | 9:20 AM | Hong Kong Express | 1 hr 55 min | HKG–DAD | Nonstop | 89 kg CO2e | Avg emissions | HK$1,860 | round trip",
@@ -1180,41 +1146,7 @@
             "time": "16:30 → 17:25"
           }
         ],
-        "cheapestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1860,
-            "priceRaw": "HK$1,860",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "08:25 → 09:20"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1866,
-            "priceRaw": "HK$1,866",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:10 → 11:05"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2057,
-            "priceRaw": "HK$2,057",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:30 → 17:25"
-          }
-        ]
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,
@@ -1229,8 +1161,8 @@
           "8:00 PM | – | 1:20 AM+1 | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,467 | round trip",
           "11:35 PM | – | 4:55 AM+1 | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,467 | round trip",
           "5:35 PM | – | 10:55 PM | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,567 | round trip",
-          "11:55 PM | – | 4:55 AM+1 | ANA | 4 hr | HKG–HND | Nonstop | 196 kg CO2e | -22% emissions | HK$5,469 | round trip",
-          "10:10 AM | – | 8:20 PM | EVA Air | 9 hr 10 min | HKG–HND | 1 stop | Change of airport | 240 kg CO2e | Avg emissions | HK$3,229 | round trip"
+          "10:10 AM | – | 8:20 PM | EVA Air | 9 hr 10 min | HKG–HND | 1 stop | Change of airport | 240 kg CO2e | Avg emissions | HK$3,229 | round trip",
+          "10:10 AM | – | 10:20 PM | EVA Air, ANA | 11 hr 10 min | HKG–HND | 2 stops | TPE, KIX | 308 kg CO2e | +22% emissions | HK$4,366 | round trip"
         ],
         "bestTop3": [
           {
