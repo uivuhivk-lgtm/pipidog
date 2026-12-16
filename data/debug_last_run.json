@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:31:42.119028+00:00",
+  "generatedAt": "2026-12-16T21:15:14.008479+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -17,11 +17,51 @@
     },
     "hkg-nrt": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 14,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 2073,
+        "rawSamples": [
+          "1:10 AM | – | 6:20 AM | Jetstar | 4 hr 10 min | HKG–NRT | Nonstop | 198 kg CO2e | -21% emissions | HK$2,073 | round trip | Avoids as much CO2e as 3,287 trees absorb in a day",
+          "9:20 AM | – | 2:25 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,394 | round trip",
+          "9:05 AM | – | 2:10 PM | Greater Bay Airlines | 4 hr 5 min | HKG–NRT | Nonstop | 248 kg CO2e | Avg emissions | HK$3,442 | round trip",
+          "8:15 AM | – | 1:10 PM | Cathay PacificJAL | 3 hr 55 min | HKG–NRT | Nonstop | 235 kg CO2e | -7% emissions | HK$4,128 | round trip",
+          "2:00 AM | – | 7:05 AM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$2,264 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "捷星航空 (JQ)",
+            "airlineRaw": "Jetstar",
+            "price": 2073,
+            "priceRaw": "HK$2,073",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "01:10 → 06:20"
+          },
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 2394,
+            "priceRaw": "HK$2,394",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:20 → 14:25"
+          },
+          {
+            "airline": "大灣區航空 (HB)",
+            "airlineRaw": "Greater Bay Airlines",
+            "price": 3442,
+            "priceRaw": "HK$3,442",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:05 → 14:10"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
