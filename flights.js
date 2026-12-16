@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-16T12:58:43.401437+00:00",
+  "generatedAt": "2026-12-16T13:53:16.806152+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -495,36 +495,14 @@ window.__FAREPULSE_LIVE__ = {
           "time": "18:55 → 20:55"
         },
         {
-          "airline": "國泰航空 (CX)",
+          "airline": "Cathay PacificBangkok Airways",
           "price": 4105,
           "direct": true,
           "stops": 0,
           "time": "16:00 → 18:05"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "Hong Kong Express",
-          "price": 2467,
-          "direct": true,
-          "stops": 0,
-          "time": "21:40 → 23:40"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 2767,
-          "direct": true,
-          "stops": 0,
-          "time": "16:55 → 19:00"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 2897,
-          "direct": true,
-          "stops": 0,
-          "time": "13:35 → 15:40"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -550,8 +528,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-16T12:55:47.789067+00:00",
-      "avg30d": 2582
+      "cachedAt": "2026-12-16T13:49:22.264686+00:00",
+      "avg30d": 2581
     },
     {
       "id": "hkg-easter-nrt",
@@ -1321,7 +1299,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-16T12:58:15.575295+00:00"
+      "cachedAt": "2026-12-16T13:52:36.201180+00:00"
     },
     {
       "id": "tpe-nrt",
