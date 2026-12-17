@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:04:25.916008+00:00",
+  "generatedAt": "2026-12-17T08:02:35.752496+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -95,86 +95,12 @@
     },
     "hkg-easter-nrt": {
       "noBag": {
-        "bestCount": 17,
-        "cheapestCount": 17,
-        "cheapestBadgePrice": 3680,
-        "rawSamples": [
-          "10:20 AM | – | 6:30 PM | China Airlines | 7 hr 10 min | HKG–NRT | 1 stop | 2 hr 20 min TPE | 299 kg CO2e | +19% emissions | HK$4,001 | round trip",
-          "2:55 PM | – | 8:00 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$4,594 | round trip",
-          "10:20 AM | – | 3:25 PM | JALCathay Pacific | 4 hr 5 min | HKG–NRT | Nonstop | 256 kg CO2e | Avg emissions | HK$6,842 | round trip",
-          "9:05 AM | – | 2:10 PM | Greater Bay Airlines | 4 hr 5 min | HKG–NRT | Nonstop | 248 kg CO2e | Avg emissions | HK$7,152 | round trip",
-          "1:25 AM | – | 6:30 AM | Cathay PacificJAL | 4 hr 5 min | HKG–NRT | Nonstop | 218 kg CO2e | -13% emissions | HK$7,438 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "中華航空 (CI)",
-            "airlineRaw": "China Airlines",
-            "price": 4001,
-            "priceRaw": "HK$4,001",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": false,
-            "stops": 1,
-            "time": "10:20 → 18:30"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 4594,
-            "priceRaw": "HK$4,594",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:55 → 20:00"
-          },
-          {
-            "airline": "JALCathay Pacific",
-            "airlineRaw": "JALCathay Pacific",
-            "price": 6842,
-            "priceRaw": "HK$6,842",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:20 → 15:25"
-          }
-        ],
-        "cheapestTop3": [
-          {
-            "airline": "中華航空 (CI)",
-            "airlineRaw": "China Airlines",
-            "price": 4001,
-            "priceRaw": "HK$4,001",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": false,
-            "stops": 1,
-            "time": "10:20 → 18:30"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 4594,
-            "priceRaw": "HK$4,594",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:55 → 20:00"
-          },
-          {
-            "airline": "JALCathay Pacific",
-            "airlineRaw": "JALCathay Pacific",
-            "price": 6842,
-            "priceRaw": "HK$6,842",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:20 → 15:25"
-          }
-        ]
+        "bestCount": 0,
+        "cheapestCount": 0,
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,
