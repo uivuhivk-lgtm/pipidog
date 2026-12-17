@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:42:50.898658+00:00",
+  "generatedAt": "2026-12-17T18:19:03.892297+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1284,63 +1284,63 @@
       "saleStatus": "open",
       "airline": "ANAOperated by ANA Wings",
       "direct": false,
-      "price": 6920,
-      "cheapestTabPrice": 6920,
-      "priceWithBag": 6920,
+      "price": 6919,
+      "cheapestTabPrice": 6919,
+      "priceWithBag": 6919,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
       "topFlightsNoBag": [
         {
           "airline": "ANAOperated by ANA Wings",
-          "price": 6920,
+          "price": 6919,
           "direct": false,
           "stops": 1,
           "time": "09:30 → 19:35"
         },
         {
+          "airline": "大韓航空 (KE)",
+          "price": 7171,
+          "direct": false,
+          "stops": 1,
+          "time": "01:40 → 13:25"
+        },
+        {
           "airline": "ANAOperated by ANA Wings",
-          "price": 7526,
+          "price": 7525,
           "direct": false,
           "stops": 1,
           "time": "23:55 → 07:50"
-        },
-        {
-          "airline": "大灣區航空 (HB)",
-          "price": 7927,
-          "direct": true,
-          "stops": 0,
-          "time": "09:05 → 15:05"
         }
       ],
       "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "ANAOperated by ANA Wings (已含寄艙)",
-          "price": 6920,
+          "price": 6919,
           "direct": false,
           "stops": 1,
           "time": "09:30 → 19:35"
         },
         {
+          "airline": "大韓航空 (KE) (已含寄艙)",
+          "price": 7171,
+          "direct": false,
+          "stops": 1,
+          "time": "01:40 → 13:25"
+        },
+        {
           "airline": "ANAOperated by ANA Wings (已含寄艙)",
-          "price": 7526,
+          "price": 7525,
           "direct": false,
           "stops": 1,
           "time": "23:55 → 07:50"
-        },
-        {
-          "airline": "ANA, Air Do (已含寄艙)",
-          "price": 7526,
-          "direct": false,
-          "stops": 1,
-          "time": "23:55 → 08:25"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-16T11:22:15.076339+00:00",
-      "avg30d": 6920
+      "cachedAt": "2026-12-17T18:18:03.071477+00:00",
+      "avg30d": 6919
     },
     {
       "id": "hkg-xmas-nrt",
@@ -1365,7 +1365,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-17T17:42:13.835474+00:00"
+      "cachedAt": "2026-12-17T18:18:23.174700+00:00"
     },
     {
       "id": "tpe-nrt",
