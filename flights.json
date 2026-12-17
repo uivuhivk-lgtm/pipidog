@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:47:59.206332+00:00",
+  "generatedAt": "2026-12-17T23:19:25.514702+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -94,8 +94,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-02-23%20through%202027-02-28&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-02-23%20through%202027-02-28&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-17T17:38:35.813039+00:00",
-      "avg30d": 2052
+      "cachedAt": "2026-12-17T23:13:25.532740+00:00",
+      "avg30d": 2048
     },
     {
       "id": "hkg-nrt",
@@ -1365,7 +1365,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-17T22:47:18.649470+00:00"
+      "cachedAt": "2026-12-17T23:18:44.781052+00:00"
     },
     {
       "id": "tpe-nrt",
