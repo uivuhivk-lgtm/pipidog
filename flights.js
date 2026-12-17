@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-17T19:05:09.242688+00:00",
+  "generatedAt": "2026-12-17T19:46:04.266275+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1227,17 +1227,17 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "Hong Kong Express",
-          "price": 2335,
-          "direct": true,
-          "stops": 0,
-          "time": "23:35 → 04:55"
-        },
-        {
-          "airline": "Hong Kong Express",
           "price": 2435,
           "direct": true,
           "stops": 0,
           "time": "17:35 → 22:55"
+        },
+        {
+          "airline": "全日空 (NH)",
+          "price": 5467,
+          "direct": true,
+          "stops": 0,
+          "time": "23:55 → 04:55"
         }
       ],
       "topFlightsCheapest": [],
@@ -1266,8 +1266,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-16T12:06:20.177530+00:00",
-      "avg30d": 2465
+      "cachedAt": "2026-12-17T19:44:44.621860+00:00",
+      "avg30d": 2464
     },
     {
       "id": "hkg-national-cts",
@@ -1365,7 +1365,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-17T19:04:28.390553+00:00"
+      "cachedAt": "2026-12-17T19:45:22.944699+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1475,54 +1475,54 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "酷航 (TR)",
       "direct": true,
-      "price": 317,
-      "cheapestTabPrice": 317,
-      "priceWithBag": 383,
+      "price": 316,
+      "cheapestTabPrice": 316,
+      "priceWithBag": 382,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
       "baggageFee": 66,
       "topFlightsNoBag": [
         {
           "airline": "酷航 (TR)",
-          "price": 317,
+          "price": 316,
           "direct": true,
           "stops": 0,
           "time": "16:00 → 17:35"
         },
         {
           "airline": "THAIBangkok Airways",
-          "price": 383,
+          "price": 393,
           "direct": true,
           "stops": 0,
-          "time": "12:25 → 13:45"
+          "time": "08:15 → 09:35"
         },
         {
           "airline": "Singapore AirlinesBangkok Airways",
-          "price": 506,
+          "price": 416,
           "direct": true,
           "stops": 0,
-          "time": "13:15 → 14:35"
+          "time": "17:10 → 18:45"
         }
       ],
       "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "THAIBangkok Airways (已含寄艙)",
-          "price": 383,
+          "price": 382,
           "direct": true,
           "stops": 0,
           "time": "12:25 → 13:45"
         },
         {
           "airline": "THAIBangkok Airways (已含寄艙)",
-          "price": 383,
+          "price": 382,
           "direct": true,
           "stops": 0,
           "time": "15:55 → 17:15"
         },
         {
           "airline": "THAIBangkok Airways (已含寄艙)",
-          "price": 383,
+          "price": 382,
           "direct": true,
           "stops": 0,
           "time": "19:15 → 20:35"
@@ -1530,7 +1530,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
-      "cachedAt": "2026-12-16T12:58:42.752894+00:00",
+      "cachedAt": "2026-12-17T19:46:03.614374+00:00",
       "avg30d": 318
     }
   ]
