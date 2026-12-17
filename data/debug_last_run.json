@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:46:04.265625+00:00",
+  "generatedAt": "2026-12-17T20:21:26.287282+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -187,7 +187,7 @@
     "hkg-midautumn-hnd": {
       "noBag": {
         "bestCount": 10,
-        "cheapestCount": 0,
+        "cheapestCount": 10,
         "cheapestBadgePrice": 2335,
         "rawSamples": [
           "8:00 PM | – | 1:20 AM+1 | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,335 | round trip | Avoids as much CO2e as 3,835 trees absorb in a day",
@@ -231,7 +231,41 @@
             "time": "23:55 → 04:55"
           }
         ],
-        "cheapestTop3": []
+        "cheapestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 2335,
+            "priceRaw": "HK$2,335",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "20:00 → 01:20"
+          },
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 2435,
+            "priceRaw": "HK$2,435",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "17:35 → 22:55"
+          },
+          {
+            "airline": "全日空 (NH)",
+            "airlineRaw": "ANA",
+            "price": 5467,
+            "priceRaw": "HK$5,467",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "23:55 → 04:55"
+          }
+        ]
       },
       "error": null,
       "currencyMismatch": false,
@@ -278,51 +312,11 @@
     },
     "sin-bkk": {
       "noBag": {
-        "bestCount": 18,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 316,
-        "rawSamples": [
-          "4:00 PM | – | 5:35 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 316 | round trip",
-          "8:15 AM | – | 9:35 AM | THAIBangkok Airways | 2 hr 20 min | SIN–BKK | Nonstop | 143 kg CO2e | +22% emissions | SGD 393 | round trip",
-          "5:10 PM | – | 6:45 PM | Singapore AirlinesBangkok Airways | 2 hr 35 min | SIN–BKK | Nonstop | 97 kg CO2e | -17% emissions | SGD 416 | round trip",
-          "5:40 PM | – | 7:15 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 316 | round trip",
-          "7:40 PM | – | 9:15 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 138 kg CO2e | +18% emissions | SGD 341 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "酷航 (TR)",
-            "airlineRaw": "Scoot",
-            "price": 316,
-            "priceRaw": "SGD316",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:00 → 17:35"
-          },
-          {
-            "airline": "THAIBangkok Airways",
-            "airlineRaw": "THAIBangkok Airways",
-            "price": 393,
-            "priceRaw": "SGD393",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "08:15 → 09:35"
-          },
-          {
-            "airline": "Singapore AirlinesBangkok Airways",
-            "airlineRaw": "Singapore AirlinesBangkok Airways",
-            "price": 416,
-            "priceRaw": "SGD416",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "17:10 → 18:45"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,

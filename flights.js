@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-17T19:46:04.266275+00:00",
+  "generatedAt": "2026-12-17T20:21:26.287780+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1240,7 +1240,29 @@ window.__FAREPULSE_LIVE__ = {
           "time": "23:55 → 04:55"
         }
       ],
-      "topFlightsCheapest": [],
+      "topFlightsCheapest": [
+        {
+          "airline": "Hong Kong Express",
+          "price": 2335,
+          "direct": true,
+          "stops": 0,
+          "time": "20:00 → 01:20"
+        },
+        {
+          "airline": "Hong Kong Express",
+          "price": 2335,
+          "direct": true,
+          "stops": 0,
+          "time": "23:35 → 04:55"
+        },
+        {
+          "airline": "Hong Kong Express",
+          "price": 2435,
+          "direct": true,
+          "stops": 0,
+          "time": "17:35 → 22:55"
+        }
+      ],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -1266,8 +1288,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-17T19:44:44.621860+00:00",
-      "avg30d": 2464
+      "cachedAt": "2026-12-17T20:20:05.553300+00:00",
+      "avg30d": 2463
     },
     {
       "id": "hkg-national-cts",
@@ -1365,7 +1387,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-17T19:45:22.944699+00:00"
+      "cachedAt": "2026-12-17T20:20:45.630224+00:00"
     },
     {
       "id": "tpe-nrt",
