@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:48:27.732759+00:00",
+  "generatedAt": "2026-12-17T02:32:39.534226+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -30,12 +30,86 @@
     },
     "hkg-bkk": {
       "noBag": {
-        "bestCount": 0,
-        "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
-        "cheapestTop3": []
+        "bestCount": 19,
+        "cheapestCount": 19,
+        "cheapestBadgePrice": 1377,
+        "rawSamples": [
+          "7:50 AM | – | 9:55 AM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 136 kg CO2e | -26% emissions | HK$1,377 | round trip | Avoids as much CO2e as 2,922 trees absorb in a day",
+          "9:15 AM | – | 11:20 AM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 142 kg CO2e | -23% emissions | HK$1,467 | round trip",
+          "7:55 AM | – | 9:50 AM | THAI | 2 hr 55 min | HKG–BKK | Nonstop | 173 kg CO2e | -6% emissions | HK$2,294 | round trip",
+          "4:55 PM | – | 7:00 PM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 136 kg CO2e | -26% emissions | HK$1,437 | round trip",
+          "1:35 PM | – | 3:40 PM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 136 kg CO2e | -26% emissions | HK$1,467 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 1377,
+            "priceRaw": "HK$1,377",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "07:50 → 09:55"
+          },
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 1467,
+            "priceRaw": "HK$1,467",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:15 → 11:20"
+          },
+          {
+            "airline": "泰國國際航空 (TG)",
+            "airlineRaw": "THAI",
+            "price": 2294,
+            "priceRaw": "HK$2,294",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "07:55 → 09:50"
+          }
+        ],
+        "cheapestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 1377,
+            "priceRaw": "HK$1,377",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "07:50 → 09:55"
+          },
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 1467,
+            "priceRaw": "HK$1,467",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:15 → 11:20"
+          },
+          {
+            "airline": "泰國國際航空 (TG)",
+            "airlineRaw": "THAI",
+            "price": 2294,
+            "priceRaw": "HK$2,294",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "07:55 → 09:50"
+          }
+        ]
       },
       "error": null,
       "currencyMismatch": false,
@@ -108,11 +182,51 @@
     },
     "hkg-easter-syd": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 10,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 4363,
+        "rawSamples": [
+          "7:25 PM | – | 7:55 AM+1 | Qantas | 9 hr 30 min | HKG–SYD | Nonstop | 514 kg CO2e | -18% emissions | HK$7,633 | round trip",
+          "12:55 AM | – | 1:00 PM | Cathay Pacific | 9 hr 5 min | HKG–SYD | Nonstop | 574 kg CO2e | -9% emissions | HK$8,605 | round trip",
+          "8:45 AM | – | 8:50 PM | Cathay Pacific | 9 hr 5 min | HKG–SYD | Nonstop | 593 kg CO2e | -6% emissions | HK$8,605 | round trip",
+          "7:00 PM | – | 7:15 AM+1 | Cathay Pacific | 9 hr 15 min | HKG–SYD | Nonstop | 535 kg CO2e | -15% emissions | HK$8,605 | round trip",
+          "9:25 PM | – | 9:35 AM+1 | Cathay Pacific | 9 hr 10 min | HKG–SYD | Nonstop | 535 kg CO2e | -15% emissions | HK$8,605 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "澳洲航空 (QF)",
+            "airlineRaw": "Qantas",
+            "price": 7633,
+            "priceRaw": "HK$7,633",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "19:25 → 07:55"
+          },
+          {
+            "airline": "國泰航空 (CX)",
+            "airlineRaw": "Cathay Pacific",
+            "price": 8605,
+            "priceRaw": "HK$8,605",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "00:55 → 13:00"
+          },
+          {
+            "airline": "國泰航空 (CX)",
+            "airlineRaw": "Cathay Pacific",
+            "price": 8605,
+            "priceRaw": "HK$8,605",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "08:45 → 20:50"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
