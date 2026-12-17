@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:21:26.287282+00:00",
+  "generatedAt": "2026-12-17T21:02:16.385764+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -186,86 +186,12 @@
     },
     "hkg-midautumn-hnd": {
       "noBag": {
-        "bestCount": 10,
-        "cheapestCount": 10,
-        "cheapestBadgePrice": 2335,
-        "rawSamples": [
-          "8:00 PM | – | 1:20 AM+1 | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,335 | round trip | Avoids as much CO2e as 3,835 trees absorb in a day",
-          "5:35 PM | – | 10:55 PM | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,435 | round trip",
-          "11:55 PM | – | 4:55 AM+1 | ANA | 4 hr | HKG–HND | Nonstop | 196 kg CO2e | -22% emissions | HK$5,467 | round trip",
-          "3:15 PM | – | 8:25 PM | JALCathay Pacific | 4 hr 10 min | HKG–HND | Nonstop | 199 kg CO2e | -21% emissions | HK$5,901 | round trip",
-          "8:40 AM | – | 1:55 PM | Cathay PacificJAL | 4 hr 15 min | HKG–HND | Nonstop | 245 kg CO2e | Avg emissions | HK$6,390 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2335,
-            "priceRaw": "HK$2,335",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "20:00 → 01:20"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2435,
-            "priceRaw": "HK$2,435",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "17:35 → 22:55"
-          },
-          {
-            "airline": "全日空 (NH)",
-            "airlineRaw": "ANA",
-            "price": 5467,
-            "priceRaw": "HK$5,467",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "23:55 → 04:55"
-          }
-        ],
-        "cheapestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2335,
-            "priceRaw": "HK$2,335",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "20:00 → 01:20"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2435,
-            "priceRaw": "HK$2,435",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "17:35 → 22:55"
-          },
-          {
-            "airline": "全日空 (NH)",
-            "airlineRaw": "ANA",
-            "price": 5467,
-            "priceRaw": "HK$5,467",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "23:55 → 04:55"
-          }
-        ]
+        "bestCount": 0,
+        "cheapestCount": 0,
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,
