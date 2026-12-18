@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:27:51.578643+00:00",
+  "generatedAt": "2026-12-18T05:16:55.638812+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -108,86 +108,12 @@
     },
     "hkg-easter-syd": {
       "noBag": {
-        "bestCount": 8,
-        "cheapestCount": 8,
-        "cheapestBadgePrice": 4351,
-        "rawSamples": [
-          "11:00 AM | – | 10:45 AM+1 | Cebu Pacific | 20 hr 45 min | HKG–SYD | 1 stop | 9 hr 30 min MNL | 526 kg CO2e | -16% emissions | HK$4,351 | round trip",
-          "7:25 PM | – | 7:55 AM+1 | Qantas | 9 hr 30 min | HKG–SYD | Nonstop | 514 kg CO2e | -18% emissions | HK$8,399 | round trip",
-          "12:55 AM | – | 1:00 PM | Cathay Pacific | 9 hr 5 min | HKG–SYD | Nonstop | 574 kg CO2e | -8% emissions | HK$8,601 | round trip",
-          "10:00 PM | – | 8:30 PM+1 | Scoot | 19 hr 30 min | HKG–SYD | 1 stop | 7 hr 20 min SIN | 604 kg CO2e | Avg emissions | HK$5,698 | round trip",
-          "2:50 PM | – | 7:55 AM+1 | Malaysia Airlines | 14 hr 5 min | HKG–SYD | 1 stop | 1 hr 35 min KUL | 785 kg CO2e | +25% emissions | HK$6,935 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "Cebu Pacific",
-            "airlineRaw": "Cebu Pacific",
-            "price": 4351,
-            "priceRaw": "HK$4,351",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": false,
-            "stops": 1,
-            "time": "11:00 → 10:45"
-          },
-          {
-            "airline": "澳洲航空 (QF)",
-            "airlineRaw": "Qantas",
-            "price": 8399,
-            "priceRaw": "HK$8,399",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "19:25 → 07:55"
-          },
-          {
-            "airline": "國泰航空 (CX)",
-            "airlineRaw": "Cathay Pacific",
-            "price": 8601,
-            "priceRaw": "HK$8,601",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "00:55 → 13:00"
-          }
-        ],
-        "cheapestTop3": [
-          {
-            "airline": "Cebu Pacific",
-            "airlineRaw": "Cebu Pacific",
-            "price": 4351,
-            "priceRaw": "HK$4,351",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": false,
-            "stops": 1,
-            "time": "11:00 → 10:45"
-          },
-          {
-            "airline": "澳洲航空 (QF)",
-            "airlineRaw": "Qantas",
-            "price": 8399,
-            "priceRaw": "HK$8,399",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "19:25 → 07:55"
-          },
-          {
-            "airline": "國泰航空 (CX)",
-            "airlineRaw": "Cathay Pacific",
-            "price": 8601,
-            "priceRaw": "HK$8,601",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "00:55 → 13:00"
-          }
-        ]
+        "bestCount": 0,
+        "cheapestCount": 0,
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,
