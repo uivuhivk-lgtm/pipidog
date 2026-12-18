@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:14:04.852989+00:00",
+  "generatedAt": "2026-12-18T10:55:52.975692+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -69,51 +69,11 @@
     },
     "hkg-cny-cts": {
       "noBag": {
-        "bestCount": 10,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 6325,
-        "rawSamples": [
-          "9:15 AM | – | 3:00 PM | Greater Bay Airlines | 4 hr 45 min | HKG–CTS | Nonstop | 249 kg CO2e | -25% emissions | HK$10,015 | round trip",
-          "10:25 AM | – | 4:00 PM | Cathay PacificJAL | 4 hr 35 min | HKG–CTS | Nonstop | 298 kg CO2e | -10% emissions | HK$14,365 | round trip",
-          "12:20 PM | – | 5:50 PM | Cathay PacificJAL | 4 hr 30 min | HKG–CTS | Nonstop | 252 kg CO2e | -24% emissions | HK$14,365 | round trip",
-          "9:10 AM | – | 2:50 PM | Cathay Pacific | 4 hr 40 min | HKG–CTS | Nonstop | 289 kg CO2e | -13% emissions | HK$14,849 | round trip",
-          "1:45 PM | – | 1:10 PM+1 | Trinity Airways | 22 hr 25 min | HKG–CTS | 1 stop | 15 hr 45 min ICN | 314 kg CO2e | Avg emissions | HK$6,325 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "大灣區航空 (HB)",
-            "airlineRaw": "Greater Bay Airlines",
-            "price": 10015,
-            "priceRaw": "HK$10,015",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "09:15 → 15:00"
-          },
-          {
-            "airline": "Cathay PacificJAL",
-            "airlineRaw": "Cathay PacificJAL",
-            "price": 14365,
-            "priceRaw": "HK$14,365",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "10:25 → 16:00"
-          },
-          {
-            "airline": "Cathay PacificJAL",
-            "airlineRaw": "Cathay PacificJAL",
-            "price": 14365,
-            "priceRaw": "HK$14,365",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "12:20 → 17:50"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,
