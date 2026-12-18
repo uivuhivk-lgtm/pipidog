@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:16:55.638812+00:00",
+  "generatedAt": "2026-12-18T05:58:28.540940+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -82,11 +82,51 @@
     },
     "hkg-cny-bkk": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 21,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 2467,
+        "rawSamples": [
+          "9:40 PM | – | 11:40 PM | Hong Kong Express | 3 hr | HKG–BKK | Nonstop | 181 kg CO2e | Avg emissions | HK$2,467 | round trip",
+          "4:55 PM | – | 7:00 PM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 136 kg CO2e | -26% emissions | HK$2,617 | round trip",
+          "8:30 PM | – | 10:25 PM | THAI | 2 hr 55 min | HKG–BKK | Nonstop | 142 kg CO2e | -23% emissions | HK$3,444 | round trip",
+          "1:35 PM | – | 3:40 PM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 181 kg CO2e | Avg emissions | HK$2,897 | round trip",
+          "9:15 AM | – | 11:20 AM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 175 kg CO2e | Avg emissions | HK$3,247 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 2467,
+            "priceRaw": "HK$2,467",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "21:40 → 23:40"
+          },
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 2617,
+            "priceRaw": "HK$2,617",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "16:55 → 19:00"
+          },
+          {
+            "airline": "泰國國際航空 (TG)",
+            "airlineRaw": "THAI",
+            "price": 3444,
+            "priceRaw": "HK$3,444",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "20:30 → 22:25"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
@@ -134,51 +174,11 @@
     },
     "hkg-buddha-oka": {
       "noBag": {
-        "bestCount": 10,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 2259,
-        "rawSamples": [
-          "2:25 PM | – | 6:05 PM | Hong Kong Express | 2 hr 40 min | HKG–OKA | Nonstop | 114 kg CO2e | -7% emissions | HK$2,259 | round trip | Avoids as much CO2e as 487 trees absorb in a day",
-          "3:50 PM | – | 7:30 PM | Hong Kong Express | 2 hr 40 min | HKG–OKA | Nonstop | 114 kg CO2e | -7% emissions | HK$2,259 | round trip",
-          "7:00 AM | – | 10:35 AM | Hong Kong Express | 2 hr 35 min | HKG–OKA | Nonstop | 114 kg CO2e | -7% emissions | HK$2,579 | round trip",
-          "1:30 PM | – | 6:55 PM | EVA Air | 4 hr 25 min | HKG–OKA | 1 stop | 1 hr 5 min TPE | 237 kg CO2e | +94% emissions | HK$3,259 | round trip",
-          "2:05 PM | – | 7:45 PM | China Airlines | 4 hr 40 min | HKG–OKA | 1 stop | 1 hr 10 min TPE | 211 kg CO2e | +73% emissions | HK$3,391 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2259,
-            "priceRaw": "HK$2,259",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:25 → 18:05"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2259,
-            "priceRaw": "HK$2,259",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "15:50 → 19:30"
-          },
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 2579,
-            "priceRaw": "HK$2,579",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "07:00 → 10:35"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,
