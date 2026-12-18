@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:38:29.807616+00:00",
+  "generatedAt": "2026-12-18T04:27:51.579373+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -729,13 +729,20 @@
       "saleStatus": "open",
       "airline": "Cebu Pacific",
       "direct": false,
-      "price": 4361,
-      "cheapestTabPrice": 4361,
-      "priceWithBag": 4981,
+      "price": 4351,
+      "cheapestTabPrice": 4351,
+      "priceWithBag": 4971,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
       "baggageFee": 620,
       "topFlightsNoBag": [
+        {
+          "airline": "Cebu Pacific",
+          "price": 4351,
+          "direct": false,
+          "stops": 1,
+          "time": "11:00 → 10:45"
+        },
         {
           "airline": "澳洲航空 (QF)",
           "price": 8399,
@@ -749,20 +756,35 @@
           "direct": true,
           "stops": 0,
           "time": "00:55 → 13:00"
-        },
-        {
-          "airline": "國泰航空 (CX)",
-          "price": 8601,
-          "direct": true,
-          "stops": 0,
-          "time": "19:00 → 07:15"
         }
       ],
-      "topFlightsCheapest": [],
+      "topFlightsCheapest": [
+        {
+          "airline": "Cebu Pacific",
+          "price": 4351,
+          "direct": false,
+          "stops": 1,
+          "time": "11:00 → 10:45"
+        },
+        {
+          "airline": "酷航 (TR)",
+          "price": 5698,
+          "direct": false,
+          "stops": 1,
+          "time": "22:00 → 20:30"
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "price": 6935,
+          "direct": false,
+          "stops": 1,
+          "time": "14:50 → 07:55"
+        }
+      ],
       "topFlightsWithBag": [
         {
           "airline": "Cebu Pacific (加寄艙估)",
-          "price": 4981,
+          "price": 4971,
           "direct": false,
           "stops": 1,
           "time": "11:00 → 10:45"
@@ -784,8 +806,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-17T23:48:08.807151+00:00",
-      "avg30d": 4602
+      "cachedAt": "2026-12-18T04:24:50.429528+00:00",
+      "avg30d": 4600
     },
     {
       "id": "hkg-buddha-tpe",
@@ -952,8 +974,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-18T00:19:15.343551+00:00",
-      "avg30d": 2341
+      "cachedAt": "2026-12-18T04:25:14.635022+00:00",
+      "avg30d": 2339
     },
     {
       "id": "hkg-dragon-kix",
@@ -1387,7 +1409,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-18T03:37:50.619222+00:00"
+      "cachedAt": "2026-12-18T04:27:10.944879+00:00"
     },
     {
       "id": "tpe-nrt",
