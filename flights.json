@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:53:49.644161+00:00",
+  "generatedAt": "2026-12-18T20:26:52.758179+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -590,20 +590,13 @@
       "saleStatus": "open",
       "airline": "Trinity Airways",
       "direct": false,
-      "price": 3681,
-      "cheapestTabPrice": 3681,
-      "priceWithBag": 3681,
+      "price": 3683,
+      "cheapestTabPrice": 3683,
+      "priceWithBag": 3683,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
       "topFlightsNoBag": [
-        {
-          "airline": "中華航空 (CI)",
-          "price": 4008,
-          "direct": false,
-          "stops": 1,
-          "time": "10:20 → 18:30"
-        },
         {
           "airline": "Hong Kong Express",
           "price": 5014,
@@ -612,8 +605,15 @@
           "time": "09:20 → 14:25"
         },
         {
+          "airline": "Cathay PacificJAL",
+          "price": 6979,
+          "direct": true,
+          "stops": 0,
+          "time": "15:25 → 20:20"
+        },
+        {
           "airline": "大灣區航空 (HB)",
-          "price": 7161,
+          "price": 7159,
           "direct": true,
           "stops": 0,
           "time": "09:05 → 14:10"
@@ -623,17 +623,10 @@
       "topFlightsWithBag": [
         {
           "airline": "Trinity Airways (已含寄艙)",
-          "price": 3681,
+          "price": 3683,
           "direct": false,
           "stops": 1,
           "time": "13:45 → 10:55"
-        },
-        {
-          "airline": "中華航空 (CI) (已含寄艙)",
-          "price": 4008,
-          "direct": false,
-          "stops": 1,
-          "time": "10:20 → 18:30"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -641,12 +634,19 @@
           "direct": true,
           "stops": 0,
           "time": "14:55 → 20:00"
+        },
+        {
+          "airline": "Hong Kong Express (已含寄艙)",
+          "price": 4994,
+          "direct": true,
+          "stops": 0,
+          "time": "14:00 → 19:05"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-17T17:39:59.013383+00:00",
-      "avg30d": 3710
+      "cachedAt": "2026-12-18T20:23:22.983363+00:00",
+      "avg30d": 3708
     },
     {
       "id": "hkg-easter-syd",
@@ -1321,7 +1321,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-18T19:53:10.432971+00:00"
+      "cachedAt": "2026-12-18T20:26:13.963098+00:00"
     },
     {
       "id": "tpe-nrt",
