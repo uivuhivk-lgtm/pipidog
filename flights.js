@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-19T10:33:18.111675+00:00",
+  "generatedAt": "2026-12-19T11:05:49.143232+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -920,7 +920,7 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "Hong Kong Express",
-          "price": 2579,
+          "price": 2429,
           "direct": true,
           "stops": 0,
           "time": "07:00 → 10:35"
@@ -943,7 +943,7 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "Hong Kong Express",
-          "price": 2579,
+          "price": 2429,
           "direct": true,
           "stops": 0,
           "time": "07:00 → 10:35"
@@ -966,7 +966,7 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 2579,
+          "price": 2429,
           "direct": true,
           "stops": 0,
           "time": "07:00 → 10:35"
@@ -974,8 +974,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-18T22:43:24.646893+00:00",
-      "avg30d": 2333
+      "cachedAt": "2026-12-19T11:02:51.464390+00:00",
+      "avg30d": 2332
     },
     {
       "id": "hkg-dragon-kix",
@@ -1453,7 +1453,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-19T10:32:37.566421+00:00"
+      "cachedAt": "2026-12-19T11:05:08.650832+00:00"
     },
     {
       "id": "tpe-nrt",
