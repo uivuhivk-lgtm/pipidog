@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:54:54.497701+00:00",
+  "generatedAt": "2026-12-20T02:29:47.720531+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -225,86 +225,12 @@
     },
     "tpe-nrt": {
       "noBag": {
-        "bestCount": 23,
-        "cheapestCount": 23,
-        "cheapestBadgePrice": 12236,
-        "rawSamples": [
-          "1:30 PM | – | 5:30 PM | Tigerair Taiwan | 3 hr | TPE–NRT | Nonstop | 183 kg CO2e | Avg emissions | NT$12,236 | round trip",
-          "2:30 AM | – | 6:35 AM | Jetstar | 3 hr 5 min | TPE–NRT | Nonstop | 152 kg CO2e | -18% emissions | NT$12,900 | round trip",
-          "2:25 AM | – | 6:30 AM | Peach Aviation | 3 hr 5 min | TPE–NRT | Nonstop | 150 kg CO2e | -19% emissions | NT$13,367 | round trip",
-          "3:00 PM | – | 7:00 PM | STARLUX Airlines | 3 hr | TPE–NRT | Nonstop | 176 kg CO2e | Avg emissions | NT$14,869 | round trip",
-          "12:35 PM | – | 4:35 PM | China AirlinesJAL | 3 hr | TPE–NRT | Nonstop | 173 kg CO2e | -7% emissions | NT$15,321 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "台灣虎航 (IT)",
-            "airlineRaw": "Tigerair Taiwan",
-            "price": 12236,
-            "priceRaw": "NT$12,236",
-            "currencyPrefix": "NT$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "13:30 → 17:30"
-          },
-          {
-            "airline": "捷星航空 (JQ)",
-            "airlineRaw": "Jetstar",
-            "price": 12900,
-            "priceRaw": "NT$12,900",
-            "currencyPrefix": "NT$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "02:30 → 06:35"
-          },
-          {
-            "airline": "Peach Aviation",
-            "airlineRaw": "Peach Aviation",
-            "price": 13367,
-            "priceRaw": "NT$13,367",
-            "currencyPrefix": "NT$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "02:25 → 06:30"
-          }
-        ],
-        "cheapestTop3": [
-          {
-            "airline": "台灣虎航 (IT)",
-            "airlineRaw": "Tigerair Taiwan",
-            "price": 12236,
-            "priceRaw": "NT$12,236",
-            "currencyPrefix": "NT$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "13:30 → 17:30"
-          },
-          {
-            "airline": "捷星航空 (JQ)",
-            "airlineRaw": "Jetstar",
-            "price": 12900,
-            "priceRaw": "NT$12,900",
-            "currencyPrefix": "NT$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "02:30 → 06:35"
-          },
-          {
-            "airline": "Peach Aviation",
-            "airlineRaw": "Peach Aviation",
-            "price": 13367,
-            "priceRaw": "NT$13,367",
-            "currencyPrefix": "NT$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "02:25 → 06:30"
-          }
-        ]
+        "bestCount": 0,
+        "cheapestCount": 0,
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,
@@ -312,51 +238,11 @@
     },
     "sin-bkk": {
       "noBag": {
-        "bestCount": 19,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 316,
-        "rawSamples": [
-          "4:00 PM | – | 5:35 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 316 | round trip",
-          "5:40 PM | – | 7:15 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 316 | round trip",
-          "12:25 PM | – | 1:45 PM | THAIBangkok Airways | 2 hr 20 min | SIN–BKK | Nonstop | 138 kg CO2e | +18% emissions | SGD 382 | round trip",
-          "8:15 AM | – | 9:35 AM | THAIBangkok Airways | 2 hr 20 min | SIN–BKK | Nonstop | 143 kg CO2e | +22% emissions | SGD 393 | round trip",
-          "5:10 PM | – | 6:45 PM | Singapore AirlinesBangkok Airways | 2 hr 35 min | SIN–BKK | Nonstop | 97 kg CO2e | -17% emissions | SGD 458 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "酷航 (TR)",
-            "airlineRaw": "Scoot",
-            "price": 316,
-            "priceRaw": "SGD316",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:00 → 17:35"
-          },
-          {
-            "airline": "酷航 (TR)",
-            "airlineRaw": "Scoot",
-            "price": 316,
-            "priceRaw": "SGD316",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "17:40 → 19:15"
-          },
-          {
-            "airline": "THAIBangkok Airways",
-            "airlineRaw": "THAIBangkok Airways",
-            "price": 382,
-            "priceRaw": "SGD382",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "12:25 → 13:45"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,
