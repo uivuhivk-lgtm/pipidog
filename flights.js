@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-20T05:08:02.362197+00:00",
+  "generatedAt": "2026-12-20T05:43:12.569346+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1475,7 +1475,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-20T05:07:23.775859+00:00"
+      "cachedAt": "2026-12-20T05:42:31.835294+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1600,6 +1600,29 @@ window.__FAREPULSE_LIVE__ = {
           "time": "16:00 → 17:35"
         },
         {
+          "airline": "THAIBangkok Airways",
+          "price": 382,
+          "direct": true,
+          "stops": 0,
+          "time": "12:25 → 13:45"
+        },
+        {
+          "airline": "Singapore AirlinesBangkok Airways",
+          "price": 446,
+          "direct": true,
+          "stops": 0,
+          "time": "17:10 → 18:45"
+        }
+      ],
+      "topFlightsCheapest": [
+        {
+          "airline": "酷航 (TR)",
+          "price": 316,
+          "direct": true,
+          "stops": 0,
+          "time": "16:00 → 17:35"
+        },
+        {
           "airline": "酷航 (TR)",
           "price": 316,
           "direct": true,
@@ -1607,14 +1630,13 @@ window.__FAREPULSE_LIVE__ = {
           "time": "17:40 → 19:15"
         },
         {
-          "airline": "THAIBangkok Airways",
-          "price": 382,
+          "airline": "酷航 (TR)",
+          "price": 341,
           "direct": true,
           "stops": 0,
-          "time": "12:25 → 13:45"
+          "time": "19:40 → 21:15"
         }
       ],
-      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "THAIBangkok Airways (已含寄艙)",
@@ -1640,7 +1662,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
-      "cachedAt": "2026-12-20T01:54:53.854704+00:00",
+      "cachedAt": "2026-12-20T05:43:11.926867+00:00",
       "avg30d": 318
     }
   ]
