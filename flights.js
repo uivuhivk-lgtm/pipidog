@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-21T04:42:54.976125+00:00",
+  "generatedAt": "2026-12-21T05:44:06.196949+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -198,43 +198,21 @@ window.__FAREPULSE_LIVE__ = {
           "time": "16:55 → 19:00"
         },
         {
-          "airline": "Hong Kong Express",
-          "price": 1417,
+          "airline": "泰國國際航空 (TG)",
+          "price": 2293,
           "direct": true,
           "stops": 0,
-          "time": "09:15 → 11:20"
+          "time": "12:55 → 14:55"
         },
         {
-          "airline": "Hong Kong Express",
-          "price": 1417,
+          "airline": "國泰航空 (CX)",
+          "price": 2475,
           "direct": true,
           "stops": 0,
-          "time": "13:35 → 15:40"
+          "time": "12:00 → 14:05"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "Hong Kong Express",
-          "price": 1367,
-          "direct": true,
-          "stops": 0,
-          "time": "16:55 → 19:00"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 1417,
-          "direct": true,
-          "stops": 0,
-          "time": "09:15 → 11:20"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 1417,
-          "direct": true,
-          "stops": 0,
-          "time": "13:35 → 15:40"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -245,22 +223,22 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 1417,
+          "price": 1377,
           "direct": true,
           "stops": 0,
-          "time": "09:15 → 11:20"
+          "time": "07:50 → 09:55"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
           "price": 1417,
           "direct": true,
           "stops": 0,
-          "time": "13:35 → 15:40"
+          "time": "09:15 → 11:20"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-01-08%20through%202027-01-12&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-01-08%20through%202027-01-12&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-18T22:06:58.778384+00:00",
+      "cachedAt": "2026-12-21T05:39:33.787234+00:00",
       "avg30d": 1464
     },
     {
@@ -464,18 +442,18 @@ window.__FAREPULSE_LIVE__ = {
       "holidayId": "cny-2027",
       "status": "ok",
       "saleStatus": "open",
-      "airline": "Trinity Airways",
+      "airline": "Cebu Pacific",
       "direct": false,
-      "price": 6138,
-      "cheapestTabPrice": 6138,
-      "priceWithBag": 6138,
-      "baggagePriceSource": "included",
-      "baggageIncluded": true,
-      "baggageFee": 0,
+      "price": 6585,
+      "cheapestTabPrice": 6585,
+      "priceWithBag": 6763,
+      "baggagePriceSource": "estimated",
+      "baggageIncluded": false,
+      "baggageFee": 178,
       "topFlightsNoBag": [
         {
           "airline": "大灣區航空 (HB)",
-          "price": 11217,
+          "price": 8977,
           "direct": true,
           "stops": 0,
           "time": "09:15 → 15:00"
@@ -488,63 +466,63 @@ window.__FAREPULSE_LIVE__ = {
           "time": "00:15 → 08:00"
         },
         {
-          "airline": "日本航空 (JL)",
-          "price": 14150,
-          "direct": false,
-          "stops": 1,
-          "time": "00:10 → 09:05"
+          "airline": "Cathay PacificJAL",
+          "price": 14366,
+          "direct": true,
+          "stops": 0,
+          "time": "09:10 → 14:50"
         }
       ],
       "topFlightsCheapest": [
         {
+          "airline": "Cebu Pacific",
+          "price": 6585,
+          "direct": false,
+          "stops": 1,
+          "time": "19:15 → 16:50"
+        },
+        {
           "airline": "Trinity Airways",
-          "price": 6138,
+          "price": 6763,
           "direct": false,
           "stops": 1,
           "time": "13:45 → 13:10"
         },
         {
-          "airline": "Cebu Pacific",
-          "price": 6403,
+          "airline": "大韓航空 (KE)",
+          "price": 8775,
           "direct": false,
           "stops": 1,
-          "time": "21:15 → 16:50"
-        },
-        {
-          "airline": "ANA, Air Do",
-          "price": 9776,
-          "direct": false,
-          "stops": 1,
-          "time": "14:20 → 22:35"
+          "time": "18:10 → 10:45"
         }
       ],
       "topFlightsWithBag": [
         {
           "airline": "Trinity Airways (已含寄艙)",
-          "price": 6138,
+          "price": 6763,
           "direct": false,
           "stops": 1,
           "time": "13:45 → 13:10"
         },
         {
           "airline": "Cebu Pacific (加寄艙估)",
-          "price": 7023,
+          "price": 7205,
           "direct": false,
           "stops": 1,
-          "time": "21:15 → 16:50"
+          "time": "19:15 → 16:50"
         },
         {
-          "airline": "ANA, Air Do (已含寄艙)",
-          "price": 9776,
+          "airline": "大韓航空 (KE) (已含寄艙)",
+          "price": 8775,
           "direct": false,
           "stops": 1,
-          "time": "14:20 → 22:35"
+          "time": "18:10 → 10:45"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-19T09:22:53.510084+00:00",
-      "avg30d": 6138
+      "cachedAt": "2026-12-21T05:40:17.790294+00:00",
+      "avg30d": 6585
     },
     {
       "id": "hkg-cny-bkk",
@@ -570,6 +548,13 @@ window.__FAREPULSE_LIVE__ = {
       "topFlightsNoBag": [
         {
           "airline": "Hong Kong Express",
+          "price": 2467,
+          "direct": true,
+          "stops": 0,
+          "time": "21:40 → 23:40"
+        },
+        {
+          "airline": "Hong Kong Express",
           "price": 2617,
           "direct": true,
           "stops": 0,
@@ -581,13 +566,6 @@ window.__FAREPULSE_LIVE__ = {
           "direct": true,
           "stops": 0,
           "time": "18:55 → 20:55"
-        },
-        {
-          "airline": "Cathay PacificBangkok Airways",
-          "price": 4105,
-          "direct": true,
-          "stops": 0,
-          "time": "16:00 → 18:05"
         }
       ],
       "topFlightsCheapest": [],
@@ -616,8 +594,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20BKK%20on%202027-02-07%20through%202027-02-13&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-20T07:05:10.481709+00:00",
-      "avg30d": 2573
+      "cachedAt": "2026-12-21T05:40:23.812243+00:00",
+      "avg30d": 2572
     },
     {
       "id": "hkg-easter-nrt",
@@ -1431,7 +1409,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-21T04:42:16.426105+00:00"
+      "cachedAt": "2026-12-21T05:43:39.441775+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1447,58 +1425,36 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "台灣虎航 (IT)",
       "direct": true,
-      "price": 12736,
-      "cheapestTabPrice": 12736,
+      "price": 12723,
+      "cheapestTabPrice": 12723,
       "priceWithBag": 14090,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
-      "baggageFee": 1354,
+      "baggageFee": 1367,
       "topFlightsNoBag": [
         {
-          "airline": "捷星航空 (JQ)",
-          "price": 12900,
-          "direct": true,
-          "stops": 0,
-          "time": "02:30 → 06:35"
-        },
-        {
-          "airline": "Peach Aviation",
-          "price": 13367,
-          "direct": true,
-          "stops": 0,
-          "time": "02:25 → 06:30"
-        },
-        {
-          "airline": "星宇航空 (JX)",
-          "price": 14869,
-          "direct": true,
-          "stops": 0,
-          "time": "15:00 → 19:00"
-        }
-      ],
-      "topFlightsCheapest": [
-        {
           "airline": "台灣虎航 (IT)",
-          "price": 12736,
+          "price": 12723,
           "direct": true,
           "stops": 0,
           "time": "13:30 → 17:30"
         },
         {
           "airline": "捷星航空 (JQ)",
-          "price": 12900,
+          "price": 12887,
           "direct": true,
           "stops": 0,
           "time": "02:30 → 06:35"
         },
         {
           "airline": "Peach Aviation",
-          "price": 13367,
+          "price": 13354,
           "direct": true,
           "stops": 0,
           "time": "02:25 → 06:30"
         }
       ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -1509,14 +1465,14 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "星宇航空 (JX) (已含寄艙)",
-          "price": 14869,
+          "price": 14856,
           "direct": true,
           "stops": 0,
           "time": "15:00 → 19:00"
         },
         {
           "airline": "China AirlinesJAL (已含寄艙)",
-          "price": 15081,
+          "price": 15068,
           "direct": true,
           "stops": 0,
           "time": "14:25 → 18:30"
@@ -1524,8 +1480,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
-      "cachedAt": "2026-12-20T19:59:02.433510+00:00",
-      "avg30d": 12736
+      "cachedAt": "2026-12-21T05:43:45.649021+00:00",
+      "avg30d": 12723
     },
     {
       "id": "sin-bkk",
