@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:15:18.344488+00:00",
+  "generatedAt": "2026-12-22T19:04:40.285537+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -186,11 +186,51 @@
     },
     "hkg-midautumn-hnd": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 10,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 2335,
+        "rawSamples": [
+          "5:35 PM | – | 10:55 PM | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,435 | round trip | Avoids as much CO2e as 3,896 trees absorb in a day",
+          "3:15 PM | – | 8:25 PM | JALCathay Pacific | 4 hr 10 min | HKG–HND | Nonstop | 199 kg CO2e | -21% emissions | HK$5,902 | round trip",
+          "2:35 PM | – | 8:00 PM | ANA | 4 hr 25 min | HKG–HND | Nonstop | 257 kg CO2e | Avg emissions | HK$5,918 | round trip",
+          "4:20 PM | – | 9:35 PM | Cathay PacificJAL | 4 hr 15 min | HKG–HND | Nonstop | 204 kg CO2e | -19% emissions | HK$5,930 | round trip",
+          "8:00 PM | – | 1:20 AM+1 | Hong Kong Express | 4 hr 20 min | HKG–HND | Nonstop | 189 kg CO2e | -25% emissions | HK$2,335 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 2435,
+            "priceRaw": "HK$2,435",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "17:35 → 22:55"
+          },
+          {
+            "airline": "JALCathay Pacific",
+            "airlineRaw": "JALCathay Pacific",
+            "price": 5902,
+            "priceRaw": "HK$5,902",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "15:15 → 20:25"
+          },
+          {
+            "airline": "全日空 (NH)",
+            "airlineRaw": "ANA",
+            "price": 5918,
+            "priceRaw": "HK$5,918",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "14:35 → 20:00"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
