@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:47:00.774440+00:00",
+  "generatedAt": "2026-12-23T00:20:13.648399+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -95,11 +95,51 @@
     },
     "hkg-easter-nrt": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 16,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 4007,
+        "rawSamples": [
+          "2:55 PM | – | 8:00 PM | Hong Kong Express | 4 hr 5 min | HKG–NRT | Nonstop | 200 kg CO2e | -21% emissions | HK$4,244 | round trip | Avoids as much CO2e as 3,226 trees absorb in a day",
+          "9:05 AM | – | 2:10 PM | Greater Bay Airlines | 4 hr 5 min | HKG–NRT | Nonstop | 248 kg CO2e | Avg emissions | HK$7,160 | round trip",
+          "8:15 AM | – | 1:10 PM | Cathay PacificJAL | 3 hr 55 min | HKG–NRT | Nonstop | 232 kg CO2e | -8% emissions | HK$8,679 | round trip",
+          "8:45 PM | – | 6:30 PM+1 | China Airlines | 20 hr 45 min | HKG–NRT | 1 stop | 15 hr 55 min KHH | 310 kg CO2e | +23% emissions | HK$4,007 | round trip",
+          "10:00 AM | – | 10:20 AM+1 | Cebu Pacific | 23 hr 20 min | HKG–NRT | 1 stop | 17 hr 10 min CRK | 319 kg CO2e | +26% emissions | HK$4,590 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 4244,
+            "priceRaw": "HK$4,244",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "14:55 → 20:00"
+          },
+          {
+            "airline": "大灣區航空 (HB)",
+            "airlineRaw": "Greater Bay Airlines",
+            "price": 7160,
+            "priceRaw": "HK$7,160",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:05 → 14:10"
+          },
+          {
+            "airline": "Cathay PacificJAL",
+            "airlineRaw": "Cathay PacificJAL",
+            "price": 8679,
+            "priceRaw": "HK$8,679",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "08:15 → 13:10"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
