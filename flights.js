@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-24T00:00:51.539321+00:00",
+  "generatedAt": "2026-12-24T00:43:11.740052+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -879,8 +879,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-22T17:29:50.498659+00:00",
-      "avg30d": 1356
+      "cachedAt": "2026-12-24T00:40:29.607724+00:00",
+      "avg30d": 1354
     },
     {
       "id": "hkg-buddha-oka",
@@ -897,76 +897,54 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "Hong Kong Express",
       "direct": true,
-      "price": 2259,
-      "cheapestTabPrice": 2259,
-      "priceWithBag": 2259,
+      "price": 2262,
+      "cheapestTabPrice": 2262,
+      "priceWithBag": 2262,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
       "topFlightsNoBag": [
         {
           "airline": "Hong Kong Express",
-          "price": 2259,
-          "direct": true,
-          "stops": 0,
-          "time": "14:25 → 18:05"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 2259,
+          "price": 2262,
           "direct": true,
           "stops": 0,
           "time": "15:50 → 19:30"
         },
         {
           "airline": "Hong Kong Express",
-          "price": 2429,
-          "direct": true,
-          "stops": 0,
-          "time": "07:00 → 10:35"
-        }
-      ],
-      "topFlightsCheapest": [
-        {
-          "airline": "Hong Kong Express",
-          "price": 2259,
+          "price": 2414,
           "direct": true,
           "stops": 0,
           "time": "14:25 → 18:05"
         },
         {
           "airline": "Hong Kong Express",
-          "price": 2259,
-          "direct": true,
-          "stops": 0,
-          "time": "15:50 → 19:30"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 2429,
+          "price": 2441,
           "direct": true,
           "stops": 0,
           "time": "07:00 → 10:35"
         }
       ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 2259,
-          "direct": true,
-          "stops": 0,
-          "time": "14:25 → 18:05"
-        },
-        {
-          "airline": "Hong Kong Express (已含寄艙)",
-          "price": 2259,
+          "price": 2262,
           "direct": true,
           "stops": 0,
           "time": "15:50 → 19:30"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 2429,
+          "price": 2414,
+          "direct": true,
+          "stops": 0,
+          "time": "14:25 → 18:05"
+        },
+        {
+          "airline": "Hong Kong Express (已含寄艙)",
+          "price": 2441,
           "direct": true,
           "stops": 0,
           "time": "07:00 → 10:35"
@@ -974,8 +952,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20OKA%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-23T01:29:30.261336+00:00",
-      "avg30d": 2321
+      "cachedAt": "2026-12-24T00:40:35.682593+00:00",
+      "avg30d": 2320
     },
     {
       "id": "hkg-dragon-kix",
@@ -1453,7 +1431,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-24T00:00:12.907796+00:00"
+      "cachedAt": "2026-12-24T00:42:33.211805+00:00"
     },
     {
       "id": "tpe-nrt",
