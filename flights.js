@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-25T01:13:22.331572+00:00",
+  "generatedAt": "2026-12-25T02:12:06.520422+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -588,11 +588,11 @@ window.__FAREPULSE_LIVE__ = {
       "holidayId": "easter-2027",
       "status": "ok",
       "saleStatus": "open",
-      "airline": "長榮航空 (BR)",
+      "airline": "中華航空 (CI)",
       "direct": false,
-      "price": 3601,
-      "cheapestTabPrice": 3601,
-      "priceWithBag": 3601,
+      "price": 4005,
+      "cheapestTabPrice": 4005,
+      "priceWithBag": 4005,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
@@ -606,7 +606,7 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "大灣區航空 (HB)",
-          "price": 6483,
+          "price": 6218,
           "direct": true,
           "stops": 0,
           "time": "09:05 → 14:10"
@@ -621,11 +621,11 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "topFlightsCheapest": [
         {
-          "airline": "長榮航空 (BR)",
-          "price": 3601,
+          "airline": "中華航空 (CI)",
+          "price": 4005,
           "direct": false,
           "stops": 1,
-          "time": "21:50 → 19:20"
+          "time": "20:45 → 18:30"
         },
         {
           "airline": "Hong Kong Express",
@@ -644,11 +644,11 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "topFlightsWithBag": [
         {
-          "airline": "長榮航空 (BR) (已含寄艙)",
-          "price": 3601,
+          "airline": "中華航空 (CI) (已含寄艙)",
+          "price": 4005,
           "direct": false,
           "stops": 1,
-          "time": "21:50 → 19:20"
+          "time": "20:45 → 18:30"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -667,8 +667,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-24T19:35:31.048467+00:00",
-      "avg30d": 3701
+      "cachedAt": "2026-12-25T02:08:43.240916+00:00",
+      "avg30d": 4005
     },
     {
       "id": "hkg-easter-syd",
@@ -1025,8 +1025,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-06-09%20through%202027-06-13&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20KIX%20on%202027-06-09%20through%202027-06-13&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-24T10:58:16.828192+00:00",
-      "avg30d": 3035
+      "cachedAt": "2026-12-25T02:09:47.745163+00:00",
+      "avg30d": 3034
     },
     {
       "id": "hkg-dragon-fuk",
@@ -1409,7 +1409,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-25T01:12:41.713108+00:00"
+      "cachedAt": "2026-12-25T02:11:25.856492+00:00"
     },
     {
       "id": "tpe-nrt",
