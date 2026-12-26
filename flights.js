@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-26T10:16:48.122415+00:00",
+  "generatedAt": "2026-12-26T10:49:10.949337+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1409,7 +1409,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-26T10:16:07.715565+00:00"
+      "cachedAt": "2026-12-26T10:48:30.224576+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1497,16 +1497,16 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "酷航 (TR)",
       "direct": true,
-      "price": 391,
-      "cheapestTabPrice": 391,
+      "price": 387,
+      "cheapestTabPrice": 387,
       "priceWithBag": 430,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
-      "baggageFee": 39,
+      "baggageFee": 43,
       "topFlightsNoBag": [
         {
           "airline": "酷航 (TR)",
-          "price": 391,
+          "price": 387,
           "direct": true,
           "stops": 0,
           "time": "17:40 → 19:15"
@@ -1526,29 +1526,7 @@ window.__FAREPULSE_LIVE__ = {
           "time": "07:00 → 08:25"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "酷航 (TR)",
-          "price": 391,
-          "direct": true,
-          "stops": 0,
-          "time": "17:40 → 19:15"
-        },
-        {
-          "airline": "酷航 (TR)",
-          "price": 416,
-          "direct": true,
-          "stops": 0,
-          "time": "16:00 → 17:35"
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "price": 430,
-          "direct": false,
-          "stops": 1,
-          "time": "15:25 → 19:20"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Malaysia Airlines (已含寄艙)",
@@ -1559,7 +1537,7 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "Sun PhuQuoc Airways (已含寄艙)",
-          "price": 441,
+          "price": 440,
           "direct": false,
           "stops": 1,
           "time": "14:20 → 12:00"
@@ -1574,8 +1552,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
-      "cachedAt": "2026-12-25T07:46:43.383880+00:00",
-      "avg30d": 391
+      "cachedAt": "2026-12-26T10:49:10.298184+00:00",
+      "avg30d": 387
     }
   ]
 };
