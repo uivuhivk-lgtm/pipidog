@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:04:44.465906+00:00",
+  "generatedAt": "2026-12-27T23:36:59.086223+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -238,11 +238,51 @@
     },
     "sin-bkk": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 19,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 391,
+        "rawSamples": [
+          "5:40 PM | – | 7:15 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 391 | round trip",
+          "12:25 PM | – | 1:45 PM | THAI | 2 hr 20 min | SIN–BKK | Nonstop | 138 kg CO2e | +18% emissions | SGD 443 | round trip",
+          "5:10 PM | – | 6:45 PM | Singapore AirlinesBangkok Airways | 2 hr 35 min | SIN–BKK | Nonstop | 97 kg CO2e | -17% emissions | SGD 509 | round trip",
+          "4:00 PM | – | 5:35 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 416 | round trip",
+          "7:15 PM | – | 8:35 PM | THAIBangkok Airways | 2 hr 20 min | SIN–BKK | Nonstop | 143 kg CO2e | +22% emissions | SGD 443 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "酷航 (TR)",
+            "airlineRaw": "Scoot",
+            "price": 391,
+            "priceRaw": "SGD391",
+            "currencyPrefix": "SGD",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "17:40 → 19:15"
+          },
+          {
+            "airline": "泰國國際航空 (TG)",
+            "airlineRaw": "THAI",
+            "price": 443,
+            "priceRaw": "SGD443",
+            "currencyPrefix": "SGD",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "12:25 → 13:45"
+          },
+          {
+            "airline": "Singapore AirlinesBangkok Airways",
+            "airlineRaw": "Singapore AirlinesBangkok Airways",
+            "price": 509,
+            "priceRaw": "SGD509",
+            "currencyPrefix": "SGD",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "17:10 → 18:45"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
