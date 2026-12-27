@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-27T15:05:27.925438+00:00",
+  "generatedAt": "2026-12-27T15:37:25.473231+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -109,87 +109,65 @@ window.__FAREPULSE_LIVE__ = {
       "days": 5,
       "status": "ok",
       "saleStatus": "open",
-      "airline": "Hong Kong Express",
+      "airline": "捷星航空 (JQ)",
       "direct": true,
-      "price": 1964,
-      "cheapestTabPrice": 1964,
-      "priceWithBag": 1964,
-      "baggagePriceSource": "included",
-      "baggageIncluded": true,
-      "baggageFee": 0,
+      "price": 2411,
+      "cheapestTabPrice": 2411,
+      "priceWithBag": 2544,
+      "baggagePriceSource": "estimated",
+      "baggageIncluded": false,
+      "baggageFee": 133,
       "topFlightsNoBag": [
         {
-          "airline": "Hong Kong Express",
-          "price": 1964,
-          "direct": true,
-          "stops": 0,
-          "time": "14:55 → 20:00"
-        },
-        {
           "airline": "捷星航空 (JQ)",
-          "price": 2207,
+          "price": 2411,
           "direct": true,
           "stops": 0,
           "time": "01:10 → 06:20"
         },
         {
           "airline": "Hong Kong Express",
-          "price": 2264,
+          "price": 2744,
           "direct": true,
           "stops": 0,
           "time": "09:20 → 14:25"
-        }
-      ],
-      "topFlightsCheapest": [
-        {
-          "airline": "Hong Kong Express",
-          "price": 1964,
-          "direct": true,
-          "stops": 0,
-          "time": "14:55 → 20:00"
         },
         {
-          "airline": "捷星航空 (JQ)",
-          "price": 2207,
+          "airline": "Cathay PacificJAL",
+          "price": 4128,
           "direct": true,
           "stops": 0,
-          "time": "01:10 → 06:20"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 2264,
-          "direct": true,
-          "stops": 0,
-          "time": "09:20 → 14:25"
+          "time": "09:05 → 14:05"
         }
       ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 1964,
-          "direct": true,
-          "stops": 0,
-          "time": "14:55 → 20:00"
-        },
-        {
-          "airline": "Hong Kong Express (已含寄艙)",
-          "price": 2264,
-          "direct": true,
-          "stops": 0,
-          "time": "09:20 → 14:25"
-        },
-        {
-          "airline": "Hong Kong Express (已含寄艙)",
-          "price": 2264,
+          "price": 2544,
           "direct": true,
           "stops": 0,
           "time": "02:00 → 07:05"
+        },
+        {
+          "airline": "Hong Kong Express (已含寄艙)",
+          "price": 2544,
+          "direct": true,
+          "stops": 0,
+          "time": "10:50 → 15:55"
+        },
+        {
+          "airline": "Hong Kong Express (已含寄艙)",
+          "price": 2544,
+          "direct": true,
+          "stops": 0,
+          "time": "14:55 → 20:00"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-01-14%20through%202027-01-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-01-14%20through%202027-01-19&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-25T06:26:13.653519+00:00",
-      "avg30d": 2146
+      "cachedAt": "2026-12-27T15:31:48.009592+00:00",
+      "avg30d": 2411
     },
     {
       "id": "hkg-bkk",
@@ -1409,7 +1387,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-27T15:04:47.398388+00:00"
+      "cachedAt": "2026-12-27T15:36:45.030828+00:00"
     },
     {
       "id": "tpe-nrt",
