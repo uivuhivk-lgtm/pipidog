@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:23:19.240462+00:00",
+  "generatedAt": "2026-12-27T19:10:23.794747+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -121,11 +121,51 @@
     },
     "hkg-buddha-tpe": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 32,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 1219,
+        "rawSamples": [
+          "2:55 PM | – | 4:45 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 75 kg CO2e | -29% emissions | HK$1,219 | round trip | Avoids as much CO2e as 1,826 trees absorb in a day",
+          "6:40 PM | – | 8:30 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 75 kg CO2e | -29% emissions | HK$1,219 | round trip",
+          "12:35 PM | – | 2:25 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 75 kg CO2e | -29% emissions | HK$1,239 | round trip",
+          "10:55 AM | – | 12:45 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 75 kg CO2e | -29% emissions | HK$1,309 | round trip",
+          "2:05 PM | – | 3:55 PM | China Airlines | 1 hr 50 min | HKG–TPE | Nonstop | 124 kg CO2e | +18% emissions | HK$1,687 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 1219,
+            "priceRaw": "HK$1,219",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "14:55 → 16:45"
+          },
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 1219,
+            "priceRaw": "HK$1,219",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "18:40 → 20:30"
+          },
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 1239,
+            "priceRaw": "HK$1,239",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "12:35 → 14:25"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
@@ -225,12 +265,86 @@
     },
     "tpe-nrt": {
       "noBag": {
-        "bestCount": 0,
-        "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
-        "cheapestTop3": []
+        "bestCount": 23,
+        "cheapestCount": 23,
+        "cheapestBadgePrice": 12271,
+        "rawSamples": [
+          "2:30 AM | – | 6:35 AM | Jetstar | 3 hr 5 min | TPE–NRT | Nonstop | 152 kg CO2e | -18% emissions | NT$12,271 | round trip",
+          "2:25 PM | – | 6:30 PM | Scoot | 3 hr 5 min | TPE–NRT | Nonstop | 139 kg CO2e | -25% emissions | NT$12,441 | round trip | Avoids as much CO2e as 2,861 trees absorb in a day",
+          "1:30 PM | – | 5:30 PM | Tigerair Taiwan | 3 hr | TPE–NRT | Nonstop | 183 kg CO2e | Avg emissions | NT$12,707 | round trip",
+          "2:25 PM | – | 6:30 PM | China AirlinesJAL | 3 hr 5 min | TPE–NRT | Nonstop | 163 kg CO2e | -12% emissions | NT$15,047 | round trip",
+          "3:00 PM | – | 7:00 PM | STARLUX Airlines | 3 hr | TPE–NRT | Nonstop | 176 kg CO2e | Avg emissions | NT$15,801 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "捷星航空 (JQ)",
+            "airlineRaw": "Jetstar",
+            "price": 12271,
+            "priceRaw": "NT$12,271",
+            "currencyPrefix": "NT$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "02:30 → 06:35"
+          },
+          {
+            "airline": "酷航 (TR)",
+            "airlineRaw": "Scoot",
+            "price": 12441,
+            "priceRaw": "NT$12,441",
+            "currencyPrefix": "NT$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "14:25 → 18:30"
+          },
+          {
+            "airline": "台灣虎航 (IT)",
+            "airlineRaw": "Tigerair Taiwan",
+            "price": 12707,
+            "priceRaw": "NT$12,707",
+            "currencyPrefix": "NT$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "13:30 → 17:30"
+          }
+        ],
+        "cheapestTop3": [
+          {
+            "airline": "捷星航空 (JQ)",
+            "airlineRaw": "Jetstar",
+            "price": 12271,
+            "priceRaw": "NT$12,271",
+            "currencyPrefix": "NT$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "02:30 → 06:35"
+          },
+          {
+            "airline": "酷航 (TR)",
+            "airlineRaw": "Scoot",
+            "price": 12441,
+            "priceRaw": "NT$12,441",
+            "currencyPrefix": "NT$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "14:25 → 18:30"
+          },
+          {
+            "airline": "台灣虎航 (IT)",
+            "airlineRaw": "Tigerair Taiwan",
+            "price": 12707,
+            "priceRaw": "NT$12,707",
+            "currencyPrefix": "NT$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "13:30 → 17:30"
+          }
+        ]
       },
       "error": null,
       "currencyMismatch": false,
