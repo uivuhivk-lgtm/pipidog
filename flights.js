@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-28T19:38:26.342035+00:00",
+  "generatedAt": "2026-12-28T20:19:42.919002+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1365,7 +1365,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-28T19:37:47.546840+00:00"
+      "cachedAt": "2026-12-28T20:19:02.201842+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1475,16 +1475,16 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "酷航 (TR)",
       "direct": true,
-      "price": 391,
-      "cheapestTabPrice": 391,
-      "priceWithBag": 443,
+      "price": 338,
+      "cheapestTabPrice": 338,
+      "priceWithBag": 441,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
-      "baggageFee": 52,
+      "baggageFee": 103,
       "topFlightsNoBag": [
         {
           "airline": "酷航 (TR)",
-          "price": 391,
+          "price": 338,
           "direct": true,
           "stops": 0,
           "time": "17:40 → 19:15"
@@ -1498,27 +1498,27 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "Singapore AirlinesBangkok Airways",
-          "price": 509,
+          "price": 624,
           "direct": true,
           "stops": 0,
-          "time": "17:10 → 18:45"
+          "time": "07:00 → 08:25"
         }
       ],
       "topFlightsCheapest": [],
       "topFlightsWithBag": [
+        {
+          "airline": "Sun PhuQuoc Airways (已含寄艙)",
+          "price": 441,
+          "direct": false,
+          "stops": 1,
+          "time": "14:20 → 12:00"
+        },
         {
           "airline": "泰國國際航空 (TG) (已含寄艙)",
           "price": 443,
           "direct": true,
           "stops": 0,
           "time": "12:25 → 13:45"
-        },
-        {
-          "airline": "THAIBangkok Airways (已含寄艙)",
-          "price": 443,
-          "direct": true,
-          "stops": 0,
-          "time": "19:15 → 20:35"
         },
         {
           "airline": "泰國國際航空 (TG) (已含寄艙)",
@@ -1530,8 +1530,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
-      "cachedAt": "2026-12-27T23:36:58.440981+00:00",
-      "avg30d": 391
+      "cachedAt": "2026-12-28T20:19:42.286247+00:00",
+      "avg30d": 338
     }
   ]
 };

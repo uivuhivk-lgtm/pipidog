@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:38:26.341631+00:00",
+  "generatedAt": "2026-12-28T20:19:42.918667+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -238,11 +238,51 @@
     },
     "sin-bkk": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 19,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 338,
+        "rawSamples": [
+          "5:40 PM | – | 7:15 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 338 | round trip",
+          "12:25 PM | – | 1:45 PM | THAI | 2 hr 20 min | SIN–BKK | Nonstop | 138 kg CO2e | +18% emissions | SGD 443 | round trip",
+          "7:00 AM | – | 8:25 AM | Singapore AirlinesBangkok Airways | 2 hr 25 min | SIN–BKK | Nonstop | 132 kg CO2e | +13% emissions | SGD 624 | round trip",
+          "4:00 PM | – | 5:35 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 383 | round trip",
+          "2:25 PM | – | 4:00 PM | ScootSingapore Airlines | 2 hr 35 min | SIN–BKK | Nonstop | 109 kg CO2e | -7% emissions | SGD 418 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "酷航 (TR)",
+            "airlineRaw": "Scoot",
+            "price": 338,
+            "priceRaw": "SGD338",
+            "currencyPrefix": "SGD",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "17:40 → 19:15"
+          },
+          {
+            "airline": "泰國國際航空 (TG)",
+            "airlineRaw": "THAI",
+            "price": 443,
+            "priceRaw": "SGD443",
+            "currencyPrefix": "SGD",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "12:25 → 13:45"
+          },
+          {
+            "airline": "Singapore AirlinesBangkok Airways",
+            "airlineRaw": "Singapore AirlinesBangkok Airways",
+            "price": 624,
+            "priceRaw": "SGD624",
+            "currencyPrefix": "SGD",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "07:00 → 08:25"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
