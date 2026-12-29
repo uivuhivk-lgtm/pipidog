@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-29T21:26:15.458636+00:00",
+  "generatedAt": "2026-12-29T22:05:07.132703+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1284,23 +1284,23 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "ANAOperated by ANA Wings",
       "direct": false,
-      "price": 6469,
-      "cheapestTabPrice": 6469,
-      "priceWithBag": 6469,
+      "price": 6919,
+      "cheapestTabPrice": 6919,
+      "priceWithBag": 6919,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
       "topFlightsNoBag": [
         {
           "airline": "ANAOperated by ANA Wings",
-          "price": 6469,
+          "price": 6919,
           "direct": false,
           "stops": 1,
           "time": "09:30 → 19:35"
         },
         {
           "airline": "ANAOperated by ANA Wings",
-          "price": 6475,
+          "price": 6925,
           "direct": false,
           "stops": 1,
           "time": "23:55 → 07:50"
@@ -1316,21 +1316,21 @@ window.__FAREPULSE_LIVE__ = {
       "topFlightsCheapest": [
         {
           "airline": "ANAOperated by ANA Wings",
-          "price": 6469,
+          "price": 6919,
           "direct": false,
           "stops": 1,
           "time": "09:30 → 19:35"
         },
         {
           "airline": "ANAOperated by ANA Wings",
-          "price": 6475,
+          "price": 6925,
           "direct": false,
           "stops": 1,
           "time": "23:55 → 07:50"
         },
         {
           "airline": "ANA, Air Do",
-          "price": 6475,
+          "price": 6925,
           "direct": false,
           "stops": 1,
           "time": "23:55 → 08:25"
@@ -1339,21 +1339,21 @@ window.__FAREPULSE_LIVE__ = {
       "topFlightsWithBag": [
         {
           "airline": "ANAOperated by ANA Wings (已含寄艙)",
-          "price": 6469,
+          "price": 6919,
           "direct": false,
           "stops": 1,
           "time": "09:30 → 19:35"
         },
         {
           "airline": "ANAOperated by ANA Wings (已含寄艙)",
-          "price": 6475,
+          "price": 6925,
           "direct": false,
           "stops": 1,
           "time": "23:55 → 07:50"
         },
         {
           "airline": "ANA, Air Do (已含寄艙)",
-          "price": 6475,
+          "price": 6925,
           "direct": false,
           "stops": 1,
           "time": "23:55 → 08:25"
@@ -1361,8 +1361,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-29T18:17:04.677933+00:00",
-      "avg30d": 6885
+      "cachedAt": "2026-12-29T22:04:23.779712+00:00",
+      "avg30d": 6919
     },
     {
       "id": "hkg-xmas-nrt",
@@ -1387,7 +1387,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-29T21:25:34.504585+00:00"
+      "cachedAt": "2026-12-29T22:04:41.907465+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1480,8 +1480,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
-      "cachedAt": "2026-12-29T20:40:41.394857+00:00",
-      "avg30d": 12509
+      "cachedAt": "2026-12-29T22:04:48.308218+00:00",
+      "avg30d": 12485
     },
     {
       "id": "sin-bkk",
