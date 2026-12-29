@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:03:19.481419+00:00",
+  "generatedAt": "2026-12-29T10:51:29.378095+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -69,12 +69,86 @@
     },
     "hkg-cny-cts": {
       "noBag": {
-        "bestCount": 0,
-        "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
-        "cheapestTop3": []
+        "bestCount": 12,
+        "cheapestCount": 12,
+        "cheapestBadgePrice": 6404,
+        "rawSamples": [
+          "12:15 AM | – | 8:00 AM | ANAOperated by ANA Wings | 6 hr 45 min | HKG–CTS | 1 stop | 1 hr 30 min HND | 323 kg CO2e | Avg emissions | HK$11,106 | round trip",
+          "9:15 AM | – | 3:00 PM | Greater Bay Airlines | 4 hr 45 min | HKG–CTS | Nonstop | 249 kg CO2e | -25% emissions | HK$11,217 | round trip | Avoids as much CO2e as 4,992 trees absorb in a day",
+          "10:25 AM | – | 4:00 PM | Cathay PacificJAL | 4 hr 35 min | HKG–CTS | Nonstop | 298 kg CO2e | -10% emissions | HK$14,852 | round trip",
+          "1:45 PM | – | 1:10 PM+1 | Trinity Airways | 22 hr 25 min | HKG–CTS | 1 stop | 15 hr 45 min ICN | 314 kg CO2e | Avg emissions | HK$6,404 | round trip",
+          "7:15 PM | – | 4:50 PM+1 | Cebu Pacific | 20 hr 35 min | HKG–CTS | 1 stop | 12 hr 55 min MNL | 351 kg CO2e | +6% emissions | HK$6,577 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "ANAOperated by ANA Wings",
+            "airlineRaw": "ANAOperated by ANA Wings",
+            "price": 11106,
+            "priceRaw": "HK$11,106",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": false,
+            "stops": 1,
+            "time": "00:15 → 08:00"
+          },
+          {
+            "airline": "大灣區航空 (HB)",
+            "airlineRaw": "Greater Bay Airlines",
+            "price": 11217,
+            "priceRaw": "HK$11,217",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:15 → 15:00"
+          },
+          {
+            "airline": "Cathay PacificJAL",
+            "airlineRaw": "Cathay PacificJAL",
+            "price": 14852,
+            "priceRaw": "HK$14,852",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "10:25 → 16:00"
+          }
+        ],
+        "cheapestTop3": [
+          {
+            "airline": "ANAOperated by ANA Wings",
+            "airlineRaw": "ANAOperated by ANA Wings",
+            "price": 11106,
+            "priceRaw": "HK$11,106",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": false,
+            "stops": 1,
+            "time": "00:15 → 08:00"
+          },
+          {
+            "airline": "大灣區航空 (HB)",
+            "airlineRaw": "Greater Bay Airlines",
+            "price": 11217,
+            "priceRaw": "HK$11,217",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:15 → 15:00"
+          },
+          {
+            "airline": "Cathay PacificJAL",
+            "airlineRaw": "Cathay PacificJAL",
+            "price": 14852,
+            "priceRaw": "HK$14,852",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "10:25 → 16:00"
+          }
+        ]
       },
       "error": null,
       "currencyMismatch": false,
