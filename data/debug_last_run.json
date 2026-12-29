@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:40:11.318368+00:00",
+  "generatedAt": "2026-12-29T23:14:15.694778+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -199,12 +199,86 @@
     },
     "hkg-national-cts": {
       "noBag": {
-        "bestCount": 0,
-        "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
-        "cheapestTop3": []
+        "bestCount": 8,
+        "cheapestCount": 8,
+        "cheapestBadgePrice": 6919,
+        "rawSamples": [
+          "9:30 AM | – | 7:35 PM | ANAOperated by ANA Wings | 9 hr 5 min | HKG–CTS | 1 stop | 2 hr 40 min NRT | 325 kg CO2e | Avg emissions | HK$6,919 | round trip",
+          "11:55 PM | – | 7:50 AM+1 | ANAOperated by ANA Wings | 6 hr 55 min | HKG–CTS | 1 stop | 1 hr 25 min HND | 311 kg CO2e | -6% emissions | HK$6,925 | round trip",
+          "9:05 AM | – | 3:05 PM | Greater Bay Airlines | 5 hr | HKG–CTS | Nonstop | 249 kg CO2e | -25% emissions | HK$7,925 | round trip | Avoids as much CO2e as 4,992 trees absorb in a day",
+          "11:55 PM | – | 8:25 AM+1 | ANA, Air Do | 7 hr 30 min | HKG–CTS | 1 stop | 2 hr HND | 312 kg CO2e | -6% emissions | HK$6,925 | round trip",
+          "1:40 AM | – | 1:25 PM | Korean Air | 10 hr 45 min | HKG–CTS | 1 stop | 4 hr 15 min ICN | 364 kg CO2e | +10% emissions | HK$7,173 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "ANAOperated by ANA Wings",
+            "airlineRaw": "ANAOperated by ANA Wings",
+            "price": 6919,
+            "priceRaw": "HK$6,919",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": false,
+            "stops": 1,
+            "time": "09:30 → 19:35"
+          },
+          {
+            "airline": "ANAOperated by ANA Wings",
+            "airlineRaw": "ANAOperated by ANA Wings",
+            "price": 6925,
+            "priceRaw": "HK$6,925",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": false,
+            "stops": 1,
+            "time": "23:55 → 07:50"
+          },
+          {
+            "airline": "大灣區航空 (HB)",
+            "airlineRaw": "Greater Bay Airlines",
+            "price": 7925,
+            "priceRaw": "HK$7,925",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:05 → 15:05"
+          }
+        ],
+        "cheapestTop3": [
+          {
+            "airline": "ANAOperated by ANA Wings",
+            "airlineRaw": "ANAOperated by ANA Wings",
+            "price": 6919,
+            "priceRaw": "HK$6,919",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": false,
+            "stops": 1,
+            "time": "09:30 → 19:35"
+          },
+          {
+            "airline": "ANAOperated by ANA Wings",
+            "airlineRaw": "ANAOperated by ANA Wings",
+            "price": 6925,
+            "priceRaw": "HK$6,925",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": false,
+            "stops": 1,
+            "time": "23:55 → 07:50"
+          },
+          {
+            "airline": "大灣區航空 (HB)",
+            "airlineRaw": "Greater Bay Airlines",
+            "price": 7925,
+            "priceRaw": "HK$7,925",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "09:05 → 15:05"
+          }
+        ]
       },
       "error": null,
       "currencyMismatch": false,
