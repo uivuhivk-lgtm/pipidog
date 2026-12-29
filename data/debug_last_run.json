@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:05:57.802577+00:00",
+  "generatedAt": "2026-12-29T08:18:02.673827+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -30,51 +30,11 @@
     },
     "hkg-bkk": {
       "noBag": {
-        "bestCount": 18,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 1367,
-        "rawSamples": [
-          "4:55 PM | – | 7:00 PM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 136 kg CO2e | -25% emissions | HK$1,367 | round trip | Avoids as much CO2e as 2,800 trees absorb in a day",
-          "12:55 PM | – | 2:55 PM | THAI | 3 hr | HKG–BKK | Nonstop | 198 kg CO2e | +9% emissions | HK$2,294 | round trip",
-          "12:00 PM | – | 2:05 PM | Cathay Pacific | 3 hr 5 min | HKG–BKK | Nonstop | 168 kg CO2e | -8% emissions | HK$2,476 | round trip",
-          "7:50 AM | – | 9:55 AM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 136 kg CO2e | -25% emissions | HK$1,377 | round trip",
-          "1:35 PM | – | 3:40 PM | Hong Kong Express | 3 hr 5 min | HKG–BKK | Nonstop | 136 kg CO2e | -25% emissions | HK$1,417 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1367,
-            "priceRaw": "HK$1,367",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:55 → 19:00"
-          },
-          {
-            "airline": "泰國國際航空 (TG)",
-            "airlineRaw": "THAI",
-            "price": 2294,
-            "priceRaw": "HK$2,294",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "12:55 → 14:55"
-          },
-          {
-            "airline": "國泰航空 (CX)",
-            "airlineRaw": "Cathay Pacific",
-            "price": 2476,
-            "priceRaw": "HK$2,476",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "12:00 → 14:05"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,
