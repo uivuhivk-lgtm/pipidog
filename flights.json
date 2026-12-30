@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:31:15.162168+00:00",
+  "generatedAt": "2026-12-30T20:18:48.677902+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -612,76 +612,54 @@
       "saleStatus": "open",
       "airline": "中華航空 (CI)",
       "direct": false,
-      "price": 4005,
-      "cheapestTabPrice": 4005,
-      "priceWithBag": 4005,
+      "price": 3663,
+      "cheapestTabPrice": 3663,
+      "priceWithBag": 3663,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
       "topFlightsNoBag": [
         {
           "airline": "Hong Kong Express",
-          "price": 4244,
+          "price": 4354,
           "direct": true,
           "stops": 0,
           "time": "14:55 → 20:00"
         },
         {
           "airline": "大灣區航空 (HB)",
-          "price": 6218,
+          "price": 6481,
           "direct": true,
           "stops": 0,
           "time": "09:05 → 14:10"
         },
         {
           "airline": "Cathay PacificJAL",
-          "price": 6978,
+          "price": 6977,
           "direct": true,
           "stops": 0,
           "time": "15:25 → 20:20"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "中華航空 (CI)",
-          "price": 4005,
-          "direct": false,
-          "stops": 1,
-          "time": "20:45 → 18:30"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 4244,
-          "direct": true,
-          "stops": 0,
-          "time": "14:55 → 20:00"
-        },
-        {
-          "airline": "Cebu Pacific",
-          "price": 4588,
-          "direct": false,
-          "stops": 1,
-          "time": "10:00 → 10:20"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "中華航空 (CI) (已含寄艙)",
-          "price": 4005,
+          "price": 3663,
           "direct": false,
           "stops": 1,
           "time": "20:45 → 18:30"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 4244,
+          "price": 4354,
           "direct": true,
           "stops": 0,
           "time": "14:55 → 20:00"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 4994,
+          "price": 4740,
           "direct": true,
           "stops": 0,
           "time": "14:00 → 19:05"
@@ -689,8 +667,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-27T05:29:44.000651+00:00",
-      "avg30d": 4005
+      "cachedAt": "2026-12-30T20:15:28.616236+00:00",
+      "avg30d": 3714
     },
     {
       "id": "hkg-easter-syd",
@@ -707,62 +685,40 @@
       "saleStatus": "open",
       "airline": "Cebu Pacific",
       "direct": false,
-      "price": 4430,
-      "cheapestTabPrice": 4430,
-      "priceWithBag": 5050,
+      "price": 4419,
+      "cheapestTabPrice": 4419,
+      "priceWithBag": 5039,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
       "baggageFee": 620,
       "topFlightsNoBag": [
         {
           "airline": "國泰航空 (CX)",
-          "price": 8312,
+          "price": 7815,
           "direct": true,
           "stops": 0,
           "time": "00:55 → 13:00"
         },
         {
           "airline": "國泰航空 (CX)",
-          "price": 8312,
+          "price": 7815,
           "direct": true,
           "stops": 0,
           "time": "08:45 → 20:50"
         },
         {
-          "airline": "澳洲航空 (QF)",
-          "price": 8540,
+          "airline": "國泰航空 (CX)",
+          "price": 7815,
           "direct": true,
           "stops": 0,
-          "time": "19:25 → 07:55"
+          "time": "19:00 → 07:15"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "Cebu Pacific",
-          "price": 4430,
-          "direct": false,
-          "stops": 1,
-          "time": "11:00 → 10:45"
-        },
-        {
-          "airline": "酷航 (TR)",
-          "price": 6008,
-          "direct": false,
-          "stops": 1,
-          "time": "22:00 → 20:30"
-        },
-        {
-          "airline": "泰國國際航空 (TG)",
-          "price": 7470,
-          "direct": false,
-          "stops": 1,
-          "time": "18:55 → 11:55"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Cebu Pacific (加寄艙估)",
-          "price": 5050,
+          "price": 5039,
           "direct": false,
           "stops": 1,
           "time": "11:00 → 10:45"
@@ -776,7 +732,7 @@
         },
         {
           "airline": "泰國國際航空 (TG) (已含寄艙)",
-          "price": 7470,
+          "price": 7471,
           "direct": false,
           "stops": 1,
           "time": "18:55 → 11:55"
@@ -784,8 +740,8 @@
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-29T20:38:16.377241+00:00",
-      "avg30d": 4580
+      "cachedAt": "2026-12-30T20:15:35.003633+00:00",
+      "avg30d": 4578
     },
     {
       "id": "hkg-buddha-tpe",
@@ -1453,7 +1409,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-30T19:30:34.529351+00:00"
+      "cachedAt": "2026-12-30T20:18:09.884515+00:00"
     },
     {
       "id": "tpe-nrt",
