@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-30T01:34:46.820833+00:00",
+  "generatedAt": "2026-12-30T02:28:21.111238+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -444,26 +444,26 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "Trinity Airways",
       "direct": false,
-      "price": 6402,
-      "cheapestTabPrice": 6402,
-      "priceWithBag": 6402,
+      "price": 6404,
+      "cheapestTabPrice": 6404,
+      "priceWithBag": 6404,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
       "topFlightsNoBag": [
-        {
-          "airline": "大灣區航空 (HB)",
-          "price": 10175,
-          "direct": true,
-          "stops": 0,
-          "time": "09:15 → 15:00"
-        },
         {
           "airline": "ANAOperated by ANA Wings",
           "price": 11105,
           "direct": false,
           "stops": 1,
           "time": "00:15 → 08:00"
+        },
+        {
+          "airline": "大灣區航空 (HB)",
+          "price": 12415,
+          "direct": true,
+          "stops": 0,
+          "time": "09:15 → 15:00"
         },
         {
           "airline": "Cathay PacificJAL",
@@ -473,34 +473,56 @@ window.__FAREPULSE_LIVE__ = {
           "time": "10:25 → 16:00"
         }
       ],
-      "topFlightsCheapest": [],
+      "topFlightsCheapest": [
+        {
+          "airline": "Trinity Airways",
+          "price": 6404,
+          "direct": false,
+          "stops": 1,
+          "time": "13:45 → 13:10"
+        },
+        {
+          "airline": "Cebu Pacific",
+          "price": 6567,
+          "direct": false,
+          "stops": 1,
+          "time": "19:15 → 16:50"
+        },
+        {
+          "airline": "大韓航空 (KE)",
+          "price": 8773,
+          "direct": false,
+          "stops": 1,
+          "time": "18:10 → 10:45"
+        }
+      ],
       "topFlightsWithBag": [
         {
           "airline": "Trinity Airways (已含寄艙)",
-          "price": 6402,
+          "price": 6404,
           "direct": false,
           "stops": 1,
           "time": "13:45 → 13:10"
         },
         {
           "airline": "Cebu Pacific (加寄艙估)",
-          "price": 7185,
+          "price": 7187,
           "direct": false,
           "stops": 1,
           "time": "19:15 → 16:50"
         },
         {
-          "airline": "ANA, Air Do (已含寄艙)",
-          "price": 9475,
+          "airline": "大韓航空 (KE) (已含寄艙)",
+          "price": 8773,
           "direct": false,
           "stops": 1,
-          "time": "14:20 → 22:35"
+          "time": "18:10 → 10:45"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-02-06%20through%202027-02-14&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-29T19:56:56.883487+00:00",
-      "avg30d": 6402
+      "cachedAt": "2026-12-30T02:24:20.273614+00:00",
+      "avg30d": 6404
     },
     {
       "id": "hkg-cny-bkk",
@@ -1306,11 +1328,11 @@ window.__FAREPULSE_LIVE__ = {
           "time": "23:55 → 07:50"
         },
         {
-          "airline": "大灣區航空 (HB)",
-          "price": 7925,
-          "direct": true,
-          "stops": 0,
-          "time": "09:05 → 15:05"
+          "airline": "大韓航空 (KE)",
+          "price": 7173,
+          "direct": false,
+          "stops": 1,
+          "time": "01:40 → 13:25"
         }
       ],
       "topFlightsCheapest": [
@@ -1361,7 +1383,7 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20CTS%20on%202027-10-01%20through%202027-10-10&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-29T23:13:17.156876+00:00",
+      "cachedAt": "2026-12-30T02:27:24.223929+00:00",
       "avg30d": 6919
     },
     {
@@ -1387,7 +1409,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-30T01:34:06.022535+00:00"
+      "cachedAt": "2026-12-30T02:27:42.376497+00:00"
     },
     {
       "id": "tpe-nrt",
