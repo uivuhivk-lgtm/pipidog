@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2026-12-31T21:17:58.662291+00:00",
+  "generatedAt": "2026-12-31T21:54:58.709218+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -588,11 +588,11 @@ window.__FAREPULSE_LIVE__ = {
       "holidayId": "easter-2027",
       "status": "ok",
       "saleStatus": "open",
-      "airline": "中華航空 (CI)",
+      "airline": "長榮航空 (BR)",
       "direct": false,
-      "price": 3663,
-      "cheapestTabPrice": 3663,
-      "priceWithBag": 3663,
+      "price": 3651,
+      "cheapestTabPrice": 3651,
+      "priceWithBag": 3651,
       "baggagePriceSource": "included",
       "baggageIncluded": true,
       "baggageFee": 0,
@@ -606,14 +606,14 @@ window.__FAREPULSE_LIVE__ = {
         },
         {
           "airline": "大灣區航空 (HB)",
-          "price": 6481,
+          "price": 6381,
           "direct": true,
           "stops": 0,
           "time": "09:05 → 14:10"
         },
         {
           "airline": "Cathay PacificJAL",
-          "price": 6977,
+          "price": 6883,
           "direct": true,
           "stops": 0,
           "time": "15:25 → 20:20"
@@ -621,11 +621,11 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "topFlightsCheapest": [
         {
-          "airline": "中華航空 (CI)",
-          "price": 3663,
+          "airline": "長榮航空 (BR)",
+          "price": 3651,
           "direct": false,
           "stops": 1,
-          "time": "20:45 → 18:30"
+          "time": "21:10 → 19:20"
         },
         {
           "airline": "Hong Kong Express",
@@ -635,20 +635,20 @@ window.__FAREPULSE_LIVE__ = {
           "time": "14:55 → 20:00"
         },
         {
-          "airline": "Cebu Pacific",
-          "price": 4581,
+          "airline": "中華航空 (CI)",
+          "price": 4409,
           "direct": false,
           "stops": 1,
-          "time": "10:00 → 10:20"
+          "time": "20:45 → 18:30"
         }
       ],
       "topFlightsWithBag": [
         {
-          "airline": "中華航空 (CI) (已含寄艙)",
-          "price": 3663,
+          "airline": "長榮航空 (BR) (已含寄艙)",
+          "price": 3651,
           "direct": false,
           "stops": 1,
-          "time": "20:45 → 18:30"
+          "time": "21:10 → 19:20"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -658,16 +658,16 @@ window.__FAREPULSE_LIVE__ = {
           "time": "14:55 → 20:00"
         },
         {
-          "airline": "Hong Kong Express (已含寄艙)",
-          "price": 4740,
-          "direct": true,
-          "stops": 0,
-          "time": "14:00 → 19:05"
+          "airline": "中華航空 (CI) (已含寄艙)",
+          "price": 4409,
+          "direct": false,
+          "stops": 1,
+          "time": "20:45 → 18:30"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-03-26%20through%202027-04-04&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-31T04:32:00.279273+00:00",
+      "cachedAt": "2026-12-31T21:51:24.485627+00:00",
       "avg30d": 3713
     },
     {
@@ -1409,7 +1409,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2026-12-31T21:17:17.985715+00:00"
+      "cachedAt": "2026-12-31T21:54:18.151561+00:00"
     },
     {
       "id": "tpe-nrt",
