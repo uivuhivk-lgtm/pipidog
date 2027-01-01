@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:25:04.999771+00:00",
+  "generatedAt": "2027-01-01T23:59:08.712181+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1343,7 +1343,7 @@
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2027-01-01T23:24:26.236313+00:00"
+      "cachedAt": "2027-01-01T23:58:44.071303+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1375,7 +1375,7 @@
         },
         {
           "airline": "台灣虎航 (IT)",
-          "price": 11108,
+          "price": 11608,
           "direct": true,
           "stops": 0,
           "time": "13:30 → 17:30"
@@ -1388,29 +1388,7 @@
           "time": "02:30 → 06:35"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "酷航 (TR)",
-          "price": 10977,
-          "direct": true,
-          "stops": 0,
-          "time": "14:25 → 18:30"
-        },
-        {
-          "airline": "台灣虎航 (IT)",
-          "price": 11108,
-          "direct": true,
-          "stops": 0,
-          "time": "13:30 → 17:30"
-        },
-        {
-          "airline": "捷星航空 (JQ)",
-          "price": 11672,
-          "direct": true,
-          "stops": 0,
-          "time": "02:30 → 06:35"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "酷航 (TR) (加寄艙估)",
@@ -1421,23 +1399,23 @@
         },
         {
           "airline": "台灣虎航 (IT) (加寄艙估)",
-          "price": 13508,
+          "price": 14008,
           "direct": true,
           "stops": 0,
           "time": "13:30 → 17:30"
         },
         {
           "airline": "Hong Kong Express (已含寄艙)",
-          "price": 14048,
+          "price": 14024,
           "direct": false,
           "stops": 1,
-          "time": "21:15 → 07:05"
+          "time": "21:15 → 14:25"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-24%20through%202027-03-01&curr=TWD&gl=TW&hl=zh-TW",
-      "cachedAt": "2026-12-31T19:58:35.440442+00:00",
-      "avg30d": 12453
+      "cachedAt": "2027-01-01T23:58:50.013373+00:00",
+      "avg30d": 12442
     },
     {
       "id": "sin-bkk",
