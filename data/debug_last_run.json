@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:10:17.556963+00:00",
+  "generatedAt": "2027-01-01T17:45:00.582804+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
@@ -121,51 +121,11 @@
     },
     "hkg-buddha-tpe": {
       "noBag": {
-        "bestCount": 32,
+        "bestCount": 0,
         "cheapestCount": 0,
-        "cheapestBadgePrice": 1219,
-        "rawSamples": [
-          "2:55 PM | – | 4:45 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 80 kg CO2e | -24% emissions | HK$1,219 | round trip",
-          "11:20 AM | – | 1:20 PM | STARLUX Airlines | 2 hr | HKG–TPE | Nonstop | 98 kg CO2e | -7% emissions | HK$1,553 | round trip",
-          "2:05 PM | – | 3:55 PM | China Airlines | 1 hr 50 min | HKG–TPE | Nonstop | 124 kg CO2e | +18% emissions | HK$1,593 | round trip",
-          "6:40 PM | – | 8:30 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 75 kg CO2e | -29% emissions | HK$1,219 | round trip",
-          "10:55 AM | – | 12:45 PM | Hong Kong Express | 1 hr 50 min | HKG–TPE | Nonstop | 75 kg CO2e | -29% emissions | HK$1,309 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "Hong Kong Express",
-            "airlineRaw": "Hong Kong Express",
-            "price": 1219,
-            "priceRaw": "HK$1,219",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:55 → 16:45"
-          },
-          {
-            "airline": "星宇航空 (JX)",
-            "airlineRaw": "STARLUX Airlines",
-            "price": 1553,
-            "priceRaw": "HK$1,553",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "11:20 → 13:20"
-          },
-          {
-            "airline": "中華航空 (CI)",
-            "airlineRaw": "China Airlines",
-            "price": 1593,
-            "priceRaw": "HK$1,593",
-            "currencyPrefix": "HK$",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:05 → 15:55"
-          }
-        ],
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
         "cheapestTop3": []
       },
       "error": null,
@@ -278,86 +238,12 @@
     },
     "sin-bkk": {
       "noBag": {
-        "bestCount": 19,
-        "cheapestCount": 19,
-        "cheapestBadgePrice": 262,
-        "rawSamples": [
-          "4:00 PM | – | 5:35 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 262 | round trip",
-          "5:40 PM | – | 7:15 PM | Scoot | 2 hr 35 min | SIN–BKK | Nonstop | 113 kg CO2e | Avg emissions | SGD 262 | round trip",
-          "2:25 PM | – | 4:00 PM | ScootSingapore Airlines | 2 hr 35 min | SIN–BKK | Nonstop | 109 kg CO2e | -7% emissions | SGD 282 | round trip",
-          "12:25 PM | – | 1:45 PM | THAI | 2 hr 20 min | SIN–BKK | Nonstop | 138 kg CO2e | +18% emissions | SGD 374 | round trip",
-          "5:10 PM | – | 6:45 PM | Singapore AirlinesBangkok Airways | 2 hr 35 min | SIN–BKK | Nonstop | 97 kg CO2e | -17% emissions | SGD 489 | round trip"
-        ],
-        "bestTop3": [
-          {
-            "airline": "酷航 (TR)",
-            "airlineRaw": "Scoot",
-            "price": 262,
-            "priceRaw": "SGD262",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:00 → 17:35"
-          },
-          {
-            "airline": "酷航 (TR)",
-            "airlineRaw": "Scoot",
-            "price": 262,
-            "priceRaw": "SGD262",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "17:40 → 19:15"
-          },
-          {
-            "airline": "ScootSingapore Airlines",
-            "airlineRaw": "ScootSingapore Airlines",
-            "price": 282,
-            "priceRaw": "SGD282",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:25 → 16:00"
-          }
-        ],
-        "cheapestTop3": [
-          {
-            "airline": "酷航 (TR)",
-            "airlineRaw": "Scoot",
-            "price": 262,
-            "priceRaw": "SGD262",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "16:00 → 17:35"
-          },
-          {
-            "airline": "酷航 (TR)",
-            "airlineRaw": "Scoot",
-            "price": 262,
-            "priceRaw": "SGD262",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "17:40 → 19:15"
-          },
-          {
-            "airline": "ScootSingapore Airlines",
-            "airlineRaw": "ScootSingapore Airlines",
-            "price": 282,
-            "priceRaw": "SGD282",
-            "currencyPrefix": "SGD",
-            "currencyMismatch": false,
-            "direct": true,
-            "stops": 0,
-            "time": "14:25 → 16:00"
-          }
-        ]
+        "bestCount": 0,
+        "cheapestCount": 0,
+        "cheapestBadgePrice": null,
+        "rawSamples": [],
+        "bestTop3": [],
+        "cheapestTop3": []
       },
       "error": null,
       "currencyMismatch": false,
