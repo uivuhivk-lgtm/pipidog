@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2027-01-01T20:27:16.558647+00:00",
+  "generatedAt": "2027-01-01T21:06:32.693452+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -1182,43 +1182,21 @@ window.__FAREPULSE_LIVE__ = {
           "time": "20:00 → 01:20"
         },
         {
-          "airline": "Hong Kong Express",
-          "price": 2335,
+          "airline": "全日空 (NH)",
+          "price": 5553,
           "direct": true,
           "stops": 0,
-          "time": "23:35 → 04:55"
+          "time": "23:55 → 04:55"
         },
         {
-          "airline": "Hong Kong Express",
-          "price": 2438,
+          "airline": "Cathay PacificJAL",
+          "price": 6294,
           "direct": true,
           "stops": 0,
-          "time": "17:35 → 22:55"
+          "time": "08:40 → 13:55"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "Hong Kong Express",
-          "price": 2335,
-          "direct": true,
-          "stops": 0,
-          "time": "20:00 → 01:20"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 2335,
-          "direct": true,
-          "stops": 0,
-          "time": "23:35 → 04:55"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 2438,
-          "direct": true,
-          "stops": 0,
-          "time": "17:35 → 22:55"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -1244,8 +1222,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HND%20on%202027-09-16%20through%202027-09-19&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2027-01-01T05:05:33.148991+00:00",
-      "avg30d": 2442
+      "cachedAt": "2027-01-01T21:05:16.052962+00:00",
+      "avg30d": 2441
     },
     {
       "id": "hkg-national-cts",
@@ -1365,7 +1343,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2027-01-01T20:26:35.900442+00:00"
+      "cachedAt": "2027-01-01T21:05:52.174350+00:00"
     },
     {
       "id": "tpe-nrt",
