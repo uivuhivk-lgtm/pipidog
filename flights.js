@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2027-01-01T16:26:27.424788+00:00",
+  "generatedAt": "2027-01-01T17:10:17.557646+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -787,29 +787,7 @@ window.__FAREPULSE_LIVE__ = {
           "time": "14:05 → 15:55"
         }
       ],
-      "topFlightsCheapest": [
-        {
-          "airline": "Hong Kong Express",
-          "price": 1219,
-          "direct": true,
-          "stops": 0,
-          "time": "14:55 → 16:45"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 1219,
-          "direct": true,
-          "stops": 0,
-          "time": "18:40 → 20:30"
-        },
-        {
-          "airline": "Hong Kong Express",
-          "price": 1309,
-          "direct": true,
-          "stops": 0,
-          "time": "10:55 → 12:45"
-        }
-      ],
+      "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Hong Kong Express (已含寄艙)",
@@ -835,8 +813,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20TPE%20on%202027-05-13%20through%202027-05-16&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2027-01-01T05:04:34.377335+00:00",
-      "avg30d": 1346
+      "cachedAt": "2027-01-01T17:07:26.199751+00:00",
+      "avg30d": 1344
     },
     {
       "id": "hkg-buddha-oka",
@@ -1431,7 +1409,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2027-01-01T16:25:46.670232+00:00"
+      "cachedAt": "2027-01-01T17:09:38.497201+00:00"
     },
     {
       "id": "tpe-nrt",
@@ -1541,16 +1519,16 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "酷航 (TR)",
       "direct": true,
-      "price": 242,
-      "cheapestTabPrice": 242,
-      "priceWithBag": 352,
+      "price": 262,
+      "cheapestTabPrice": 262,
+      "priceWithBag": 372,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
       "baggageFee": 110,
       "topFlightsNoBag": [
         {
           "airline": "酷航 (TR)",
-          "price": 242,
+          "price": 262,
           "direct": true,
           "stops": 0,
           "time": "16:00 → 17:35"
@@ -1573,7 +1551,7 @@ window.__FAREPULSE_LIVE__ = {
       "topFlightsCheapest": [
         {
           "airline": "酷航 (TR)",
-          "price": 242,
+          "price": 262,
           "direct": true,
           "stops": 0,
           "time": "16:00 → 17:35"
@@ -1596,7 +1574,7 @@ window.__FAREPULSE_LIVE__ = {
       "topFlightsWithBag": [
         {
           "airline": "酷航 (TR) (加寄艙估)",
-          "price": 352,
+          "price": 372,
           "direct": true,
           "stops": 0,
           "time": "16:00 → 17:35"
@@ -1609,7 +1587,7 @@ window.__FAREPULSE_LIVE__ = {
           "time": "17:40 → 19:15"
         },
         {
-          "airline": "THAIBangkok Airways (已含寄艙)",
+          "airline": "泰國國際航空 (TG) (已含寄艙)",
           "price": 374,
           "direct": true,
           "stops": 0,
@@ -1618,8 +1596,8 @@ window.__FAREPULSE_LIVE__ = {
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20SIN%20to%20BKK%20on%202027-01-15%20through%202027-01-19&curr=SGD&gl=SG&hl=en",
-      "cachedAt": "2027-01-01T05:06:42.800162+00:00",
-      "avg30d": 319
+      "cachedAt": "2027-01-01T17:10:16.915389+00:00",
+      "avg30d": 318
     }
   ]
 };
