@@ -1,14 +1,54 @@
 {
-  "generatedAt": "2027-01-01T18:19:05.109466+00:00",
+  "generatedAt": "2027-01-01T19:06:04.349658+00:00",
   "engine": "playwright-chromium (Google Flights gl=HK/TW/SG)",
   "routes": {
     "hkg-kix": {
       "noBag": {
-        "bestCount": 0,
+        "bestCount": 14,
         "cheapestCount": 0,
-        "cheapestBadgePrice": null,
-        "rawSamples": [],
-        "bestTop3": [],
+        "cheapestBadgePrice": 2018,
+        "rawSamples": [
+          "8:30 AM | – | 1:05 PM | Hong Kong Express | 3 hr 35 min | HKG–KIX | Nonstop | 168 kg CO2e | -35% emissions | HK$2,018 | round trip",
+          "8:05 AM | – | 12:35 PM | Greater Bay Airlines | 3 hr 30 min | HKG–KIX | Nonstop | 209 kg CO2e | -19% emissions | HK$2,544 | round trip",
+          "1:45 AM | – | 6:10 AM | Peach Aviation | 3 hr 25 min | HKG–KIX | Nonstop | 168 kg CO2e | -35% emissions | HK$2,818 | round trip",
+          "9:45 AM | – | 2:20 PM | Hong Kong Express | 3 hr 35 min | HKG–KIX | Nonstop | 168 kg CO2e | -35% emissions | HK$2,018 | round trip",
+          "11:50 AM | – | 4:25 PM | Hong Kong Express | 3 hr 35 min | HKG–KIX | Nonstop | 168 kg CO2e | -35% emissions | HK$2,018 | round trip"
+        ],
+        "bestTop3": [
+          {
+            "airline": "Hong Kong Express",
+            "airlineRaw": "Hong Kong Express",
+            "price": 2018,
+            "priceRaw": "HK$2,018",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "08:30 → 13:05"
+          },
+          {
+            "airline": "大灣區航空 (HB)",
+            "airlineRaw": "Greater Bay Airlines",
+            "price": 2544,
+            "priceRaw": "HK$2,544",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "08:05 → 12:35"
+          },
+          {
+            "airline": "Peach Aviation",
+            "airlineRaw": "Peach Aviation",
+            "price": 2818,
+            "priceRaw": "HK$2,818",
+            "currencyPrefix": "HK$",
+            "currencyMismatch": false,
+            "direct": true,
+            "stops": 0,
+            "time": "01:45 → 06:10"
+          }
+        ],
         "cheapestTop3": []
       },
       "error": null,
