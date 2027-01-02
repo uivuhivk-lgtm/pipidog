@@ -1,5 +1,5 @@
 window.__FAREPULSE_LIVE__ = {
-  "generatedAt": "2027-01-02T18:51:49.300989+00:00",
+  "generatedAt": "2027-01-02T19:30:28.516609+00:00",
   "ttlSeconds": 300,
   "source": "Google Flights 實時快取 (gl=HK · HKD)",
   "deals": [
@@ -663,63 +663,63 @@ window.__FAREPULSE_LIVE__ = {
       "saleStatus": "open",
       "airline": "Cebu Pacific",
       "direct": false,
-      "price": 4419,
-      "cheapestTabPrice": 4419,
-      "priceWithBag": 5039,
+      "price": 4324,
+      "cheapestTabPrice": 4324,
+      "priceWithBag": 4944,
       "baggagePriceSource": "estimated",
       "baggageIncluded": false,
       "baggageFee": 620,
       "topFlightsNoBag": [
         {
           "airline": "國泰航空 (CX)",
-          "price": 7815,
+          "price": 7379,
           "direct": true,
           "stops": 0,
           "time": "00:55 → 13:00"
         },
         {
           "airline": "國泰航空 (CX)",
-          "price": 7815,
+          "price": 7379,
           "direct": true,
           "stops": 0,
           "time": "08:45 → 20:50"
         },
         {
-          "airline": "國泰航空 (CX)",
-          "price": 7815,
+          "airline": "澳洲航空 (QF)",
+          "price": 7926,
           "direct": true,
           "stops": 0,
-          "time": "19:00 → 07:15"
+          "time": "19:25 → 07:55"
         }
       ],
       "topFlightsCheapest": [],
       "topFlightsWithBag": [
         {
           "airline": "Cebu Pacific (加寄艙估)",
-          "price": 5039,
+          "price": 4944,
           "direct": false,
           "stops": 1,
           "time": "11:00 → 10:45"
         },
         {
           "airline": "酷航 (TR) (加寄艙估)",
-          "price": 6628,
+          "price": 6601,
           "direct": false,
           "stops": 1,
           "time": "22:00 → 20:30"
         },
         {
-          "airline": "泰國國際航空 (TG) (已含寄艙)",
-          "price": 7471,
-          "direct": false,
-          "stops": 1,
-          "time": "18:55 → 11:55"
+          "airline": "國泰航空 (CX) (已含寄艙)",
+          "price": 7379,
+          "direct": true,
+          "stops": 0,
+          "time": "00:55 → 13:00"
         }
       ],
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20SYD%20on%202027-03-27%20through%202027-04-05&curr=HKD&gl=HK&hl=zh-HK",
-      "cachedAt": "2026-12-30T20:15:35.003633+00:00",
-      "avg30d": 4578
+      "cachedAt": "2027-01-02T19:27:15.677103+00:00",
+      "avg30d": 4576
     },
     {
       "id": "hkg-buddha-tpe",
@@ -1343,7 +1343,7 @@ window.__FAREPULSE_LIVE__ = {
       "googleUrlNoBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "googleUrlWithBag": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20NRT%20on%202027-12-25%20through%202028-01-02&curr=HKD&gl=HK&hl=zh-HK",
       "statusNote": "距離出發逾 330 日，多數航空公司尚未開放訂位",
-      "cachedAt": "2027-01-02T18:51:08.788127+00:00"
+      "cachedAt": "2027-01-02T19:29:47.883747+00:00"
     },
     {
       "id": "tpe-nrt",
